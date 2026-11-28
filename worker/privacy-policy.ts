@@ -349,7 +349,7 @@ export const BENEFIT_RADAR_PRIVACY_HTML = `<!DOCTYPE html>
     <h2>11. 개인정보 보호책임자</h2>
     <ul>
       <li>개인정보 보호책임자: 남상완</li>
-      <li>이메일: <a href="mailto:CONTACT_EMAIL_PLACEHOLDER">CONTACT_EMAIL_PLACEHOLDER</a></li>
+      <li>이메일: <a href="mailto:여기에-이메일-주소">여기에-이메일-주소</a></li>
     </ul>
     <p>개인정보와 관련한 문의, 불만, 피해 구제는 위 연락처로 보내 주세요.</p>
   </section>
