@@ -106,3 +106,14 @@ test("serves AdMob app-ads.txt at the root", async () => {
     "google.com, pub-1118126864738967, DIRECT, f08c47fec0942fa0\n",
   );
 });
+
+test("serves the privacy policy page", async () => {
+  for (const path of ["/nsw-privacy-policy.html", "/privacy"]) {
+    const response = await render(path);
+    assert.equal(response.status, 200);
+    assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
+    const html = await response.text();
+    assert.match(html, /<title>개인정보처리방침<\/title>/);
+    assert.match(html, /개인정보관리책임자/);
+  }
+});
