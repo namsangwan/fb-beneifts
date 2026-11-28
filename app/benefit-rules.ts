@@ -139,6 +139,28 @@ export function normalizeBrand(brand: string | null | undefined) {
   return trimmed;
 }
 
+/** 지도에서 매장으로 찾을 수 없는 브랜드 값(행사 묶음 이름 등). */
+const NOT_A_STORE = new Set(["카페이벤트", "브랜드", "기타"]);
+/** 지도 검색어가 데이터의 브랜드 표기와 다른 경우. */
+const MAP_QUERY_ALIASES: Record<string, string> = {
+  HANS: "한스",
+};
+
+/**
+ * 네이버 지도에서 찾을 매장 검색어. 매장으로 찾을 수 없으면 null.
+ * "네이버멤버십 x 파리바게뜨"처럼 제휴 표기가 붙으면 마지막 브랜드만 쓴다.
+ */
+export function mapSearchQuery(brand: string | null | undefined) {
+  const parts = normalizeBrand(brand).split(/\s+x\s+/i);
+  const name = parts[parts.length - 1].trim();
+  if (!name || NOT_A_STORE.has(name) || name.endsWith("이벤트")) return null;
+  return MAP_QUERY_ALIASES[name] ?? name;
+}
+
+export function naverMapSearchUrl(query: string) {
+  return `https://map.naver.com/p/search/${encodeURIComponent(query)}`;
+}
+
 export type FilterState = {
   tab: "interest" | "all";
   sources: string[];

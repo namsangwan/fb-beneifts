@@ -10,6 +10,8 @@ import {
   filterBenefits,
   isEndingSoon,
   isUnverified,
+  mapSearchQuery,
+  naverMapSearchUrl,
   migratePreferences,
   normalizeBrand,
   pruneMarks,
@@ -173,4 +175,14 @@ test("목록에 없고 60일 지난 숨김 기록만 지운다", () => {
     live: "2026-01-01",
     recent: "2026-10-01",
   });
+});
+
+test("네이버 지도 검색어: 제휴 표기는 브랜드만, 매장이 아닌 값은 버튼을 숨긴다", () => {
+  assert.equal(mapSearchQuery("메가MGC커피"), "메가MGC커피");
+  assert.equal(mapSearchQuery("네이버멤버십 x 파리바게뜨"), "파리바게뜨");
+  assert.equal(mapSearchQuery("백다방"), "빽다방");
+  assert.equal(mapSearchQuery("HANS"), "한스");
+  assert.equal(mapSearchQuery("카페이벤트"), null);
+  assert.equal(mapSearchQuery(""), null);
+  assert.equal(naverMapSearchUrl("파리바게뜨"), "https://map.naver.com/p/search/%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8");
 });

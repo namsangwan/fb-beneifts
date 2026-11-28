@@ -838,6 +838,23 @@ a {
   margin-top: 4px;
 }
 
+.detail-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.detail-links .ghost-button .icon {
+  width: 18px;
+  height: 18px;
+  color: var(--accent);
+}
+
+.map-hint {
+  margin: -2px 0 2px;
+  font-size: 12px;
+}
+
 .detail-secondary {
   display: grid;
   grid-template-columns: 1fr 1fr;
