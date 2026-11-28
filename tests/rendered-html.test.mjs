@@ -107,13 +107,21 @@ test("serves AdMob app-ads.txt at the root", async () => {
   );
 });
 
-test("serves the privacy policy page", async () => {
-  for (const path of ["/nsw-privacy-policy.html", "/privacy"]) {
+test("serves the privacy policy pages", async () => {
+  for (const path of ["/privacy", "/privacy/"]) {
     const response = await render(path);
     assert.equal(response.status, 200);
     assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
     const html = await response.text();
-    assert.match(html, /<title>개인정보처리방침<\/title>/);
-    assert.match(html, /개인정보관리책임자/);
+    assert.match(html, /<title>개인정보처리방침 · 커피 할인 모아<\/title>/);
+    assert.match(html, /Google LLC/);
+    assert.match(html, /개인정보 보호책임자/);
+    assert.doesNotMatch(html, /CONTACT_EMAIL_PLACEHOLDER/, "연락처 이메일을 넣어야 한다");
   }
+
+  const legacy = await render("/nsw-privacy-policy.html");
+  assert.equal(legacy.status, 200);
+  const legacyHtml = await legacy.text();
+  assert.match(legacyHtml, /<title>개인정보처리방침<\/title>/);
+  assert.match(legacyHtml, /2018년 11월 16일/);
 });
