@@ -1,8 +1,11 @@
-// 개인정보처리방침 페이지 (Google Play 등록용).
-// 원래 GitHub Pages(namsangwan.github.com/nsw-privacy-policy.html)에 있던 파일을 그대로 옮겼다.
-// 2026-11-29: 그 저장소가 비공개가 되어 Pages가 404가 되면서 이 Worker에서 제공한다.
-// 내용을 바꾸려면 이 문자열을 고치고 웹 배포 workflow로 배포한다.
-export const PRIVACY_POLICY_HTML = `
+// 개인정보처리방침 페이지. 2026-11-29부터 이 Worker에서 제공한다.
+//
+// - BENEFIT_RADAR_PRIVACY_HTML (/privacy): 커피 할인 모아·카페할인 모아 개인정보처리방침. Google Play에 등록할 주소.
+// - LEGACY_PRIVACY_POLICY_HTML (/nsw-privacy-policy.html): 2018-11-16 시행 범용 방침. GitHub Pages
+//   (namsangwan.github.com)에 있던 파일을 그대로 옮겼다. 다른 앱이 이 주소를 쓰고 있을 수 있어 유지한다.
+//
+// 내용을 바꾸려면 문자열을 고치고 웹 배포 workflow로 배포한다. 방침을 바꿀 때는 시행 7일 전에 알린다.
+export const LEGACY_PRIVACY_POLICY_HTML = `
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko">
 <head>
@@ -92,6 +95,287 @@ a {text-decoration: none;}
         </ul>
     </div>
 </div>
+</body>
+</html>
+`;
+
+export const BENEFIT_RADAR_PRIVACY_HTML = `<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 · 커피 할인 모아</title>
+<meta name="description" content="커피 할인 모아(Android 앱)와 카페할인 모아(웹) 개인정보처리방침">
+<style>
+  :root {
+    --bg: #f7f6f3;
+    --surface: #ffffff;
+    --text: #1f2421;
+    --muted: #5c6460;
+    --line: #e3e1db;
+    --accent: #1b7c63;
+    --accent-soft: #e6f2ee;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141716;
+      --surface: #1c201e;
+      --text: #e8ebe9;
+      --muted: #a3aba7;
+      --line: #2e3431;
+      --accent: #5cc6a5;
+      --accent-soft: #1f2e29;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+  header { margin-bottom: 28px; }
+  .eyebrow { margin: 0 0 6px; color: var(--accent); font-size: 14px; font-weight: 700; }
+  h1 { margin: 0 0 12px; font-size: 28px; line-height: 1.3; }
+  .lead { margin: 0; color: var(--muted); }
+  .meta { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .meta span { background: var(--accent-soft); color: var(--accent); border-radius: 999px; padding: 2px 12px; font-size: 14px; }
+  .summary {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    padding: 18px 20px; margin-bottom: 28px;
+  }
+  .summary h2 { margin-top: 0; }
+  .summary ul { margin: 0; padding-left: 20px; }
+  nav ol { margin: 0 0 32px; padding-left: 20px; columns: 2; column-gap: 32px; color: var(--muted); font-size: 15px; }
+  @media (max-width: 560px) { nav ol { columns: 1; } }
+  nav a { color: inherit; }
+  section { padding: 22px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 19px; margin: 0 0 10px; line-height: 1.4; }
+  p { margin: 0 0 10px; }
+  ul, ol { margin: 0 0 10px; padding-left: 22px; }
+  li { margin: 2px 0; }
+  a { color: var(--accent); }
+  .table-wrap { overflow-x: auto; margin: 8px 0 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; background: var(--surface); }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--accent-soft); font-weight: 700; white-space: nowrap; }
+  /* 칸이 많은 표는 좁은 화면에서 글자가 세로로 쪼개지지 않게 최소 폭을 두고 표 안에서 옆으로 넘긴다. */
+  table.wide { min-width: 560px; }
+  table.wider { min-width: 720px; }
+  .scroll-hint { display: none; color: var(--muted); font-size: 13px; margin: 0 0 4px; }
+  @media (max-width: 720px) { .scroll-hint { display: block; } }
+  .note { color: var(--muted); font-size: 14px; }
+  footer { margin-top: 32px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">커피 할인 모아 · 카페할인 모아</p>
+    <h1>개인정보처리방침</h1>
+    <p class="lead">
+      남상완(이하 "운영자")은 카페·베이커리 할인과 적립 혜택을 모아 보여주는 Android 앱 「커피 할인 모아」와
+      웹 서비스 「카페할인 모아」(이하 "서비스")를 운영합니다. 운영자는 「개인정보 보호법」 등 관련 법령을 지키며,
+      이 방침으로 서비스가 어떤 정보를 어떻게 다루는지 알려드립니다.
+    </p>
+    <div class="meta"><span>시행일 2026년 11월 29일</span><span>회원가입 없음</span></div>
+  </header>
+
+  <div class="summary">
+    <h2>한눈에 보기</h2>
+    <ul>
+      <li>서비스는 회원가입이나 로그인이 없고, 이름·전화번호·이메일 같은 정보를 받지 않습니다.</li>
+      <li>관심 브랜드, 필터, 숨김·사용 표시 같은 설정은 이용자의 기기(웹은 브라우저) 안에만 저장되며 운영자에게 전송되지 않습니다.</li>
+      <li>Android 앱의 광고는 Google AdMob이 제공하며, 이 과정에서 Google이 광고 ID 등 기기 정보를 처리합니다.</li>
+      <li>서비스 서버(Cloudflare)는 접속 처리와 보안을 위해 IP 주소 등 접속 기록을 짧은 기간 보관합니다.</li>
+    </ul>
+  </div>
+
+  <nav aria-label="목차">
+    <ol>
+      <li><a href="#items">처리하는 정보와 목적</a></li>
+      <li><a href="#device">기기에만 저장되는 정보</a></li>
+      <li><a href="#retention">보유 기간과 파기</a></li>
+      <li><a href="#third-party">제3자 제공</a></li>
+      <li><a href="#outsourcing">처리 위탁과 국외 이전</a></li>
+      <li><a href="#permissions">앱 권한</a></li>
+      <li><a href="#rights">이용자의 권리와 행사 방법</a></li>
+      <li><a href="#children">아동의 개인정보</a></li>
+      <li><a href="#security">안전성 확보 조치</a></li>
+      <li><a href="#links">외부 링크</a></li>
+      <li><a href="#contact">개인정보 보호책임자</a></li>
+      <li><a href="#remedy">권익침해 구제 방법</a></li>
+      <li><a href="#changes">방침의 변경</a></li>
+    </ol>
+  </nav>
+
+  <section id="items">
+    <h2>1. 처리하는 정보와 목적</h2>
+    <p>운영자가 직접 수집해 보관하는 개인정보는 없습니다. 다만 서비스를 제공하는 과정에서 아래 정보가 자동으로 생성되어 처리됩니다.</p>
+    <div class="table-wrap">
+      <table class="wide">
+        <thead>
+          <tr><th>구분</th><th>항목</th><th>목적</th><th>처리 주체</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>광고 (Android 앱)</td>
+            <td>광고 ID, IP 주소, 기기·OS 정보, 앱 정보, 광고 노출·클릭 기록, 대략적인 위치(IP 기반)</td>
+            <td>광고 제공, 광고 성과 측정, 부정 클릭 방지</td>
+            <td>Google LLC (AdMob)</td>
+          </tr>
+          <tr>
+            <td>서비스 접속</td>
+            <td>IP 주소, 접속 일시, 요청 주소, 브라우저·앱 정보(User-Agent)</td>
+            <td>혜택 정보 전송, 오류 확인, 악의적 접근 차단</td>
+            <td>Cloudflare, Inc.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">운영자는 위 정보를 이용해 특정 개인을 식별하지 않으며, 다른 정보와 결합하지 않습니다.</p>
+  </section>
+
+  <section id="device">
+    <h2>2. 기기에만 저장되는 정보</h2>
+    <p>다음 정보는 서비스 이용 편의를 위해 이용자의 기기 안에만 저장되며, 운영자의 서버로 전송되지 않습니다.</p>
+    <ul>
+      <li>관심 브랜드, 출처·카테고리 필터, 검색어</li>
+      <li>"사용했어요", "숨기기"로 표시한 혜택 목록</li>
+      <li>알림 사용 여부와 알림 방식, 이미 알림을 보낸 혜택 목록</li>
+      <li>마지막으로 받아 온 혜택 목록(오프라인 표시용)</li>
+    </ul>
+    <p>Android 앱의 알림은 기기에서 하루 한 번 혜택 목록을 받아 와 기기 안에서 판단해 띄웁니다. 별도의 푸시 서버나 기기 식별값을 사용하지 않습니다.</p>
+  </section>
+
+  <section id="retention">
+    <h2>3. 보유 기간과 파기</h2>
+    <ul>
+      <li><strong>기기에 저장된 정보</strong>: 앱을 삭제하거나 앱 설정의 "초기화"를 누르면 삭제됩니다. 웹은 브라우저의 사이트 데이터를 지우면 삭제됩니다.</li>
+      <li><strong>서버 접속 기록</strong>: Cloudflare의 보관 정책에 따라 짧은 기간(수일) 보관된 뒤 자동으로 삭제됩니다.</li>
+      <li><strong>광고 관련 정보</strong>: Google의 보관 정책에 따릅니다. 자세한 내용은 <a href="https://policies.google.com/privacy?hl=ko" rel="noopener">Google 개인정보처리방침</a>에서 확인할 수 있습니다.</li>
+    </ul>
+    <p>운영자가 직접 보관하는 개인정보는 없으므로 별도의 파기 절차를 두지 않습니다. 향후 정보를 보관하게 되면 목적이 달성된 즉시 복구할 수 없는 방법으로 파기하고 이 방침에 알리겠습니다.</p>
+  </section>
+
+  <section id="third-party">
+    <h2>4. 제3자 제공</h2>
+    <p>운영자는 이용자의 개인정보를 제3자에게 제공하지 않습니다. 다만 법령에 특별한 규정이 있거나, 수사기관이 법령에 정해진 절차에 따라 요구하는 경우에는 예외로 합니다.</p>
+  </section>
+
+  <section id="outsourcing">
+    <h2>5. 처리 위탁과 국외 이전</h2>
+    <p>서비스는 아래 해외 사업자의 서비스를 이용하며, 이 과정에서 정보가 국외로 전송·처리됩니다.</p>
+    <p class="scroll-hint">표를 옆으로 밀어 모든 칸을 볼 수 있습니다.</p>
+    <div class="table-wrap">
+      <table class="wider">
+        <thead>
+          <tr><th>이전받는 자</th><th>국가</th><th>이전 항목</th><th>이전 시기·방법</th><th>이용 목적</th><th>보유 기간</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Google LLC<br><span class="note">policies.google.com/privacy</span></td>
+            <td>미국</td>
+            <td>광고 ID, IP 주소, 기기·앱 정보, 광고 노출·클릭 기록</td>
+            <td>앱에서 광고를 불러올 때 네트워크로 전송</td>
+            <td>광고 제공·측정</td>
+            <td>Google 정책에 따름</td>
+          </tr>
+          <tr>
+            <td>Cloudflare, Inc.<br><span class="note">cloudflare.com/privacypolicy</span></td>
+            <td>미국 등 Cloudflare 데이터센터 소재국</td>
+            <td>IP 주소, 접속 일시, 요청 주소, User-Agent</td>
+            <td>앱·웹이 혜택 정보를 요청할 때 네트워크로 전송</td>
+            <td>서비스 제공, 보안</td>
+            <td>Cloudflare 정책에 따름(수일)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>국외 이전을 원하지 않는 경우 앱 이용을 중단하고 삭제하시면 됩니다. 광고 ID는 아래 7항의 방법으로 삭제하거나 재설정할 수 있습니다.</p>
+  </section>
+
+  <section id="permissions">
+    <h2>6. 앱 권한</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>권한</th><th>용도</th><th>필수 여부</th></tr></thead>
+        <tbody>
+          <tr><td>인터넷</td><td>혜택 정보 조회, 광고 표시</td><td>필수</td></tr>
+          <tr><td>알림</td><td>관심 브랜드 혜택 알림 (Android 13 이상에서 허용을 요청)</td><td>선택. 거부해도 다른 기능은 그대로 쓸 수 있습니다</td></tr>
+          <tr><td>광고 ID</td><td>Google AdMob 광고 제공</td><td>기기 설정에서 삭제 가능</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>위치, 연락처, 사진, 카메라 등 그 밖의 권한은 사용하지 않습니다.</p>
+  </section>
+
+  <section id="rights">
+    <h2>7. 이용자의 권리와 행사 방법</h2>
+    <p>이용자는 언제든지 개인정보의 열람·정정·삭제·처리정지를 요구할 수 있습니다. 서비스 특성상 아래 방법으로 바로 행사할 수 있습니다.</p>
+    <ul>
+      <li><strong>기기에 저장된 설정 삭제</strong>: 앱 설정의 "초기화" 또는 앱 삭제. 웹은 브라우저의 사이트 데이터 삭제.</li>
+      <li><strong>광고 ID 삭제·재설정</strong>: Android 기기의 설정 &gt; Google(또는 개인정보 보호) &gt; 광고에서 광고 ID를 삭제하거나 재설정할 수 있습니다. 메뉴 이름은 기기마다 다를 수 있습니다.</li>
+      <li><strong>알림 끄기</strong>: 앱 설정 또는 기기의 앱 알림 설정.</li>
+    </ul>
+    <p>그 밖의 요청은 아래 개인정보 보호책임자에게 이메일로 보내 주시면 지체 없이 처리하겠습니다. 법정대리인이나 위임을 받은 대리인을 통해서도 요청할 수 있습니다.</p>
+  </section>
+
+  <section id="children">
+    <h2>8. 아동의 개인정보</h2>
+    <p>서비스는 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+  </section>
+
+  <section id="security">
+    <h2>9. 안전성 확보 조치</h2>
+    <ul>
+      <li>개인정보를 수집·보관하지 않도록 서비스를 설계하고, 설정은 기기 안에만 저장합니다.</li>
+      <li>앱·웹과 서버 사이의 통신은 HTTPS로 암호화합니다.</li>
+      <li>서버 운영 계정은 운영자만 접근할 수 있도록 관리합니다.</li>
+    </ul>
+  </section>
+
+  <section id="links">
+    <h2>10. 외부 링크</h2>
+    <p>혜택 상세 화면의 원문 링크(결제사·통신사·브랜드 공식 페이지)와 지도 링크(네이버 지도)를 누르면 해당 사이트로 이동합니다. 이동한 사이트의 개인정보 처리는 그 사이트의 방침을 따릅니다.</p>
+  </section>
+
+  <section id="contact">
+    <h2>11. 개인정보 보호책임자</h2>
+    <ul>
+      <li>개인정보 보호책임자: 남상완</li>
+      <li>이메일: <a href="mailto:여기에-이메일-주소">여기에-이메일-주소</a></li>
+    </ul>
+    <p>개인정보와 관련한 문의, 불만, 피해 구제는 위 연락처로 보내 주세요.</p>
+  </section>
+
+  <section id="remedy">
+    <h2>12. 권익침해 구제 방법</h2>
+    <p>개인정보 침해에 대한 신고나 상담이 필요한 경우 아래 기관에 문의할 수 있습니다.</p>
+    <ul>
+      <li>개인정보침해신고센터: (국번없이) 118, <a href="https://privacy.kisa.or.kr" rel="noopener">privacy.kisa.or.kr</a></li>
+      <li>개인정보분쟁조정위원회: 1833-6972, <a href="https://www.kopico.go.kr" rel="noopener">www.kopico.go.kr</a></li>
+      <li>대검찰청 사이버수사과: (국번없이) 1301, <a href="https://www.spo.go.kr" rel="noopener">www.spo.go.kr</a></li>
+      <li>경찰청 사이버수사국: (국번없이) 182, <a href="https://ecrm.police.go.kr" rel="noopener">ecrm.police.go.kr</a></li>
+    </ul>
+  </section>
+
+  <section id="changes">
+    <h2>13. 방침의 변경</h2>
+    <p>이 방침을 바꾸는 경우 시행 7일 전부터 이 페이지에 알립니다. 이용자의 권리에 중요한 변경이 있으면 30일 전에 알립니다.</p>
+    <ul>
+      <li>시행일: 2026년 11월 29일</li>
+      <li>이전 방침: <a href="/nsw-privacy-policy.html">2018년 11월 16일 시행본</a></li>
+    </ul>
+  </section>
+
+  <footer>커피 할인 모아 · 카페할인 모아</footer>
+</main>
 </body>
 </html>
 `;
