@@ -10,6 +10,8 @@ import {
   filterBenefits,
   isEndingSoon,
   isUnverified,
+  mapSearchQuery,
+  naverMapSearchUrl,
   normalizeBrand,
   pruneMarks,
   shortDate,
@@ -640,6 +642,7 @@ function DetailDialog({
   onUsed: () => void;
   onHide: () => void;
 }) {
+  const mapQuery = mapSearchQuery(benefit.brand);
   return (
     <Modal label={benefit.title} onClose={onClose} className="sheet">
       <div className="modal-head">
@@ -688,10 +691,25 @@ function DetailDialog({
         ) : null}
       </dl>
       <div className="detail-actions">
-        <a className="primary-button" href={benefit.source} target="_blank" rel="noreferrer">
-          원문 열기
-          <ExternalIcon />
-        </a>
+        <div className={mapQuery ? "detail-links" : undefined}>
+          <a className="primary-button" href={benefit.source} target="_blank" rel="noreferrer">
+            원문 열기
+            <ExternalIcon />
+          </a>
+          {mapQuery ? (
+            <a
+              className="ghost-button"
+              href={naverMapSearchUrl(mapQuery)}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`네이버 지도에서 주변 ${mapQuery} 매장 찾기`}
+            >
+              <PinIcon />
+              주변 매장 찾기
+            </a>
+          ) : null}
+        </div>
+        {mapQuery ? <p className="hint map-hint">네이버 지도에서 열려요. 매장마다 혜택 적용 여부가 다를 수 있어요.</p> : null}
         <div className="detail-secondary">
           <button className="ghost-button" type="button" onClick={onUsed}>
             사용했어요
@@ -956,6 +974,14 @@ function ChevronIcon({ open }: { open: boolean }) {
   return (
     <Svg className={open ? "chevron open" : "chevron"}>
       <path d="m6 9 6 6 6-6" />
+    </Svg>
+  );
+}
+function PinIcon() {
+  return (
+    <Svg>
+      <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" />
+      <circle cx="12" cy="10" r="2.3" />
     </Svg>
   );
 }
