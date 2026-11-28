@@ -1,7 +1,7 @@
 /** Cloudflare Worker entry point for the vinext-starter template. */
 import { handleImageOptimization, DEFAULT_DEVICE_SIZES, DEFAULT_IMAGE_SIZES } from "vinext/server/image-optimization";
 import handler from "vinext/server/app-router-entry";
-import { BENEFIT_RADAR_PRIVACY_HTML, LEGACY_PRIVACY_POLICY_HTML } from "./privacy-policy";
+import { LEGACY_PRIVACY_POLICY_HTML, PRIVACY_POLICY_HTML } from "./privacy-policy";
 
 interface Env {
   ASSETS: Fetcher;
@@ -117,11 +117,11 @@ const worker = {
   async fetch(request: Request, env: Env | undefined, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
 
-    // 개인정보처리방침. /privacy는 이 서비스용, /nsw-privacy-policy.html은 예전 GitHub Pages 문서.
+    // 개인정보처리방침(모든 앱 공통). 예전 GitHub Pages 파일 이름으로도 열리게 한다.
     const privacyHtml =
-      url.pathname === "/privacy" || url.pathname === "/privacy/"
-        ? BENEFIT_RADAR_PRIVACY_HTML
-        : url.pathname === "/nsw-privacy-policy.html"
+      url.pathname === "/privacy" || url.pathname === "/privacy/" || url.pathname === "/nsw-privacy-policy.html"
+        ? PRIVACY_POLICY_HTML
+        : url.pathname === "/privacy/2018-11-16"
           ? LEGACY_PRIVACY_POLICY_HTML
           : null;
     if (privacyHtml) {

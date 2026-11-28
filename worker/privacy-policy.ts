@@ -1,10 +1,11 @@
 // 개인정보처리방침 페이지. 2026-11-29부터 이 Worker에서 제공한다.
 //
-// - BENEFIT_RADAR_PRIVACY_HTML (/privacy): 커피 할인 모아·카페할인 모아 개인정보처리방침. Google Play에 등록할 주소.
-// - LEGACY_PRIVACY_POLICY_HTML (/nsw-privacy-policy.html): 2018-11-16 시행 범용 방침. GitHub Pages
-//   (namsangwan.github.com)에 있던 파일을 그대로 옮겼다. 다른 앱이 이 주소를 쓰고 있을 수 있어 유지한다.
+// - PRIVACY_POLICY_HTML: 운영자가 출시한 모든 앱·웹에 공통으로 쓰는 방침(앱 이름 없음).
+//   /privacy 와 예전 GitHub Pages 파일 이름 /nsw-privacy-policy.html 에서 제공한다.
+// - LEGACY_PRIVACY_POLICY_HTML: 2018-11-16 시행 방침. GitHub Pages(namsangwan.github.com)에 있던 파일 그대로.
+//   /privacy/2018-11-16 에서 "이전 방침"으로 제공한다.
 //
-// 내용을 바꾸려면 문자열을 고치고 웹 배포 workflow로 배포한다. 방침을 바꿀 때는 시행 7일 전에 알린다.
+// 내용을 바꾸려면 문자열을 고치고 웹 배포로 반영한다. 방침을 바꿀 때는 시행 7일 전에 알린다.
 export const LEGACY_PRIVACY_POLICY_HTML = `
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko">
@@ -99,13 +100,13 @@ a {text-decoration: none;}
 </html>
 `;
 
-export const BENEFIT_RADAR_PRIVACY_HTML = `<!DOCTYPE html>
+export const PRIVACY_POLICY_HTML = `<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>개인정보처리방침 · 커피 할인 모아</title>
-<meta name="description" content="커피 할인 모아(Android 앱)와 카페할인 모아(웹) 개인정보처리방침">
+<title>개인정보처리방침</title>
+<meta name="description" content="운영자가 제공하는 앱과 웹 서비스의 개인정보처리방침">
 <style>
   :root {
     --bg: #f7f6f3;
@@ -176,12 +177,11 @@ export const BENEFIT_RADAR_PRIVACY_HTML = `<!DOCTYPE html>
 <body>
 <main>
   <header>
-    <p class="eyebrow">커피 할인 모아 · 카페할인 모아</p>
     <h1>개인정보처리방침</h1>
     <p class="lead">
-      남상완(이하 "운영자")은 카페·베이커리 할인과 적립 혜택을 모아 보여주는 Android 앱 「커피 할인 모아」와
-      웹 서비스 「카페할인 모아」(이하 "서비스")를 운영합니다. 운영자는 「개인정보 보호법」 등 관련 법령을 지키며,
-      이 방침으로 서비스가 어떤 정보를 어떻게 다루는지 알려드립니다.
+      이 개인정보처리방침은 운영자(이하 "운영자")가 Google Play 등에 출시한 모든 앱과 관련 웹 서비스(이하 "서비스")에
+      공통으로 적용됩니다. 운영자는 「개인정보 보호법」 등 관련 법령을 지키며, 이 방침으로 서비스가 어떤 정보를
+      어떻게 다루는지 알려드립니다.
     </p>
     <div class="meta"><span>시행일 2026년 11월 29일</span><span>회원가입 없음</span></div>
   </header>
@@ -190,9 +190,9 @@ export const BENEFIT_RADAR_PRIVACY_HTML = `<!DOCTYPE html>
     <h2>한눈에 보기</h2>
     <ul>
       <li>서비스는 회원가입이나 로그인이 없고, 이름·전화번호·이메일 같은 정보를 받지 않습니다.</li>
-      <li>관심 브랜드, 필터, 숨김·사용 표시 같은 설정은 이용자의 기기(웹은 브라우저) 안에만 저장되며 운영자에게 전송되지 않습니다.</li>
-      <li>Android 앱의 광고는 Google AdMob이 제공하며, 이 과정에서 Google이 광고 ID 등 기기 정보를 처리합니다.</li>
-      <li>서비스 서버(Cloudflare)는 접속 처리와 보안을 위해 IP 주소 등 접속 기록을 짧은 기간 보관합니다.</li>
+      <li>앱 설정과 이용 기록은 이용자의 기기(웹은 브라우저) 안에만 저장되며 운영자에게 전송되지 않습니다.</li>
+      <li>앱의 광고는 Google AdMob이 제공하며, 이 과정에서 Google이 광고 ID 등 기기 정보를 처리합니다.</li>
+      <li>서비스가 사용하는 서버(Cloudflare)는 접속 처리와 보안을 위해 IP 주소 등 접속 기록을 짧은 기간 보관합니다.</li>
     </ul>
   </div>
 
@@ -224,7 +224,7 @@ export const BENEFIT_RADAR_PRIVACY_HTML = `<!DOCTYPE html>
         </thead>
         <tbody>
           <tr>
-            <td>광고 (Android 앱)</td>
+            <td>광고 (앱)</td>
             <td>광고 ID, IP 주소, 기기·OS 정보, 앱 정보, 광고 노출·클릭 기록, 대략적인 위치(IP 기반)</td>
             <td>광고 제공, 광고 성과 측정, 부정 클릭 방지</td>
             <td>Google LLC (AdMob)</td>
@@ -232,7 +232,7 @@ export const BENEFIT_RADAR_PRIVACY_HTML = `<!DOCTYPE html>
           <tr>
             <td>서비스 접속</td>
             <td>IP 주소, 접속 일시, 요청 주소, 브라우저·앱 정보(User-Agent)</td>
-            <td>혜택 정보 전송, 오류 확인, 악의적 접근 차단</td>
+            <td>서비스 정보 전송, 오류 확인, 악의적 접근 차단</td>
             <td>Cloudflare, Inc.</td>
           </tr>
         </tbody>
@@ -245,18 +245,18 @@ export const BENEFIT_RADAR_PRIVACY_HTML = `<!DOCTYPE html>
     <h2>2. 기기에만 저장되는 정보</h2>
     <p>다음 정보는 서비스 이용 편의를 위해 이용자의 기기 안에만 저장되며, 운영자의 서버로 전송되지 않습니다.</p>
     <ul>
-      <li>관심 브랜드, 출처·카테고리 필터, 검색어</li>
-      <li>"사용했어요", "숨기기"로 표시한 혜택 목록</li>
-      <li>알림 사용 여부와 알림 방식, 이미 알림을 보낸 혜택 목록</li>
-      <li>마지막으로 받아 온 혜택 목록(오프라인 표시용)</li>
+      <li>앱 설정값(예: 관심 항목, 필터, 검색어)</li>
+      <li>이용자가 앱에서 직접 표시한 항목(예: 즐겨찾기, 숨김·사용 표시)</li>
+      <li>알림 사용 여부와 알림 방식, 이미 알림을 보낸 항목</li>
+      <li>오프라인에서 보여주기 위해 받아 둔 데이터</li>
     </ul>
-    <p>Android 앱의 알림은 기기에서 하루 한 번 혜택 목록을 받아 와 기기 안에서 판단해 띄웁니다. 별도의 푸시 서버나 기기 식별값을 사용하지 않습니다.</p>
+    <p>앱의 알림은 기기에서 필요한 정보를 받아 와 기기 안에서 판단해 표시합니다. 별도의 푸시 서버나 기기 식별값을 사용하지 않습니다.</p>
   </section>
 
   <section id="retention">
     <h2>3. 보유 기간과 파기</h2>
     <ul>
-      <li><strong>기기에 저장된 정보</strong>: 앱을 삭제하거나 앱 설정의 "초기화"를 누르면 삭제됩니다. 웹은 브라우저의 사이트 데이터를 지우면 삭제됩니다.</li>
+      <li><strong>기기에 저장된 정보</strong>: 앱을 삭제하거나 앱의 초기화 기능(있는 경우)을 사용하면 삭제됩니다. 웹은 브라우저의 사이트 데이터를 지우면 삭제됩니다.</li>
       <li><strong>서버 접속 기록</strong>: Cloudflare의 보관 정책에 따라 짧은 기간(수일) 보관된 뒤 자동으로 삭제됩니다.</li>
       <li><strong>광고 관련 정보</strong>: Google의 보관 정책에 따릅니다. 자세한 내용은 <a href="https://policies.google.com/privacy?hl=ko" rel="noopener">Google 개인정보처리방침</a>에서 확인할 수 있습니다.</li>
     </ul>
@@ -290,7 +290,7 @@ export const BENEFIT_RADAR_PRIVACY_HTML = `<!DOCTYPE html>
             <td>Cloudflare, Inc.<br><span class="note">cloudflare.com/privacypolicy</span></td>
             <td>미국 등 Cloudflare 데이터센터 소재국</td>
             <td>IP 주소, 접속 일시, 요청 주소, User-Agent</td>
-            <td>앱·웹이 혜택 정보를 요청할 때 네트워크로 전송</td>
+            <td>앱·웹이 서버에 정보를 요청할 때 네트워크로 전송</td>
             <td>서비스 제공, 보안</td>
             <td>Cloudflare 정책에 따름(수일)</td>
           </tr>
@@ -306,20 +306,20 @@ export const BENEFIT_RADAR_PRIVACY_HTML = `<!DOCTYPE html>
       <table>
         <thead><tr><th>권한</th><th>용도</th><th>필수 여부</th></tr></thead>
         <tbody>
-          <tr><td>인터넷</td><td>혜택 정보 조회, 광고 표시</td><td>필수</td></tr>
-          <tr><td>알림</td><td>관심 브랜드 혜택 알림 (Android 13 이상에서 허용을 요청)</td><td>선택. 거부해도 다른 기능은 그대로 쓸 수 있습니다</td></tr>
+          <tr><td>인터넷</td><td>서비스 정보 조회, 광고 표시</td><td>필수</td></tr>
+          <tr><td>알림</td><td>앱 알림 표시 (Android 13 이상에서 허용을 요청)</td><td>선택. 거부해도 다른 기능은 그대로 쓸 수 있습니다</td></tr>
           <tr><td>광고 ID</td><td>Google AdMob 광고 제공</td><td>기기 설정에서 삭제 가능</td></tr>
         </tbody>
       </table>
     </div>
-    <p>위치, 연락처, 사진, 카메라 등 그 밖의 권한은 사용하지 않습니다.</p>
+    <p>위치, 연락처, 사진, 카메라 등 그 밖의 권한은 사용하지 않습니다. 앱에 따라 다른 권한이 필요해지면 해당 권한을 요청하기 전에 용도를 안내하고 이 방침에 반영합니다.</p>
   </section>
 
   <section id="rights">
     <h2>7. 이용자의 권리와 행사 방법</h2>
     <p>이용자는 언제든지 개인정보의 열람·정정·삭제·처리정지를 요구할 수 있습니다. 서비스 특성상 아래 방법으로 바로 행사할 수 있습니다.</p>
     <ul>
-      <li><strong>기기에 저장된 설정 삭제</strong>: 앱 설정의 "초기화" 또는 앱 삭제. 웹은 브라우저의 사이트 데이터 삭제.</li>
+      <li><strong>기기에 저장된 설정 삭제</strong>: 앱의 초기화 기능(있는 경우) 또는 앱 삭제. 웹은 브라우저의 사이트 데이터 삭제.</li>
       <li><strong>광고 ID 삭제·재설정</strong>: Android 기기의 설정 &gt; Google(또는 개인정보 보호) &gt; 광고에서 광고 ID를 삭제하거나 재설정할 수 있습니다. 메뉴 이름은 기기마다 다를 수 있습니다.</li>
       <li><strong>알림 끄기</strong>: 앱 설정 또는 기기의 앱 알림 설정.</li>
     </ul>
@@ -342,14 +342,13 @@ export const BENEFIT_RADAR_PRIVACY_HTML = `<!DOCTYPE html>
 
   <section id="links">
     <h2>10. 외부 링크</h2>
-    <p>혜택 상세 화면의 원문 링크(결제사·통신사·브랜드 공식 페이지)와 지도 링크(네이버 지도)를 누르면 해당 사이트로 이동합니다. 이동한 사이트의 개인정보 처리는 그 사이트의 방침을 따릅니다.</p>
+    <p>서비스 화면의 외부 링크(예: 원문 페이지, 지도)를 누르면 해당 사이트로 이동합니다. 이동한 사이트의 개인정보 처리는 그 사이트의 방침을 따릅니다.</p>
   </section>
 
   <section id="contact">
     <h2>11. 개인정보 보호책임자</h2>
     <ul>
-      <li>개인정보 보호책임자: 남상완</li>
-      <li>이메일: <a href="mailto:여기에-이메일-주소">여기에-이메일-주소</a></li>
+      <li>문의 이메일: <a href="mailto:nsw.dev.help@gmail.com">nsw.dev.help@gmail.com</a></li>
     </ul>
     <p>개인정보와 관련한 문의, 불만, 피해 구제는 위 연락처로 보내 주세요.</p>
   </section>
@@ -370,11 +369,11 @@ export const BENEFIT_RADAR_PRIVACY_HTML = `<!DOCTYPE html>
     <p>이 방침을 바꾸는 경우 시행 7일 전부터 이 페이지에 알립니다. 이용자의 권리에 중요한 변경이 있으면 30일 전에 알립니다.</p>
     <ul>
       <li>시행일: 2026년 11월 29일</li>
-      <li>이전 방침: <a href="/nsw-privacy-policy.html">2018년 11월 16일 시행본</a></li>
+      <li>이전 방침: <a href="/privacy/2018-11-16">2018년 11월 16일 시행본</a></li>
     </ul>
   </section>
 
-  <footer>커피 할인 모아 · 카페할인 모아</footer>
+  <footer>개인정보처리방침 · 시행일 2026년 11월 29일</footer>
 </main>
 </body>
 </html>
