@@ -114,11 +114,16 @@ test("serves the privacy policy pages", async () => {
     assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
     const html = await response.text();
     assert.match(html, /<title>개인정보처리방침<\/title>/);
-    assert.match(html, /모든 앱과 관련 웹 서비스/);
+    assert.match(html, /출시한 아래 앱과 관련 웹 서비스/);
     assert.match(html, /Google LLC/);
     assert.match(html, /nsw\.dev\.help@gmail\.com/);
-    // 여러 앱이 같이 쓰는 문서라 특정 앱 이름이나 개인 이름을 넣지 않는다.
-    assert.doesNotMatch(html, /커피 할인 모아|카페할인 모아|남상완/);
+    // Google Play는 스토어 등록정보와 같은 개발자 이름과 앱 이름이 방침에 있어야 한다.
+    assert.match(html, /개발자 <strong>nsw<\/strong>/);
+    for (const app of ["커피 할인 모아", "ttamok", "Jump Jam", "LH 공공임대 알림"]) {
+      assert.ok(html.includes(`<li>${app}</li>`), `앱 이름 누락: ${app}`);
+    }
+    // 개인 이름은 넣지 않는다.
+    assert.doesNotMatch(html, /남상완/);
   }
 
   const legacy = await render("/privacy/2018-11-16");
