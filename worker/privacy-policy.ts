@@ -196,7 +196,7 @@ export const PRIVACY_POLICY_HTML = `<!DOCTYPE html>
     <h2>적용 대상</h2>
     <dl class="ident">
       <dt>개발자</dt>
-      <dd>nsw (Google Play 개발자 이름)</dd>
+      <dd>nsw</dd>
       <dt>앱</dt>
       <dd>
         <ul>
