@@ -2,7 +2,7 @@
 //
 // - PRIVACY_POLICY_HTML: 개발자 nsw가 출시한 모든 앱·웹에 공통으로 쓰는 방침.
 //   Google Play는 방침에 스토어 등록정보와 같은 개발자 이름·앱 이름이 있어야 한다(2026-11-29 반려).
-//   앱을 새로 출시하면 "적용 대상"의 앱 목록과 footer, tests/rendered-html.test.mjs에 이름을 추가한다.
+//   앱을 새로 출시하면 "개발자 및 적용 앱"의 앱 목록과 footer, tests/rendered-html.test.mjs에 이름을 추가한다.
 //   /privacy 와 예전 GitHub Pages 파일 이름 /nsw-privacy-policy.html 에서 제공한다.
 // - LEGACY_PRIVACY_POLICY_HTML: 2018-11-16 시행 방침. GitHub Pages(namsangwan.github.com)에 있던 파일 그대로.
 //   /privacy/2018-11-16 에서 "이전 방침"으로 제공한다.
@@ -193,7 +193,7 @@ export const PRIVACY_POLICY_HTML = `<!DOCTYPE html>
   </header>
 
   <div class="summary" id="apps">
-    <h2>적용 대상</h2>
+    <h2>개발자 및 적용 앱</h2>
     <dl class="ident">
       <dt>개발자</dt>
       <dd>nsw</dd>
