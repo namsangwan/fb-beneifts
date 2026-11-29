@@ -1,6 +1,8 @@
 // 개인정보처리방침 페이지. 2026-11-29부터 이 Worker에서 제공한다.
 //
-// - PRIVACY_POLICY_HTML: 운영자가 출시한 모든 앱·웹에 공통으로 쓰는 방침(앱 이름 없음).
+// - PRIVACY_POLICY_HTML: 개발자 nsw가 출시한 모든 앱·웹에 공통으로 쓰는 방침.
+//   Google Play는 방침에 스토어 등록정보와 같은 개발자 이름·앱 이름이 있어야 한다(2026-11-29 반려).
+//   앱을 새로 출시하면 "적용 대상"의 앱 목록과 footer, tests/rendered-html.test.mjs에 이름을 추가한다.
 //   /privacy 와 예전 GitHub Pages 파일 이름 /nsw-privacy-policy.html 에서 제공한다.
 // - LEGACY_PRIVACY_POLICY_HTML: 2018-11-16 시행 방침. GitHub Pages(namsangwan.github.com)에 있던 파일 그대로.
 //   /privacy/2018-11-16 에서 "이전 방침"으로 제공한다.
@@ -106,7 +108,7 @@ export const PRIVACY_POLICY_HTML = `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>개인정보처리방침</title>
-<meta name="description" content="운영자가 제공하는 앱과 웹 서비스의 개인정보처리방침">
+<meta name="description" content="개발자 nsw가 Google Play에 출시한 앱(커피 할인 모아, ttamok, Jump Jam, LH 공공임대 알림)의 개인정보처리방침">
 <style>
   :root {
     --bg: #f7f6f3;
@@ -151,6 +153,10 @@ export const PRIVACY_POLICY_HTML = `<!DOCTYPE html>
     padding: 18px 20px; margin-bottom: 28px;
   }
   .summary h2 { margin-top: 0; }
+  .ident { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0; }
+  .ident dt { font-weight: 700; color: var(--muted); }
+  .ident dd { margin: 0; }
+  .ident ul { margin: 0; padding-left: 18px; }
   .summary ul { margin: 0; padding-left: 20px; }
   nav ol { margin: 0 0 32px; padding-left: 20px; columns: 2; column-gap: 32px; color: var(--muted); font-size: 15px; }
   @media (max-width: 560px) { nav ol { columns: 1; } }
@@ -179,12 +185,31 @@ export const PRIVACY_POLICY_HTML = `<!DOCTYPE html>
   <header>
     <h1>개인정보처리방침</h1>
     <p class="lead">
-      이 개인정보처리방침은 운영자(이하 "운영자")가 Google Play 등에 출시한 모든 앱과 관련 웹 서비스(이하 "서비스")에
+      이 개인정보처리방침은 Google Play 개발자 <strong>nsw</strong>(이하 "운영자")가 출시한 아래 앱과 관련 웹 서비스(이하 "서비스")에
       공통으로 적용됩니다. 운영자는 「개인정보 보호법」 등 관련 법령을 지키며, 이 방침으로 서비스가 어떤 정보를
       어떻게 다루는지 알려드립니다.
     </p>
     <div class="meta"><span>시행일 2026년 11월 29일</span><span>회원가입 없음</span></div>
   </header>
+
+  <div class="summary" id="apps">
+    <h2>적용 대상</h2>
+    <dl class="ident">
+      <dt>개발자</dt>
+      <dd>nsw (Google Play 개발자 이름)</dd>
+      <dt>앱</dt>
+      <dd>
+        <ul>
+          <li>커피 할인 모아</li>
+          <li>ttamok</li>
+          <li>Jump Jam</li>
+          <li>LH 공공임대 알림</li>
+        </ul>
+      </dd>
+      <dt>문의</dt>
+      <dd><a href="mailto:nsw.dev.help@gmail.com">nsw.dev.help@gmail.com</a></dd>
+    </dl>
+  </div>
 
   <div class="summary">
     <h2>한눈에 보기</h2>
@@ -348,6 +373,7 @@ export const PRIVACY_POLICY_HTML = `<!DOCTYPE html>
   <section id="contact">
     <h2>11. 개인정보 보호책임자</h2>
     <ul>
+      <li>개인정보 보호 담당: 개발자 nsw</li>
       <li>문의 이메일: <a href="mailto:nsw.dev.help@gmail.com">nsw.dev.help@gmail.com</a></li>
     </ul>
     <p>개인정보와 관련한 문의, 불만, 피해 구제는 위 연락처로 보내 주세요.</p>
@@ -373,7 +399,7 @@ export const PRIVACY_POLICY_HTML = `<!DOCTYPE html>
     </ul>
   </section>
 
-  <footer>개인정보처리방침 · 시행일 2026년 11월 29일</footer>
+  <footer>개발자 nsw · 커피 할인 모아 · ttamok · Jump Jam · LH 공공임대 알림 · 시행일 2026년 11월 29일</footer>
 </main>
 </body>
 </html>
