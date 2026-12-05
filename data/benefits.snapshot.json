@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-11-30T23:43:27.984Z",
-  "asOfDate": "2026-12-01",
-  "asOfLabel": "2026.12.01 08:43 KST",
+  "collectedAt": "2026-12-05T05:48:07.429Z",
+  "asOfDate": "2026-12-05",
+  "asOfLabel": "2026.12.05 14:47 KST",
   "warnings": [
     {
       "source": "toss",
@@ -159,10 +159,10 @@
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "sourceHash": "174c67defe798669d8f8fa2e9a7859c8700b90dbc0e5f000f9b9181397bbc5a4",
-      "collectedAt": "2026-11-30T23:43:25.058Z",
+      "collectedAt": "2026-12-05T05:48:04.116Z",
       "raw": "{\"brand\":\"던킨\",\"title\":\"던킨 50% 할인/적립\",\"periodText\":\"이벤트 기간: 2026년 12월 14일(월) 오전 9시~12월 18일(금) 오후 11시 59분\"}",
       "fit": 97,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "kt-membership-122",
@@ -181,10 +181,10 @@
       "source": "https://membership.kt.com/discount/partner/C21/122/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "sourceHash": "c0fc9aadd373a9177e72d9981ac348f6cfd18876eab0b1dfd834f9d07405629e",
-      "collectedAt": "2026-11-30T23:43:27.978Z",
+      "collectedAt": "2026-12-05T05:48:07.109Z",
       "raw": "{\"partner\":{\"seq\":null,\"daeCode\":\"C21\",\"jungCode\":\"122\",\"jungName\":\"비트커피\",\"dcCont\":null,\"dcContVip\":null,\"useCount\":null,\"memMilgDudGubun\":null,\"etc\":null,\"homepageUrl\":null,\"logPath\":null,\"display\":null,\"detGubun\":null,\"displayType\":null,\"priority\":0,\"regDate\":null,\"upDate\":null,\"delGubun\":null,\"dummy2\":null,\"etcPhone\":null,\"repImgPath\":null,\"joinType\":null,\"ideaUrl\":null,\"recordCount\":0,\"staffName\":null,\"newYn\":null,\"event\":null,\"priorityAll\":null,\"top10\":null,\"jungImgAlt\":null,\"dcContSub\":null,\"dcContSub2\":null,\"dcContVipSub\":null,\"dcContVipSub2\":null,\"button1\":null,\"buttonLink1\":null,\"buttonMlink1\":null,\"buttonColor1\":null,\"buttonMcolor1\":null,\"btn1PcDp\":null,\"btn1MobileDp\":null,\"button2\":null,\"buttonLink2\":null,\"buttonMlink2\":null,\"buttonColor2\":null,\"buttonMcolor2\":null,\"btn2PcDp\":null,\"btn2MobileDp\":null,\"button3\":null,\"buttonLink3\":null,\"buttonMlink3\":null,\"buttonColor3\":null,\"buttonMcolor3\":null,\"btn3PcDp\":null,\"btn3MobileDp\":null,\"doubleDcContSum\":null,\"doubleDcCont\":null,\"doubleMemMilgDud\":null,\"doubleUseCount\":null,\"doubleEtc\":null,\"doubleDisplayStartDate\":null,\"doubleDisplayEndDate\":null,\"doubleDcDisplay\":null,\"vipDcContSum\":null,\"vipDcCont\":null,\"vipMemMilgDud\":null,\"vipUseCount\":null,\"vipEtc\":null,\"vipDisplayStartDate\":null,\"vipDisplayEndDate\":null,\"vipDcDisplay\":null,\"vipDcPriority\":null,\"vvipDcContSum\":null,\"vvipDcCont\":null,\"vvipMemMilgDud\":null,\"vvipUseCount\":null,\"vvipEtc\":null,\"vvipDisplayStartDate\":null,\"vvipDisplayEndDate\":null,\"vvipDcDisplay\":null,\"vvipDcPriority\":null,\"vvipOnly\":null,\"dcContVvip\":null,\"dcContGold\":null,\"dcContAll\":null,\"aa\":null,\"vvipBnftPcLogPath\":null,\"vvipBnftMLogPath\":null,\"vvipBenefitSum\":null,\"vvipBenefitDisplay\":null,\"vvipBenefitStDt\":null,\"vvipBenefitEndDt\":null,\"vvipBenefitPriority\":null,\"vvipBenefitAlt\":null,\"vipBenefitSum\":null,\"vipBenefitDisplay\":null,\"vipBenefitStDt\":null,\"vipBenefitEndDt\":null,\"vipBenefitPriority\":null,\"canonicalUrl\":null,\"alternateUrl\":null,\"title\":null,\"description\":null,\"ogTitle\":null,\"ogDescription\":null},\"title\":\"전등급: 아메리카노 50% 할인\",\"period\":{\"startsAt\":null,\"validUntil\":null}}",
       "fit": 97,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "brand-paulbassett-06a2dcbd212f",
@@ -203,10 +203,32 @@
       "source": "https://www.baristapaulbassett.co.kr/whatsNews/event/View.pb?eventSeq=4647",
       "sourceLabel": "폴바셋 이벤트",
       "sourceHash": "14c3c785c71e55a00734e3a09d87af74323594a135ca584da87f42c31cdf1316",
-      "collectedAt": "2026-11-30T23:43:23.671Z",
+      "collectedAt": "2026-12-05T05:48:02.645Z",
       "raw": "{\"href\":\"https://www.baristapaulbassett.co.kr/whatsNews/event/View.pb?eventSeq=4647\",\"title\":\"자동충전이벤트\",\"description\":\"5만원 이상 자동충전 시, 1+1쿠폰 증정\"}",
       "fit": 89,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
+    },
+    {
+      "id": "brand-pascucci-78c372db4181",
+      "provider": "brand",
+      "pay": "브랜드",
+      "brand": "파스쿠찌",
+      "category": "커피",
+      "title": "[해피앱] 1+1 케이크 페어링 위크",
+      "value": "1+1",
+      "valueText": "[해피앱] 1+1 케이크 페어링 위크",
+      "condition": "브랜드 공식 이벤트",
+      "period": "2026.12.01 - 2026.12.07",
+      "startsAt": "2026-12-01",
+      "validUntil": "2026-12-07",
+      "notes": "2026.12.01-2026.12.07",
+      "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=1050",
+      "sourceLabel": "파스쿠찌 이벤트",
+      "sourceHash": "97a3a42caf1acef375490276ce609e10a2a62c703ee0fc6d29cc1e8116de5c36",
+      "collectedAt": "2026-12-05T05:48:03.570Z",
+      "raw": "{\"href\":\"eventView.asp?teSeq=1050\",\"title\":\"[해피앱] 1+1 케이크 페어링 위크\",\"periodText\":\"2026.12.01-2026.12.07\"}",
+      "fit": 89,
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "skt-tday-18967e13a1e0",
@@ -225,10 +247,10 @@
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "sourceHash": "18967e13a1e0b3dc5db2e15c44d75d7ce313f348fb9f6bb00fb6e9cc2e66ddfb",
-      "collectedAt": "2026-11-30T23:43:25.058Z",
+      "collectedAt": "2026-12-05T05:48:04.116Z",
       "raw": "{\"brand\":\"파리바게뜨\",\"title\":\"파리바게뜨 크리스마스 선물 6종 40% 할인(최대 8,000원 할인)\",\"periodText\":\"이벤트 기간: 2026년 12월14일(월) 오전 9시~12월 18일(금) 오후 11시 59분\"}",
       "fit": 89,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "skt-tday-86c5326d80e5",
@@ -247,20 +269,20 @@
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "sourceHash": "86c5326d80e59979b132a5f01d813c2c3e15d92893498b423dc5ecfd626cac5c",
-      "collectedAt": "2026-11-30T23:43:25.058Z",
+      "collectedAt": "2026-12-05T05:48:04.116Z",
       "raw": "{\"brand\":\"파리바게뜨\",\"title\":\"파리바게뜨 크리스마스 선물 6종 20% 할인(최대 6,000원 할인)\",\"periodText\":\"이벤트 기간: 2026년 12월14일(월) 오전 9시~12월 18일(금) 오후 11시 59분\"}",
       "fit": 89,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
-      "id": "skt-tday-4c535264e974",
+      "id": "skt-tday-310af8e06e8e",
       "provider": "skt",
       "pay": "SKT",
       "brand": "투썸플레이스",
       "category": "커피",
-      "title": "투썸플레이스 10,000원 이상 구매 시 35% 할인",
+      "title": "10,000원 이상 구매 시 35% 할인",
       "value": "35%",
-      "valueText": "투썸플레이스 10,000원 이상 구매 시 35% 할인",
+      "valueText": "10,000원 이상 구매 시 35% 할인",
       "condition": "SKT T멤버십 T day",
       "period": "2026.12.07 - 2026.12.11",
       "startsAt": "2026-12-07",
@@ -268,11 +290,11 @@
       "notes": "이벤트 기간: 2026년 12월 7일(월) 오전 9시~12월 11일(금) 오후 11시 59분",
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
-      "sourceHash": "4c535264e974c82dc8488cf7aa894c6e67ae7a57d3eb222253b1c4c9806539ee",
-      "collectedAt": "2026-11-30T23:43:25.056Z",
-      "raw": "{\"brand\":\"투썸플레이스\",\"title\":\"투썸플레이스 10,000원 이상 구매 시 35% 할인\",\"periodText\":\"이벤트 기간: 2026년 12월 7일(월) 오전 9시~12월 11일(금) 오후 11시 59분\"}",
+      "sourceHash": "310af8e06e8e3f5c3c267572c62e765be438b51dd1ae37179eea79c448e4bcbe",
+      "collectedAt": "2026-12-05T05:48:04.114Z",
+      "raw": "{\"brand\":\"투썸플레이스\",\"title\":\"10,000원 이상 구매 시 35% 할인\",\"periodText\":\"이벤트 기간: 2026년 12월 7일(월) 오전 9시~12월 11일(금) 오후 11시 59분\"}",
       "fit": 85,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "skt-tday-7c44803212fd",
@@ -291,10 +313,10 @@
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "sourceHash": "7c44803212fd901c7666a041fa4df1d206dc84f094985269938f12c9e5b51c87",
-      "collectedAt": "2026-11-30T23:43:25.058Z",
+      "collectedAt": "2026-12-05T05:48:04.116Z",
       "raw": "{\"brand\":\"던킨\",\"title\":\"던킨 30% 할인/적립\",\"periodText\":\"이벤트 기간: 2026년 12월 14일(월) 오전 9시~12월 18일(금) 오후 11시 59분\"}",
       "fit": 85,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "skt-tday-c97b02d9ee64",
@@ -313,10 +335,10 @@
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "sourceHash": "c97b02d9ee64a75a2074ef36c6964d889f2a9984901c8bc457e50ce0f884dd0a",
-      "collectedAt": "2026-11-30T23:43:25.059Z",
+      "collectedAt": "2026-12-05T05:48:04.116Z",
       "raw": "{\"brand\":\"파스쿠찌\",\"title\":\"파스쿠찌 10,000원 이상 구매 시 40% 할인\",\"periodText\":\"이벤트 기간: 2026년 12월 30일(수) 오전 9시~오후 11시 59분\"}",
       "fit": 85,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "naver-24278798653811",
@@ -334,33 +356,33 @@
       "notes": "기간 내 1인 3만원 한도 적립 일부 입점 매장에서는 혜택 적용 불가",
       "source": "https://pay.naver.com/benefit/payment/detail/24278798653811",
       "sourceLabel": "네이버페이 상세",
-      "sourceHash": "5410a47b8d08341b8c7dd0bb56ac9493e65bfe36927be0ceaa99edb0a23558d8",
-      "collectedAt": "2026-11-30T23:43:24.533Z",
-      "raw": "{\"promotionSeq\":24278798653811,\"promotionName\":\"테라로사\",\"promotionDescription\":\"포인트·머니 1만원 이상 결제 시\",\"autoAcmYn\":false,\"acmRate\":null,\"acmAmount\":null,\"applyBasisAmount\":null,\"payMethodType\":null,\"limitAcmCount\":null,\"limitAcmAmount\":null,\"exposeTitle\":\"50% 적립\",\"logoImageUrl\":\"https://phinf.pstatic.net/checkout/20261130_154/1796046540180SfUHB_PNG/promotionImageTempFile8261681912446989221.png\",\"linkUrl\":\"https://m.blog.naver.com/nv_npay/224483326211\",\"directLandingYn\":true,\"detailUrl\":\"https://pay.naver.com/benefit/payment/detail/24278798653811\",\"promotionStartDateTime\":1796050800000,\"promotionEndDateTime\":1796655599000,\"priority\":1,\"cardCompanyCode\":null,\"ctaText\":\"자세히 보기\",\"cautionText\":\"기간 내 1인 3만원 한도 적립\\n일부 입점 매장에서는 혜택 적용 불가\\n시스템 상황으로 적립 지연될 수 있으며, 3시간 이내로 적립 예정\\n자세한 내용은 매장 안내 참조\",\"expectConfirmDate\":null,\"exceedBudgetYn\":false,\"fucMembershipYn\":null,\"targetYn\":null,\"confirmDate\":null,\"categoryText\":\"현장결제\",\"exposeYn\":true,\"cardCompanyName\":null,\"cautionTextLines\":[\"기간 내 1인 3만원 한도 적립\",\"일부 입점 매장에서는 혜택 적용 불가\",\"시스템 상황으로 적립 지연될 수 있으며, 3시간 이내로 적립 예정\",\"자세한 내용은 매장 안내 참조\"],\"payMethodTypeName\":null,\"phase\":\"D_N\",\"badge\":{\"text\":\"D-6\",\"color\":\"green\"}}",
+      "sourceHash": "c01f4950e3ba020f04383cc9fdec7a31b29fd5a5768a59312b26b9567fd3a860",
+      "collectedAt": "2026-12-05T05:48:03.612Z",
+      "raw": "{\"promotionSeq\":24278798653811,\"promotionName\":\"테라로사\",\"promotionDescription\":\"포인트·머니 1만원 이상 결제 시\",\"autoAcmYn\":false,\"acmRate\":null,\"acmAmount\":null,\"applyBasisAmount\":null,\"payMethodType\":null,\"limitAcmCount\":null,\"limitAcmAmount\":null,\"exposeTitle\":\"50% 적립\",\"logoImageUrl\":\"https://phinf.pstatic.net/checkout/20261130_154/1796046540180SfUHB_PNG/promotionImageTempFile8261681912446989221.png\",\"linkUrl\":\"https://m.blog.naver.com/nv_npay/224483326211\",\"directLandingYn\":true,\"detailUrl\":\"https://pay.naver.com/benefit/payment/detail/24278798653811\",\"promotionStartDateTime\":1796050800000,\"promotionEndDateTime\":1796655599000,\"priority\":1,\"cardCompanyCode\":null,\"ctaText\":\"자세히 보기\",\"cautionText\":\"기간 내 1인 3만원 한도 적립\\n일부 입점 매장에서는 혜택 적용 불가\\n시스템 상황으로 적립 지연될 수 있으며, 3시간 이내로 적립 예정\\n자세한 내용은 매장 안내 참조\",\"expectConfirmDate\":null,\"exceedBudgetYn\":false,\"fucMembershipYn\":null,\"targetYn\":null,\"confirmDate\":null,\"categoryText\":\"현장결제\",\"exposeYn\":true,\"cardCompanyName\":null,\"cautionTextLines\":[\"기간 내 1인 3만원 한도 적립\",\"일부 입점 매장에서는 혜택 적용 불가\",\"시스템 상황으로 적립 지연될 수 있으며, 3시간 이내로 적립 예정\",\"자세한 내용은 매장 안내 참조\"],\"payMethodTypeName\":null,\"phase\":\"D_N\",\"badge\":{\"text\":\"D-2\",\"color\":\"green\"}}",
       "fit": 83,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
-      "id": "naver-24278798653738",
-      "provider": "naverpay",
-      "pay": "네이버페이",
-      "brand": "쉐이크쉑",
-      "category": "기타",
-      "title": "Npay QR 결제 시 50% 할인",
-      "value": "50%",
-      "valueText": "50% 할인",
-      "condition": "Npay QR 결제 시",
-      "period": "2026.12.01 - 2026.12.04",
+      "id": "brand-pascucci-a4c767abda13",
+      "provider": "brand",
+      "pay": "브랜드",
+      "brand": "파스쿠찌",
+      "category": "커피",
+      "title": "[T 멤버십] VIP only! 오후 5시~밤 12시 홀케이크 40% OFF",
+      "value": "40%",
+      "valueText": "[T 멤버십] VIP only! 오후 5시~밤 12시 홀케이크 40% OFF",
+      "condition": "브랜드 공식 이벤트",
+      "period": "2026.12.01 - 2026.12.31",
       "startsAt": "2026-12-01",
-      "validUntil": "2026-12-04",
-      "notes": "최대 8천원 할인 인천공항 T1, T2점은 행사매장에서 제외",
-      "source": "https://pay.naver.com/benefit/payment/detail/24278798653738",
-      "sourceLabel": "네이버페이 상세",
-      "sourceHash": "abcac42c4c87b85616f3a366b42b95feec06809ed1be96eac468a11515ca69db",
-      "collectedAt": "2026-11-30T23:43:24.535Z",
-      "raw": "{\"promotionSeq\":24278798653738,\"promotionName\":\"쉐이크쉑\",\"promotionDescription\":\"Npay QR 결제 시\",\"autoAcmYn\":false,\"acmRate\":null,\"acmAmount\":null,\"applyBasisAmount\":null,\"payMethodType\":null,\"limitAcmCount\":null,\"limitAcmAmount\":null,\"exposeTitle\":\"50% 할인\",\"logoImageUrl\":\"https://phinf.pstatic.net/checkout/20260311_41/1773211019313mzL38_PNG/promotionImageTempFile10255175700516002323.png\",\"linkUrl\":\"https://m.blog.naver.com/nv_npay/224491047050\",\"directLandingYn\":true,\"detailUrl\":\"https://pay.naver.com/benefit/payment/detail/24278798653738\",\"promotionStartDateTime\":1796050800000,\"promotionEndDateTime\":1796396399000,\"priority\":99,\"cardCompanyCode\":null,\"ctaText\":\"자세히 보기\",\"cautionText\":\"최대 8천원 할인\\n인천공항 T1, T2점은 행사매장에서 제외\\n전 제품 가능 (세트 메뉴 포함 할인)\\n타 행사, 제휴 할인, 모바일상품권, 타 쿠폰 중복 불가\\n자세한 내용은 매장 안내 참조\",\"expectConfirmDate\":null,\"exceedBudgetYn\":false,\"fucMembershipYn\":null,\"targetYn\":null,\"confirmDate\":null,\"categoryText\":\"현장결제\",\"exposeYn\":true,\"cardCompanyName\":null,\"cautionTextLines\":[\"최대 8천원 할인\",\"인천공항 T1, T2점은 행사매장에서 제외\",\"전 제품 가능 (세트 메뉴 포함 할인)\",\"타 행사, 제휴 할인, 모바일상품권, 타 쿠폰 중복 불가\",\"자세한 내용은 매장 안내 참조\"],\"payMethodTypeName\":null,\"phase\":\"D_N\",\"badge\":{\"text\":\"D-3\",\"color\":\"green\"}}",
+      "validUntil": "2026-12-31",
+      "notes": "2026.12.01-2026.12.31",
+      "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=1036",
+      "sourceLabel": "파스쿠찌 이벤트",
+      "sourceHash": "375c20483806bd8756c71dadc2268435d552d10332e939d1e98c4b6afcb18257",
+      "collectedAt": "2026-12-05T05:48:03.570Z",
+      "raw": "{\"href\":\"eventView.asp?teSeq=1036\",\"title\":\"[T 멤버십] VIP only! 오후 5시~밤 12시 홀케이크 40% OFF\",\"periodText\":\"2026.12.01-2026.12.31\"}",
       "fit": 83,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "kt-membership-78",
@@ -379,10 +401,10 @@
       "source": "https://membership.kt.com/discount/partner/C21/78/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "sourceHash": "88a1902d32d0ed5ceb7230291e56e9a8b8f6403744fef68df3e073b50aa13b37",
-      "collectedAt": "2026-11-30T23:43:27.975Z",
+      "collectedAt": "2026-12-05T05:48:07.106Z",
       "raw": "{\"partner\":{\"seq\":null,\"daeCode\":\"C21\",\"jungCode\":\"78\",\"jungName\":\"던킨\",\"dcCont\":null,\"dcContVip\":null,\"useCount\":null,\"memMilgDudGubun\":null,\"etc\":null,\"homepageUrl\":null,\"logPath\":null,\"display\":null,\"detGubun\":null,\"displayType\":null,\"priority\":0,\"regDate\":null,\"upDate\":null,\"delGubun\":null,\"dummy2\":null,\"etcPhone\":null,\"repImgPath\":null,\"joinType\":null,\"ideaUrl\":null,\"recordCount\":0,\"staffName\":null,\"newYn\":null,\"event\":null,\"priorityAll\":null,\"top10\":null,\"jungImgAlt\":null,\"dcContSub\":null,\"dcContSub2\":null,\"dcContVipSub\":null,\"dcContVipSub2\":null,\"button1\":null,\"buttonLink1\":null,\"buttonMlink1\":null,\"buttonColor1\":null,\"buttonMcolor1\":null,\"btn1PcDp\":null,\"btn1MobileDp\":null,\"button2\":null,\"buttonLink2\":null,\"buttonMlink2\":null,\"buttonColor2\":null,\"buttonMcolor2\":null,\"btn2PcDp\":null,\"btn2MobileDp\":null,\"button3\":null,\"buttonLink3\":null,\"buttonMlink3\":null,\"buttonColor3\":null,\"buttonMcolor3\":null,\"btn3PcDp\":null,\"btn3MobileDp\":null,\"doubleDcContSum\":null,\"doubleDcCont\":null,\"doubleMemMilgDud\":null,\"doubleUseCount\":null,\"doubleEtc\":null,\"doubleDisplayStartDate\":null,\"doubleDisplayEndDate\":null,\"doubleDcDisplay\":null,\"vipDcContSum\":null,\"vipDcCont\":null,\"vipMemMilgDud\":null,\"vipUseCount\":null,\"vipEtc\":null,\"vipDisplayStartDate\":null,\"vipDisplayEndDate\":null,\"vipDcDisplay\":null,\"vipDcPriority\":null,\"vvipDcContSum\":null,\"vvipDcCont\":null,\"vvipMemMilgDud\":null,\"vvipUseCount\":null,\"vvipEtc\":null,\"vvipDisplayStartDate\":null,\"vvipDisplayEndDate\":null,\"vvipDcDisplay\":null,\"vvipDcPriority\":null,\"vvipOnly\":null,\"dcContVvip\":null,\"dcContGold\":null,\"dcContAll\":null,\"aa\":null,\"vvipBnftPcLogPath\":null,\"vvipBnftMLogPath\":null,\"vvipBenefitSum\":null,\"vvipBenefitDisplay\":null,\"vvipBenefitStDt\":null,\"vvipBenefitEndDt\":null,\"vvipBenefitPriority\":null,\"vvipBenefitAlt\":null,\"vipBenefitSum\":null,\"vipBenefitDisplay\":null,\"vipBenefitStDt\":null,\"vipBenefitEndDt\":null,\"vipBenefitPriority\":null,\"canonicalUrl\":null,\"alternateUrl\":null,\"title\":null,\"description\":null,\"ogTitle\":null,\"ogDescription\":null},\"title\":\"VVIP: [V/VIP 초이스] 아메리카노(S)＋글레이즈드 무료 / VIP: [V/VIP 초이스] 아메리카노(S)＋글레이즈드 무료\",\"period\":{\"startsAt\":null,\"validUntil\":null}}",
       "fit": 83,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "kt-membership-63",
@@ -401,10 +423,10 @@
       "source": "https://membership.kt.com/discount/partner/C21/63/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "sourceHash": "fd37062caf6df912678a34058eaa7e46e8d4057a274fdda446bcffaffbdc6a84",
-      "collectedAt": "2026-11-30T23:43:27.976Z",
+      "collectedAt": "2026-12-05T05:48:07.108Z",
       "raw": "{\"partner\":{\"seq\":null,\"daeCode\":\"C21\",\"jungCode\":\"63\",\"jungName\":\"메가MGC커피\",\"dcCont\":null,\"dcContVip\":null,\"useCount\":null,\"memMilgDudGubun\":null,\"etc\":null,\"homepageUrl\":null,\"logPath\":null,\"display\":null,\"detGubun\":null,\"displayType\":null,\"priority\":0,\"regDate\":null,\"upDate\":null,\"delGubun\":null,\"dummy2\":null,\"etcPhone\":null,\"repImgPath\":null,\"joinType\":null,\"ideaUrl\":null,\"recordCount\":0,\"staffName\":null,\"newYn\":null,\"event\":null,\"priorityAll\":null,\"top10\":null,\"jungImgAlt\":null,\"dcContSub\":null,\"dcContSub2\":null,\"dcContVipSub\":null,\"dcContVipSub2\":null,\"button1\":null,\"buttonLink1\":null,\"buttonMlink1\":null,\"buttonColor1\":null,\"buttonMcolor1\":null,\"btn1PcDp\":null,\"btn1MobileDp\":null,\"button2\":null,\"buttonLink2\":null,\"buttonMlink2\":null,\"buttonColor2\":null,\"buttonMcolor2\":null,\"btn2PcDp\":null,\"btn2MobileDp\":null,\"button3\":null,\"buttonLink3\":null,\"buttonMlink3\":null,\"buttonColor3\":null,\"buttonMcolor3\":null,\"btn3PcDp\":null,\"btn3MobileDp\":null,\"doubleDcContSum\":null,\"doubleDcCont\":null,\"doubleMemMilgDud\":null,\"doubleUseCount\":null,\"doubleEtc\":null,\"doubleDisplayStartDate\":null,\"doubleDisplayEndDate\":null,\"doubleDcDisplay\":null,\"vipDcContSum\":null,\"vipDcCont\":null,\"vipMemMilgDud\":null,\"vipUseCount\":null,\"vipEtc\":null,\"vipDisplayStartDate\":null,\"vipDisplayEndDate\":null,\"vipDcDisplay\":null,\"vipDcPriority\":null,\"vvipDcContSum\":null,\"vvipDcCont\":null,\"vvipMemMilgDud\":null,\"vvipUseCount\":null,\"vvipEtc\":null,\"vvipDisplayStartDate\":null,\"vvipDisplayEndDate\":null,\"vvipDcDisplay\":null,\"vvipDcPriority\":null,\"vvipOnly\":null,\"dcContVvip\":null,\"dcContGold\":null,\"dcContAll\":null,\"aa\":null,\"vvipBnftPcLogPath\":null,\"vvipBnftMLogPath\":null,\"vvipBenefitSum\":null,\"vvipBenefitDisplay\":null,\"vvipBenefitStDt\":null,\"vvipBenefitEndDt\":null,\"vvipBenefitPriority\":null,\"vvipBenefitAlt\":null,\"vipBenefitSum\":null,\"vipBenefitDisplay\":null,\"vipBenefitStDt\":null,\"vipBenefitEndDt\":null,\"vipBenefitPriority\":null,\"canonicalUrl\":null,\"alternateUrl\":null,\"title\":null,\"description\":null,\"ogTitle\":null,\"ogDescription\":null},\"title\":\"전등급: [상시] ICE 아메리카노 구매 시 500원 할인(3장) [OTTX메가MGC커피] 500원 할인쿠폰 2장 / VVIP: [V/VIP 초이스] 아메리카노(HOT/ICE) 2잔 무료 / VIP: [V/VIP 초이스] 아메리카노(HOT/ICE) 2잔 무료\",\"period\":{\"startsAt\":null,\"validUntil\":null}}",
       "fit": 83,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "kt-membership-59",
@@ -412,9 +434,9 @@
       "pay": "KT",
       "brand": "스타벅스",
       "category": "커피",
-      "title": "전등급: [상시]사이즈업 / VVIP: [VVIP생일] 생일 조각케이크＋아메리카노 2잔 무료 [V/VIP 초이스] 아메리카노 Short 무료 또는 4,000원 할인 / VIP: [V/VIP 초이스] 아메리카노 Short 무료 또는 4,000원 할인",
+      "title": "전등급: [달.달.혜택] 아메리카노 1＋1 [상시]사이즈업 / VVIP: [VVIP생일] 생일 조각케이크＋아메리카노 2잔 무료 [V/VIP 초이스] 아메리카노 Short 무료 또는 4,000원 할인 / VIP: [V/VIP 초이스] 아메리카노 Short 무료 또는 4,000원 할인",
       "value": "4,000원",
-      "valueText": "전등급: [상시]사이즈업 / VVIP: [VVIP생일] 생일 조각케이크＋아메리카노 2잔 무료 [V/VIP 초이스] 아메리카노 Short 무료 또는 4,000원 할인 / VIP: [V/VIP 초이스] 아메리카노 Short 무료 또는 4,000원 할인",
+      "valueText": "전등급: [달.달.혜택] 아메리카노 1＋1 [상시]사이즈업 / VVIP: [VVIP생일] 생일 조각케이크＋아메리카노 2잔 무료 [V/VIP 초이스] 아메리카노 Short 무료 또는 4,000원 할인 / VIP: [V/VIP 초이스] 아메리카노 Short 무료 또는 4,000원 할인",
       "condition": "KT 멤버십 등급별 혜택",
       "period": "2026-12-31까지",
       "startsAt": null,
@@ -422,11 +444,11 @@
       "notes": "KT 멤버십 공식 제휴 브랜드 상세에서 확인.",
       "source": "https://membership.kt.com/discount/partner/C21/59/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
-      "sourceHash": "aa3a44a558587d0521166418ae14c9eb992de94ae3fad1491f3571a6a9257d73",
-      "collectedAt": "2026-11-30T23:43:27.978Z",
-      "raw": "{\"partner\":{\"seq\":null,\"daeCode\":\"C21\",\"jungCode\":\"59\",\"jungName\":\"스타벅스\",\"dcCont\":null,\"dcContVip\":null,\"useCount\":null,\"memMilgDudGubun\":null,\"etc\":null,\"homepageUrl\":null,\"logPath\":null,\"display\":null,\"detGubun\":null,\"displayType\":null,\"priority\":0,\"regDate\":null,\"upDate\":null,\"delGubun\":null,\"dummy2\":null,\"etcPhone\":null,\"repImgPath\":null,\"joinType\":null,\"ideaUrl\":null,\"recordCount\":0,\"staffName\":null,\"newYn\":null,\"event\":null,\"priorityAll\":null,\"top10\":null,\"jungImgAlt\":null,\"dcContSub\":null,\"dcContSub2\":null,\"dcContVipSub\":null,\"dcContVipSub2\":null,\"button1\":null,\"buttonLink1\":null,\"buttonMlink1\":null,\"buttonColor1\":null,\"buttonMcolor1\":null,\"btn1PcDp\":null,\"btn1MobileDp\":null,\"button2\":null,\"buttonLink2\":null,\"buttonMlink2\":null,\"buttonColor2\":null,\"buttonMcolor2\":null,\"btn2PcDp\":null,\"btn2MobileDp\":null,\"button3\":null,\"buttonLink3\":null,\"buttonMlink3\":null,\"buttonColor3\":null,\"buttonMcolor3\":null,\"btn3PcDp\":null,\"btn3MobileDp\":null,\"doubleDcContSum\":null,\"doubleDcCont\":null,\"doubleMemMilgDud\":null,\"doubleUseCount\":null,\"doubleEtc\":null,\"doubleDisplayStartDate\":null,\"doubleDisplayEndDate\":null,\"doubleDcDisplay\":null,\"vipDcContSum\":null,\"vipDcCont\":null,\"vipMemMilgDud\":null,\"vipUseCount\":null,\"vipEtc\":null,\"vipDisplayStartDate\":null,\"vipDisplayEndDate\":null,\"vipDcDisplay\":null,\"vipDcPriority\":null,\"vvipDcContSum\":null,\"vvipDcCont\":null,\"vvipMemMilgDud\":null,\"vvipUseCount\":null,\"vvipEtc\":null,\"vvipDisplayStartDate\":null,\"vvipDisplayEndDate\":null,\"vvipDcDisplay\":null,\"vvipDcPriority\":null,\"vvipOnly\":null,\"dcContVvip\":null,\"dcContGold\":null,\"dcContAll\":null,\"aa\":null,\"vvipBnftPcLogPath\":null,\"vvipBnftMLogPath\":null,\"vvipBenefitSum\":null,\"vvipBenefitDisplay\":null,\"vvipBenefitStDt\":null,\"vvipBenefitEndDt\":null,\"vvipBenefitPriority\":null,\"vvipBenefitAlt\":null,\"vipBenefitSum\":null,\"vipBenefitDisplay\":null,\"vipBenefitStDt\":null,\"vipBenefitEndDt\":null,\"vipBenefitPriority\":null,\"canonicalUrl\":null,\"alternateUrl\":null,\"title\":null,\"description\":null,\"ogTitle\":null,\"ogDescription\":null},\"title\":\"전등급: [상시]사이즈업 / VVIP: [VVIP생일] 생일 조각케이크＋아메리카노 2잔 무료 [V/VIP 초이스] 아메리카노 Short 무료 또는 4,000원 할인 / VIP: [V/VIP 초이스] 아메리카노 Short 무료 또는 4,000원 할인\",\"period\":{\"startsAt\":null,\"validUntil\":\"2026-12-31\"}}",
+      "sourceHash": "c8c17b8125ec93c19d1e114bbe1baf0d427be1294a0ab0593d092e6bb72427c2",
+      "collectedAt": "2026-12-05T05:48:07.109Z",
+      "raw": "{\"partner\":{\"seq\":null,\"daeCode\":\"C21\",\"jungCode\":\"59\",\"jungName\":\"스타벅스\",\"dcCont\":null,\"dcContVip\":null,\"useCount\":null,\"memMilgDudGubun\":null,\"etc\":null,\"homepageUrl\":null,\"logPath\":null,\"display\":null,\"detGubun\":null,\"displayType\":null,\"priority\":0,\"regDate\":null,\"upDate\":null,\"delGubun\":null,\"dummy2\":null,\"etcPhone\":null,\"repImgPath\":null,\"joinType\":null,\"ideaUrl\":null,\"recordCount\":0,\"staffName\":null,\"newYn\":null,\"event\":null,\"priorityAll\":null,\"top10\":null,\"jungImgAlt\":null,\"dcContSub\":null,\"dcContSub2\":null,\"dcContVipSub\":null,\"dcContVipSub2\":null,\"button1\":null,\"buttonLink1\":null,\"buttonMlink1\":null,\"buttonColor1\":null,\"buttonMcolor1\":null,\"btn1PcDp\":null,\"btn1MobileDp\":null,\"button2\":null,\"buttonLink2\":null,\"buttonMlink2\":null,\"buttonColor2\":null,\"buttonMcolor2\":null,\"btn2PcDp\":null,\"btn2MobileDp\":null,\"button3\":null,\"buttonLink3\":null,\"buttonMlink3\":null,\"buttonColor3\":null,\"buttonMcolor3\":null,\"btn3PcDp\":null,\"btn3MobileDp\":null,\"doubleDcContSum\":null,\"doubleDcCont\":null,\"doubleMemMilgDud\":null,\"doubleUseCount\":null,\"doubleEtc\":null,\"doubleDisplayStartDate\":null,\"doubleDisplayEndDate\":null,\"doubleDcDisplay\":null,\"vipDcContSum\":null,\"vipDcCont\":null,\"vipMemMilgDud\":null,\"vipUseCount\":null,\"vipEtc\":null,\"vipDisplayStartDate\":null,\"vipDisplayEndDate\":null,\"vipDcDisplay\":null,\"vipDcPriority\":null,\"vvipDcContSum\":null,\"vvipDcCont\":null,\"vvipMemMilgDud\":null,\"vvipUseCount\":null,\"vvipEtc\":null,\"vvipDisplayStartDate\":null,\"vvipDisplayEndDate\":null,\"vvipDcDisplay\":null,\"vvipDcPriority\":null,\"vvipOnly\":null,\"dcContVvip\":null,\"dcContGold\":null,\"dcContAll\":null,\"aa\":null,\"vvipBnftPcLogPath\":null,\"vvipBnftMLogPath\":null,\"vvipBenefitSum\":null,\"vvipBenefitDisplay\":null,\"vvipBenefitStDt\":null,\"vvipBenefitEndDt\":null,\"vvipBenefitPriority\":null,\"vvipBenefitAlt\":null,\"vipBenefitSum\":null,\"vipBenefitDisplay\":null,\"vipBenefitStDt\":null,\"vipBenefitEndDt\":null,\"vipBenefitPriority\":null,\"canonicalUrl\":null,\"alternateUrl\":null,\"title\":null,\"description\":null,\"ogTitle\":null,\"ogDescription\":null},\"title\":\"전등급: [달.달.혜택] 아메리카노 1＋1 [상시]사이즈업 / VVIP: [VVIP생일] 생일 조각케이크＋아메리카노 2잔 무료 [V/VIP 초이스] 아메리카노 Short 무료 또는 4,000원 할인 / VIP: [V/VIP 초이스] 아메리카노 Short 무료 또는 4,000원 할인\",\"period\":{\"startsAt\":null,\"validUntil\":\"2026-12-31\"}}",
       "fit": 83,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "kt-membership-81",
@@ -445,10 +467,54 @@
       "source": "https://membership.kt.com/discount/partner/C21/81/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "sourceHash": "540a8cf10605a1fbb0cb1d27fc2bfe4c17e575c60533d390b0350939183023a4",
-      "collectedAt": "2026-11-30T23:43:27.980Z",
+      "collectedAt": "2026-12-05T05:48:07.110Z",
       "raw": "{\"partner\":{\"seq\":null,\"daeCode\":\"C21\",\"jungCode\":\"81\",\"jungName\":\"할리스\",\"dcCont\":null,\"dcContVip\":null,\"useCount\":null,\"memMilgDudGubun\":null,\"etc\":null,\"homepageUrl\":null,\"logPath\":null,\"display\":null,\"detGubun\":null,\"displayType\":null,\"priority\":0,\"regDate\":null,\"upDate\":null,\"delGubun\":null,\"dummy2\":null,\"etcPhone\":null,\"repImgPath\":null,\"joinType\":null,\"ideaUrl\":null,\"recordCount\":0,\"staffName\":null,\"newYn\":null,\"event\":null,\"priorityAll\":null,\"top10\":null,\"jungImgAlt\":null,\"dcContSub\":null,\"dcContSub2\":null,\"dcContVipSub\":null,\"dcContVipSub2\":null,\"button1\":null,\"buttonLink1\":null,\"buttonMlink1\":null,\"buttonColor1\":null,\"buttonMcolor1\":null,\"btn1PcDp\":null,\"btn1MobileDp\":null,\"button2\":null,\"buttonLink2\":null,\"buttonMlink2\":null,\"buttonColor2\":null,\"buttonMcolor2\":null,\"btn2PcDp\":null,\"btn2MobileDp\":null,\"button3\":null,\"buttonLink3\":null,\"buttonMlink3\":null,\"buttonColor3\":null,\"buttonMcolor3\":null,\"btn3PcDp\":null,\"btn3MobileDp\":null,\"doubleDcContSum\":null,\"doubleDcCont\":null,\"doubleMemMilgDud\":null,\"doubleUseCount\":null,\"doubleEtc\":null,\"doubleDisplayStartDate\":null,\"doubleDisplayEndDate\":null,\"doubleDcDisplay\":null,\"vipDcContSum\":null,\"vipDcCont\":null,\"vipMemMilgDud\":null,\"vipUseCount\":null,\"vipEtc\":null,\"vipDisplayStartDate\":null,\"vipDisplayEndDate\":null,\"vipDcDisplay\":null,\"vipDcPriority\":null,\"vvipDcContSum\":null,\"vvipDcCont\":null,\"vvipMemMilgDud\":null,\"vvipUseCount\":null,\"vvipEtc\":null,\"vvipDisplayStartDate\":null,\"vvipDisplayEndDate\":null,\"vvipDcDisplay\":null,\"vvipDcPriority\":null,\"vvipOnly\":null,\"dcContVvip\":null,\"dcContGold\":null,\"dcContAll\":null,\"aa\":null,\"vvipBnftPcLogPath\":null,\"vvipBnftMLogPath\":null,\"vvipBenefitSum\":null,\"vvipBenefitDisplay\":null,\"vvipBenefitStDt\":null,\"vvipBenefitEndDt\":null,\"vvipBenefitPriority\":null,\"vvipBenefitAlt\":null,\"vipBenefitSum\":null,\"vipBenefitDisplay\":null,\"vipBenefitStDt\":null,\"vipBenefitEndDt\":null,\"vipBenefitPriority\":null,\"canonicalUrl\":null,\"alternateUrl\":null,\"title\":null,\"description\":null,\"ogTitle\":null,\"ogDescription\":null},\"title\":\"VVIP: [VVIP 초이스] 커피 2잔＋휘낭시에 2개 세트 무료 / VIP: [생일] 바닐라 딜라이트(R) 1잔(생일 당월 한정)\",\"period\":{\"startsAt\":null,\"validUntil\":\"2026-12-31\"}}",
       "fit": 83,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
+    },
+    {
+      "id": "kt-membership-60",
+      "provider": "kt",
+      "pay": "KT",
+      "brand": "뚜레쥬르",
+      "category": "베이커리",
+      "title": "전등급: [달.달.혜택] 4천원 할인(1만원 이상 구매 시) / VVIP: [상시]1,000원당 150원 할인 / VIP: [상시]1,000원당 150원 할인 / Gold: [상시]1,000원당 100원 할인 / 일반: [상시]1,000원당 100원 할인",
+      "value": "최대15%",
+      "valueText": "전등급: [달.달.혜택] 4천원 할인(1만원 이상 구매 시) / VVIP: [상시]1,000원당 150원 할인 / VIP: [상시]1,000원당 150원 할인 / Gold: [상시]1,000원당 100원 할인 / 일반: [상시]1,000원당 100원 할인",
+      "condition": "KT 멤버십 등급별 혜택",
+      "period": "2026.12.01 - 2026.12.31",
+      "startsAt": "2026-12-01",
+      "validUntil": "2026-12-31",
+      "notes": "KT 멤버십 공식 제휴 브랜드 상세에서 확인.",
+      "source": "https://membership.kt.com/discount/partner/C21/60/PartnerDetail.do",
+      "sourceLabel": "KT 멤버십",
+      "sourceHash": "8f8258584499e8fa4c5b23ebcda88d813ec525c25ff9453a7c8b0b18bacf7337",
+      "collectedAt": "2026-12-05T05:48:07.108Z",
+      "raw": "{\"partner\":{\"seq\":null,\"daeCode\":\"C21\",\"jungCode\":\"60\",\"jungName\":\"뚜레쥬르\",\"dcCont\":null,\"dcContVip\":null,\"useCount\":null,\"memMilgDudGubun\":null,\"etc\":null,\"homepageUrl\":null,\"logPath\":null,\"display\":null,\"detGubun\":null,\"displayType\":null,\"priority\":0,\"regDate\":null,\"upDate\":null,\"delGubun\":null,\"dummy2\":null,\"etcPhone\":null,\"repImgPath\":null,\"joinType\":null,\"ideaUrl\":null,\"recordCount\":0,\"staffName\":null,\"newYn\":null,\"event\":null,\"priorityAll\":null,\"top10\":null,\"jungImgAlt\":null,\"dcContSub\":null,\"dcContSub2\":null,\"dcContVipSub\":null,\"dcContVipSub2\":null,\"button1\":null,\"buttonLink1\":null,\"buttonMlink1\":null,\"buttonColor1\":null,\"buttonMcolor1\":null,\"btn1PcDp\":null,\"btn1MobileDp\":null,\"button2\":null,\"buttonLink2\":null,\"buttonMlink2\":null,\"buttonColor2\":null,\"buttonMcolor2\":null,\"btn2PcDp\":null,\"btn2MobileDp\":null,\"button3\":null,\"buttonLink3\":null,\"buttonMlink3\":null,\"buttonColor3\":null,\"buttonMcolor3\":null,\"btn3PcDp\":null,\"btn3MobileDp\":null,\"doubleDcContSum\":null,\"doubleDcCont\":null,\"doubleMemMilgDud\":null,\"doubleUseCount\":null,\"doubleEtc\":null,\"doubleDisplayStartDate\":null,\"doubleDisplayEndDate\":null,\"doubleDcDisplay\":null,\"vipDcContSum\":null,\"vipDcCont\":null,\"vipMemMilgDud\":null,\"vipUseCount\":null,\"vipEtc\":null,\"vipDisplayStartDate\":null,\"vipDisplayEndDate\":null,\"vipDcDisplay\":null,\"vipDcPriority\":null,\"vvipDcContSum\":null,\"vvipDcCont\":null,\"vvipMemMilgDud\":null,\"vvipUseCount\":null,\"vvipEtc\":null,\"vvipDisplayStartDate\":null,\"vvipDisplayEndDate\":null,\"vvipDcDisplay\":null,\"vvipDcPriority\":null,\"vvipOnly\":null,\"dcContVvip\":null,\"dcContGold\":null,\"dcContAll\":null,\"aa\":null,\"vvipBnftPcLogPath\":null,\"vvipBnftMLogPath\":null,\"vvipBenefitSum\":null,\"vvipBenefitDisplay\":null,\"vvipBenefitStDt\":null,\"vvipBenefitEndDt\":null,\"vvipBenefitPriority\":null,\"vvipBenefitAlt\":null,\"vipBenefitSum\":null,\"vipBenefitDisplay\":null,\"vipBenefitStDt\":null,\"vipBenefitEndDt\":null,\"vipBenefitPriority\":null,\"canonicalUrl\":null,\"alternateUrl\":null,\"title\":null,\"description\":null,\"ogTitle\":null,\"ogDescription\":null},\"title\":\"전등급: [달.달.혜택] 4천원 할인(1만원 이상 구매 시) / VVIP: [상시]1,000원당 150원 할인 / VIP: [상시]1,000원당 150원 할인 / Gold: [상시]1,000원당 100원 할인 / 일반: [상시]1,000원당 100원 할인\",\"period\":{\"startsAt\":\"2026-12-01\",\"validUntil\":\"2026-12-31\"}}",
+      "fit": 81,
+      "lastVerifiedAt": "2026-12-05"
+    },
+    {
+      "id": "kt-membership-57",
+      "provider": "kt",
+      "pay": "KT",
+      "brand": "파리바게뜨",
+      "category": "베이커리",
+      "title": "전등급: [달.달.혜택] 4천원 할인(1만원 이상 구매 시) / VVIP: [상시]1,000원당 100원 할인 / VIP: [상시]1,000원당 100원 할인 / Gold: [상시]1,000원당 50원 할인 / 일반: [상시]1,000원당 50원 할인",
+      "value": "최대10%",
+      "valueText": "전등급: [달.달.혜택] 4천원 할인(1만원 이상 구매 시) / VVIP: [상시]1,000원당 100원 할인 / VIP: [상시]1,000원당 100원 할인 / Gold: [상시]1,000원당 50원 할인 / 일반: [상시]1,000원당 50원 할인",
+      "condition": "KT 멤버십 등급별 혜택",
+      "period": "2026.12.01 - 2026.12.31",
+      "startsAt": "2026-12-01",
+      "validUntil": "2026-12-31",
+      "notes": "KT 멤버십 공식 제휴 브랜드 상세에서 확인.",
+      "source": "https://membership.kt.com/discount/partner/C21/57/PartnerDetail.do",
+      "sourceLabel": "KT 멤버십",
+      "sourceHash": "6045a10ad578b2635e83a01a97a675a3a2bab25489317691baa7d12febaf8701",
+      "collectedAt": "2026-12-05T05:48:07.110Z",
+      "raw": "{\"partner\":{\"seq\":null,\"daeCode\":\"C21\",\"jungCode\":\"57\",\"jungName\":\"파리바게뜨\",\"dcCont\":null,\"dcContVip\":null,\"useCount\":null,\"memMilgDudGubun\":null,\"etc\":null,\"homepageUrl\":null,\"logPath\":null,\"display\":null,\"detGubun\":null,\"displayType\":null,\"priority\":0,\"regDate\":null,\"upDate\":null,\"delGubun\":null,\"dummy2\":null,\"etcPhone\":null,\"repImgPath\":null,\"joinType\":null,\"ideaUrl\":null,\"recordCount\":0,\"staffName\":null,\"newYn\":null,\"event\":null,\"priorityAll\":null,\"top10\":null,\"jungImgAlt\":null,\"dcContSub\":null,\"dcContSub2\":null,\"dcContVipSub\":null,\"dcContVipSub2\":null,\"button1\":null,\"buttonLink1\":null,\"buttonMlink1\":null,\"buttonColor1\":null,\"buttonMcolor1\":null,\"btn1PcDp\":null,\"btn1MobileDp\":null,\"button2\":null,\"buttonLink2\":null,\"buttonMlink2\":null,\"buttonColor2\":null,\"buttonMcolor2\":null,\"btn2PcDp\":null,\"btn2MobileDp\":null,\"button3\":null,\"buttonLink3\":null,\"buttonMlink3\":null,\"buttonColor3\":null,\"buttonMcolor3\":null,\"btn3PcDp\":null,\"btn3MobileDp\":null,\"doubleDcContSum\":null,\"doubleDcCont\":null,\"doubleMemMilgDud\":null,\"doubleUseCount\":null,\"doubleEtc\":null,\"doubleDisplayStartDate\":null,\"doubleDisplayEndDate\":null,\"doubleDcDisplay\":null,\"vipDcContSum\":null,\"vipDcCont\":null,\"vipMemMilgDud\":null,\"vipUseCount\":null,\"vipEtc\":null,\"vipDisplayStartDate\":null,\"vipDisplayEndDate\":null,\"vipDcDisplay\":null,\"vipDcPriority\":null,\"vvipDcContSum\":null,\"vvipDcCont\":null,\"vvipMemMilgDud\":null,\"vvipUseCount\":null,\"vvipEtc\":null,\"vvipDisplayStartDate\":null,\"vvipDisplayEndDate\":null,\"vvipDcDisplay\":null,\"vvipDcPriority\":null,\"vvipOnly\":null,\"dcContVvip\":null,\"dcContGold\":null,\"dcContAll\":null,\"aa\":null,\"vvipBnftPcLogPath\":null,\"vvipBnftMLogPath\":null,\"vvipBenefitSum\":null,\"vvipBenefitDisplay\":null,\"vvipBenefitStDt\":null,\"vvipBenefitEndDt\":null,\"vvipBenefitPriority\":null,\"vvipBenefitAlt\":null,\"vipBenefitSum\":null,\"vipBenefitDisplay\":null,\"vipBenefitStDt\":null,\"vipBenefitEndDt\":null,\"vipBenefitPriority\":null,\"canonicalUrl\":null,\"alternateUrl\":null,\"title\":null,\"description\":null,\"ogTitle\":null,\"ogDescription\":null},\"title\":\"전등급: [달.달.혜택] 4천원 할인(1만원 이상 구매 시) / VVIP: [상시]1,000원당 100원 할인 / VIP: [상시]1,000원당 100원 할인 / Gold: [상시]1,000원당 50원 할인 / 일반: [상시]1,000원당 50원 할인\",\"period\":{\"startsAt\":\"2026-12-01\",\"validUntil\":\"2026-12-31\"}}",
+      "fit": 81,
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "naver-24278798653814",
@@ -467,10 +533,10 @@
       "source": "https://pay.naver.com/benefit/payment/detail/24278798653814",
       "sourceLabel": "네이버페이 상세",
       "sourceHash": "5104e56fe6289b5bbe0d3a514398c068f3896874c75ee1be4feedabbf1c37652",
-      "collectedAt": "2026-11-30T23:43:24.535Z",
+      "collectedAt": "2026-12-05T05:48:03.612Z",
       "raw": "{\"promotionSeq\":24278798653814,\"promotionName\":\"커피앳웍스\",\"promotionDescription\":\"Npay QR 결제 시\",\"autoAcmYn\":false,\"acmRate\":null,\"acmAmount\":null,\"applyBasisAmount\":null,\"payMethodType\":null,\"limitAcmCount\":null,\"limitAcmAmount\":null,\"exposeTitle\":\"7% 할인\",\"logoImageUrl\":\"https://phinf.pstatic.net/checkout/20260430_229/1777550617211BlVhw_PNG/promotionImageTempFile18352362225683404796.png\",\"linkUrl\":\"https://m.blog.naver.com/nv_npay/224498572149\",\"directLandingYn\":false,\"detailUrl\":\"https://pay.naver.com/benefit/payment/detail/24278798653814\",\"promotionStartDateTime\":1796050800000,\"promotionEndDateTime\":1798729199000,\"priority\":99,\"cardCompanyCode\":null,\"ctaText\":\"자세히 보기\",\"cautionText\":\"1회 최대 7천원 적립 가능\\n자세한 사항은 매장 안내 참조\",\"expectConfirmDate\":null,\"exceedBudgetYn\":false,\"fucMembershipYn\":null,\"targetYn\":null,\"confirmDate\":null,\"categoryText\":\"현장결제\",\"exposeYn\":true,\"cardCompanyName\":null,\"cautionTextLines\":[\"1회 최대 7천원 적립 가능\",\"자세한 사항은 매장 안내 참조\"],\"payMethodTypeName\":null,\"phase\":\"NEW\",\"badge\":{\"text\":\"NEW\",\"color\":\"red\"}}",
       "fit": 78,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "kt-membership-184",
@@ -489,32 +555,10 @@
       "source": "https://membership.kt.com/discount/partner/C21/184/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "sourceHash": "2d4a3f7bc0d749f7eeb6357bcbf907c22ac03165d25426656f4ff55cb11f2c79",
-      "collectedAt": "2026-11-30T23:43:27.974Z",
+      "collectedAt": "2026-12-05T05:48:07.105Z",
       "raw": "{\"partner\":{\"seq\":null,\"daeCode\":\"C21\",\"jungCode\":\"184\",\"jungName\":\"공차\",\"dcCont\":null,\"dcContVip\":null,\"useCount\":null,\"memMilgDudGubun\":null,\"etc\":null,\"homepageUrl\":null,\"logPath\":null,\"display\":null,\"detGubun\":null,\"displayType\":null,\"priority\":0,\"regDate\":null,\"upDate\":null,\"delGubun\":null,\"dummy2\":null,\"etcPhone\":null,\"repImgPath\":null,\"joinType\":null,\"ideaUrl\":null,\"recordCount\":0,\"staffName\":null,\"newYn\":null,\"event\":null,\"priorityAll\":null,\"top10\":null,\"jungImgAlt\":null,\"dcContSub\":null,\"dcContSub2\":null,\"dcContVipSub\":null,\"dcContVipSub2\":null,\"button1\":null,\"buttonLink1\":null,\"buttonMlink1\":null,\"buttonColor1\":null,\"buttonMcolor1\":null,\"btn1PcDp\":null,\"btn1MobileDp\":null,\"button2\":null,\"buttonLink2\":null,\"buttonMlink2\":null,\"buttonColor2\":null,\"buttonMcolor2\":null,\"btn2PcDp\":null,\"btn2MobileDp\":null,\"button3\":null,\"buttonLink3\":null,\"buttonMlink3\":null,\"buttonColor3\":null,\"buttonMcolor3\":null,\"btn3PcDp\":null,\"btn3MobileDp\":null,\"doubleDcContSum\":null,\"doubleDcCont\":null,\"doubleMemMilgDud\":null,\"doubleUseCount\":null,\"doubleEtc\":null,\"doubleDisplayStartDate\":null,\"doubleDisplayEndDate\":null,\"doubleDcDisplay\":null,\"vipDcContSum\":null,\"vipDcCont\":null,\"vipMemMilgDud\":null,\"vipUseCount\":null,\"vipEtc\":null,\"vipDisplayStartDate\":null,\"vipDisplayEndDate\":null,\"vipDcDisplay\":null,\"vipDcPriority\":null,\"vvipDcContSum\":null,\"vvipDcCont\":null,\"vvipMemMilgDud\":null,\"vvipUseCount\":null,\"vvipEtc\":null,\"vvipDisplayStartDate\":null,\"vvipDisplayEndDate\":null,\"vvipDcDisplay\":null,\"vvipDcPriority\":null,\"vvipOnly\":null,\"dcContVvip\":null,\"dcContGold\":null,\"dcContAll\":null,\"aa\":null,\"vvipBnftPcLogPath\":null,\"vvipBnftMLogPath\":null,\"vvipBenefitSum\":null,\"vvipBenefitDisplay\":null,\"vvipBenefitStDt\":null,\"vvipBenefitEndDt\":null,\"vvipBenefitPriority\":null,\"vvipBenefitAlt\":null,\"vipBenefitSum\":null,\"vipBenefitDisplay\":null,\"vipBenefitStDt\":null,\"vipBenefitEndDt\":null,\"vipBenefitPriority\":null,\"canonicalUrl\":null,\"alternateUrl\":null,\"title\":null,\"description\":null,\"ogTitle\":null,\"ogDescription\":null},\"title\":\"전등급: 제조음료 구매 시 10% 할인\",\"period\":{\"startsAt\":null,\"validUntil\":null}}",
       "fit": 77,
-      "lastVerifiedAt": "2026-12-01"
-    },
-    {
-      "id": "kt-membership-60",
-      "provider": "kt",
-      "pay": "KT",
-      "brand": "뚜레쥬르",
-      "category": "베이커리",
-      "title": "VVIP: 1,000원당 150원 할인 / VIP: 1,000원당 150원 할인 / Gold: 1,000원당 100원 할인 / 일반: 1,000원당 100원 할인",
-      "value": "최대15%",
-      "valueText": "VVIP: 1,000원당 150원 할인 / VIP: 1,000원당 150원 할인 / Gold: 1,000원당 100원 할인 / 일반: 1,000원당 100원 할인",
-      "condition": "KT 멤버십 등급별 혜택",
-      "period": "상시/월별 제공",
-      "startsAt": null,
-      "validUntil": null,
-      "notes": "KT 멤버십 공식 제휴 브랜드 상세에서 확인.",
-      "source": "https://membership.kt.com/discount/partner/C21/60/PartnerDetail.do",
-      "sourceLabel": "KT 멤버십",
-      "sourceHash": "15c41b4f7a06dc995fe05c466d14434e628889a64140244ea60c622ae07115f1",
-      "collectedAt": "2026-11-30T23:43:27.976Z",
-      "raw": "{\"partner\":{\"seq\":null,\"daeCode\":\"C21\",\"jungCode\":\"60\",\"jungName\":\"뚜레쥬르\",\"dcCont\":null,\"dcContVip\":null,\"useCount\":null,\"memMilgDudGubun\":null,\"etc\":null,\"homepageUrl\":null,\"logPath\":null,\"display\":null,\"detGubun\":null,\"displayType\":null,\"priority\":0,\"regDate\":null,\"upDate\":null,\"delGubun\":null,\"dummy2\":null,\"etcPhone\":null,\"repImgPath\":null,\"joinType\":null,\"ideaUrl\":null,\"recordCount\":0,\"staffName\":null,\"newYn\":null,\"event\":null,\"priorityAll\":null,\"top10\":null,\"jungImgAlt\":null,\"dcContSub\":null,\"dcContSub2\":null,\"dcContVipSub\":null,\"dcContVipSub2\":null,\"button1\":null,\"buttonLink1\":null,\"buttonMlink1\":null,\"buttonColor1\":null,\"buttonMcolor1\":null,\"btn1PcDp\":null,\"btn1MobileDp\":null,\"button2\":null,\"buttonLink2\":null,\"buttonMlink2\":null,\"buttonColor2\":null,\"buttonMcolor2\":null,\"btn2PcDp\":null,\"btn2MobileDp\":null,\"button3\":null,\"buttonLink3\":null,\"buttonMlink3\":null,\"buttonColor3\":null,\"buttonMcolor3\":null,\"btn3PcDp\":null,\"btn3MobileDp\":null,\"doubleDcContSum\":null,\"doubleDcCont\":null,\"doubleMemMilgDud\":null,\"doubleUseCount\":null,\"doubleEtc\":null,\"doubleDisplayStartDate\":null,\"doubleDisplayEndDate\":null,\"doubleDcDisplay\":null,\"vipDcContSum\":null,\"vipDcCont\":null,\"vipMemMilgDud\":null,\"vipUseCount\":null,\"vipEtc\":null,\"vipDisplayStartDate\":null,\"vipDisplayEndDate\":null,\"vipDcDisplay\":null,\"vipDcPriority\":null,\"vvipDcContSum\":null,\"vvipDcCont\":null,\"vvipMemMilgDud\":null,\"vvipUseCount\":null,\"vvipEtc\":null,\"vvipDisplayStartDate\":null,\"vvipDisplayEndDate\":null,\"vvipDcDisplay\":null,\"vvipDcPriority\":null,\"vvipOnly\":null,\"dcContVvip\":null,\"dcContGold\":null,\"dcContAll\":null,\"aa\":null,\"vvipBnftPcLogPath\":null,\"vvipBnftMLogPath\":null,\"vvipBenefitSum\":null,\"vvipBenefitDisplay\":null,\"vvipBenefitStDt\":null,\"vvipBenefitEndDt\":null,\"vvipBenefitPriority\":null,\"vvipBenefitAlt\":null,\"vipBenefitSum\":null,\"vipBenefitDisplay\":null,\"vipBenefitStDt\":null,\"vipBenefitEndDt\":null,\"vipBenefitPriority\":null,\"canonicalUrl\":null,\"alternateUrl\":null,\"title\":null,\"description\":null,\"ogTitle\":null,\"ogDescription\":null},\"title\":\"VVIP: 1,000원당 150원 할인 / VIP: 1,000원당 150원 할인 / Gold: 1,000원당 100원 할인 / 일반: 1,000원당 100원 할인\",\"period\":{\"startsAt\":null,\"validUntil\":null}}",
-      "fit": 77,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "kt-membership-102",
@@ -533,32 +577,10 @@
       "source": "https://membership.kt.com/discount/partner/C21/102/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "sourceHash": "403971ff55e60b70e6903d9a3b97142a0d07c2dbca7c4ffa477ad14c7161191c",
-      "collectedAt": "2026-11-30T23:43:27.978Z",
+      "collectedAt": "2026-12-05T05:48:07.109Z",
       "raw": "{\"partner\":{\"seq\":null,\"daeCode\":\"C21\",\"jungCode\":\"102\",\"jungName\":\"카페베네\",\"dcCont\":null,\"dcContVip\":null,\"useCount\":null,\"memMilgDudGubun\":null,\"etc\":null,\"homepageUrl\":null,\"logPath\":null,\"display\":null,\"detGubun\":null,\"displayType\":null,\"priority\":0,\"regDate\":null,\"upDate\":null,\"delGubun\":null,\"dummy2\":null,\"etcPhone\":null,\"repImgPath\":null,\"joinType\":null,\"ideaUrl\":null,\"recordCount\":0,\"staffName\":null,\"newYn\":null,\"event\":null,\"priorityAll\":null,\"top10\":null,\"jungImgAlt\":null,\"dcContSub\":null,\"dcContSub2\":null,\"dcContVipSub\":null,\"dcContVipSub2\":null,\"button1\":null,\"buttonLink1\":null,\"buttonMlink1\":null,\"buttonColor1\":null,\"buttonMcolor1\":null,\"btn1PcDp\":null,\"btn1MobileDp\":null,\"button2\":null,\"buttonLink2\":null,\"buttonMlink2\":null,\"buttonColor2\":null,\"buttonMcolor2\":null,\"btn2PcDp\":null,\"btn2MobileDp\":null,\"button3\":null,\"buttonLink3\":null,\"buttonMlink3\":null,\"buttonColor3\":null,\"buttonMcolor3\":null,\"btn3PcDp\":null,\"btn3MobileDp\":null,\"doubleDcContSum\":null,\"doubleDcCont\":null,\"doubleMemMilgDud\":null,\"doubleUseCount\":null,\"doubleEtc\":null,\"doubleDisplayStartDate\":null,\"doubleDisplayEndDate\":null,\"doubleDcDisplay\":null,\"vipDcContSum\":null,\"vipDcCont\":null,\"vipMemMilgDud\":null,\"vipUseCount\":null,\"vipEtc\":null,\"vipDisplayStartDate\":null,\"vipDisplayEndDate\":null,\"vipDcDisplay\":null,\"vipDcPriority\":null,\"vvipDcContSum\":null,\"vvipDcCont\":null,\"vvipMemMilgDud\":null,\"vvipUseCount\":null,\"vvipEtc\":null,\"vvipDisplayStartDate\":null,\"vvipDisplayEndDate\":null,\"vvipDcDisplay\":null,\"vvipDcPriority\":null,\"vvipOnly\":null,\"dcContVvip\":null,\"dcContGold\":null,\"dcContAll\":null,\"aa\":null,\"vvipBnftPcLogPath\":null,\"vvipBnftMLogPath\":null,\"vvipBenefitSum\":null,\"vvipBenefitDisplay\":null,\"vvipBenefitStDt\":null,\"vvipBenefitEndDt\":null,\"vvipBenefitPriority\":null,\"vvipBenefitAlt\":null,\"vipBenefitSum\":null,\"vipBenefitDisplay\":null,\"vipBenefitStDt\":null,\"vipBenefitEndDt\":null,\"vipBenefitPriority\":null,\"canonicalUrl\":null,\"alternateUrl\":null,\"title\":null,\"description\":null,\"ogTitle\":null,\"ogDescription\":null},\"title\":\"전등급: 10% 할인\",\"period\":{\"startsAt\":null,\"validUntil\":null}}",
       "fit": 77,
-      "lastVerifiedAt": "2026-12-01"
-    },
-    {
-      "id": "kt-membership-57",
-      "provider": "kt",
-      "pay": "KT",
-      "brand": "파리바게뜨",
-      "category": "베이커리",
-      "title": "VVIP: 1,000원당 100원 할인 / VIP: 1,000원당 100원 할인 / Gold: 1,000원당 50원 할인 / 일반: 1,000원당 50원 할인",
-      "value": "최대10%",
-      "valueText": "VVIP: 1,000원당 100원 할인 / VIP: 1,000원당 100원 할인 / Gold: 1,000원당 50원 할인 / 일반: 1,000원당 50원 할인",
-      "condition": "KT 멤버십 등급별 혜택",
-      "period": "상시/월별 제공",
-      "startsAt": null,
-      "validUntil": null,
-      "notes": "KT 멤버십 공식 제휴 브랜드 상세에서 확인.",
-      "source": "https://membership.kt.com/discount/partner/C21/57/PartnerDetail.do",
-      "sourceLabel": "KT 멤버십",
-      "sourceHash": "6143bc26081cb656715d09f32b6f3079800624e5ab29689c6cd7e2cab84f9040",
-      "collectedAt": "2026-11-30T23:43:27.979Z",
-      "raw": "{\"partner\":{\"seq\":null,\"daeCode\":\"C21\",\"jungCode\":\"57\",\"jungName\":\"파리바게뜨\",\"dcCont\":null,\"dcContVip\":null,\"useCount\":null,\"memMilgDudGubun\":null,\"etc\":null,\"homepageUrl\":null,\"logPath\":null,\"display\":null,\"detGubun\":null,\"displayType\":null,\"priority\":0,\"regDate\":null,\"upDate\":null,\"delGubun\":null,\"dummy2\":null,\"etcPhone\":null,\"repImgPath\":null,\"joinType\":null,\"ideaUrl\":null,\"recordCount\":0,\"staffName\":null,\"newYn\":null,\"event\":null,\"priorityAll\":null,\"top10\":null,\"jungImgAlt\":null,\"dcContSub\":null,\"dcContSub2\":null,\"dcContVipSub\":null,\"dcContVipSub2\":null,\"button1\":null,\"buttonLink1\":null,\"buttonMlink1\":null,\"buttonColor1\":null,\"buttonMcolor1\":null,\"btn1PcDp\":null,\"btn1MobileDp\":null,\"button2\":null,\"buttonLink2\":null,\"buttonMlink2\":null,\"buttonColor2\":null,\"buttonMcolor2\":null,\"btn2PcDp\":null,\"btn2MobileDp\":null,\"button3\":null,\"buttonLink3\":null,\"buttonMlink3\":null,\"buttonColor3\":null,\"buttonMcolor3\":null,\"btn3PcDp\":null,\"btn3MobileDp\":null,\"doubleDcContSum\":null,\"doubleDcCont\":null,\"doubleMemMilgDud\":null,\"doubleUseCount\":null,\"doubleEtc\":null,\"doubleDisplayStartDate\":null,\"doubleDisplayEndDate\":null,\"doubleDcDisplay\":null,\"vipDcContSum\":null,\"vipDcCont\":null,\"vipMemMilgDud\":null,\"vipUseCount\":null,\"vipEtc\":null,\"vipDisplayStartDate\":null,\"vipDisplayEndDate\":null,\"vipDcDisplay\":null,\"vipDcPriority\":null,\"vvipDcContSum\":null,\"vvipDcCont\":null,\"vvipMemMilgDud\":null,\"vvipUseCount\":null,\"vvipEtc\":null,\"vvipDisplayStartDate\":null,\"vvipDisplayEndDate\":null,\"vvipDcDisplay\":null,\"vvipDcPriority\":null,\"vvipOnly\":null,\"dcContVvip\":null,\"dcContGold\":null,\"dcContAll\":null,\"aa\":null,\"vvipBnftPcLogPath\":null,\"vvipBnftMLogPath\":null,\"vvipBenefitSum\":null,\"vvipBenefitDisplay\":null,\"vvipBenefitStDt\":null,\"vvipBenefitEndDt\":null,\"vvipBenefitPriority\":null,\"vvipBenefitAlt\":null,\"vipBenefitSum\":null,\"vipBenefitDisplay\":null,\"vipBenefitStDt\":null,\"vipBenefitEndDt\":null,\"vipBenefitPriority\":null,\"canonicalUrl\":null,\"alternateUrl\":null,\"title\":null,\"description\":null,\"ogTitle\":null,\"ogDescription\":null},\"title\":\"VVIP: 1,000원당 100원 할인 / VIP: 1,000원당 100원 할인 / Gold: 1,000원당 50원 할인 / 일반: 1,000원당 50원 할인\",\"period\":{\"startsAt\":null,\"validUntil\":null}}",
-      "fit": 77,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "naver-24278798653810",
@@ -577,10 +599,10 @@
       "source": "https://pay.naver.com/benefit/payment/detail/24278798653810",
       "sourceLabel": "네이버페이 상세",
       "sourceHash": "3eee02dc069d8648e4586638069f33ab2f670c9db3c09ae00a3906b633dcbb43",
-      "collectedAt": "2026-11-30T23:43:24.534Z",
+      "collectedAt": "2026-12-05T05:48:03.612Z",
       "raw": "{\"promotionSeq\":24278798653810,\"promotionName\":\"한촌설렁탕\",\"promotionDescription\":\"포인트·머니 3만원 이상 결제 시\",\"autoAcmYn\":false,\"acmRate\":null,\"acmAmount\":null,\"applyBasisAmount\":null,\"payMethodType\":null,\"limitAcmCount\":null,\"limitAcmAmount\":null,\"exposeTitle\":\"5천원 적립\",\"logoImageUrl\":\"https://phinf.pstatic.net/checkout/20261130_116/17960354970737ntcU_PNG/promotionImageTempFile598843461136508437.png\",\"linkUrl\":\"https://m.blog.naver.com/nv_npay/224498572149\",\"directLandingYn\":true,\"detailUrl\":\"https://pay.naver.com/benefit/payment/detail/24278798653810\",\"promotionStartDateTime\":1796050800000,\"promotionEndDateTime\":1798729199000,\"priority\":1,\"cardCompanyCode\":null,\"ctaText\":\"자세히 보기\",\"cautionText\":\"기간 내 최대 5만원까지 적립 가능\\n횟수 제한 없음\\n자세한 내용은 매장 안내 참조\",\"expectConfirmDate\":null,\"exceedBudgetYn\":false,\"fucMembershipYn\":null,\"targetYn\":null,\"confirmDate\":null,\"categoryText\":\"현장결제\",\"exposeYn\":true,\"cardCompanyName\":null,\"cautionTextLines\":[\"기간 내 최대 5만원까지 적립 가능\",\"횟수 제한 없음\",\"자세한 내용은 매장 안내 참조\"],\"payMethodTypeName\":null,\"phase\":\"NEW\",\"badge\":{\"text\":\"NEW\",\"color\":\"red\"}}",
       "fit": 75,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "brand-hollys-518",
@@ -599,10 +621,10 @@
       "source": "https://www.hollys.co.kr/news/event/view.do?idx=518&pageNo=1&division=",
       "sourceLabel": "할리스 이벤트",
       "sourceHash": "bade61d294e7e3fa27d08646822ae76603037b0a9290a936f0361e1b5a109919",
-      "collectedAt": "2026-11-30T23:43:22.328Z",
+      "collectedAt": "2026-12-05T05:48:01.499Z",
       "raw": "\r\n    \t\t\t    \t\t\t    \t\t\t    \t\t\t     \t\t\t\t\t\t<a href=\"#\" onclick=\"javascript:onDetail(518); return false;\" >\r\n\t\t\t\t<img width='700' height='141' src=\"//admin.hollys.co.kr/upload/news/event/newsEvent_202604161111057800.png\" WIDTH=\"700\" HEIGHT=\"141\" BORDER=\"0\"></a>\r\n\t\t\t<dl class=\"event_list\">\r\n\t\t\t\t<dt>\r\n\t\t\t\t\t<a href=\"#\" onclick=\"javascript:onDetail(518); return false;\"><span style=\"\"><span class=\"sort\">매장이벤트</span>★모빌카드 10% 즉시 할인 프로모션 안내★</span></a>\r\n\t\t\t\t</dt>\r\n\t\t\t\t<dd class=\"pad_l_15\">*해당 프로모션은 일부 매장에 한하여 진행됩니다.</dd>\r\n\r\n\t\t\t\t<dd class=\"event_date\"><span>공지 기간</span>2026-04-27 ~ 2026-12-31</dd>\r\n\t\t\t</dl>\r\n\t\t\t</div>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
       "fit": 75,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "brand-gongcha-c84408cd3a56",
@@ -621,10 +643,10 @@
       "source": "https://www.gong-cha.co.kr/brand/content/eventdetail?seq=695&keyword=&status=&scroll=y",
       "sourceLabel": "공차 이벤트",
       "sourceHash": "8c4159b986660bd8cf75c2f5b8daeaa6a67da3914f7693c2fb0b32bf506c1cf2",
-      "collectedAt": "2026-11-30T23:43:23.258Z",
+      "collectedAt": "2026-12-05T05:48:02.248Z",
       "raw": "{\"href\":\"/brand/content/eventdetail?seq=695&keyword=&status=&scroll=y\",\"title\":\"12.1~31 삼성카드 LINK하면 7천원 이상 결제 시 10% 할인! 최대 1,500원\",\"periodText\":\"2026.12.01(화) ~ 2026.12.31(목)\"}",
       "fit": 75,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "brand-twosome-261009",
@@ -642,11 +664,11 @@
       "notes": "진행중 · M포인트는 1.5포인트를 1원 가치로 보고, 매장 1:1 사용분의 실질 할인효과를 약 10%로 계산했습니다.",
       "source": "https://mo.twosome.co.kr/ev/eventList.do?eventDiv=progress&searchOpt=endSoon",
       "sourceLabel": "투썸 이벤트",
-      "sourceHash": "0bdb8790ba6aad7a04fe08fa480ba7852b1bb1ca794b6ea10576ca505deaedf3",
-      "collectedAt": "2026-11-30T23:43:27.226Z",
-      "raw": "{\"ATTC_FILE_GRP_NO\":28154,\"TPAGE_NUM\":1,\"ANNO_END_DT\":\"2026-12-31\",\"LINK_URL\":\"\",\"EVENT_USE_DT_TERM\":\"진행중\",\"EVENT_IMG\":\"/upload/MODS0040/202610/MODS0040_20261027162942_ryjSFgIc\",\"TOTAL_COUNT\":17,\"ANNO_FR_DT\":\"2026-11-01\",\"ANNO_TITL_NM\":\"현대카드 M포인트 60% 사용 프로모션\",\"INQU_CNT\":0,\"NEXT_PAGE\":0,\"ANNO_SEQ_NO\":\"261009\",\"ANNO_TYPE_CD\":\"01\"}",
+      "sourceHash": "2bab5d356d012739056023b7b1591077a201009b9618cbe5b4c559eb6f09ab54",
+      "collectedAt": "2026-12-05T05:48:07.379Z",
+      "raw": "{\"ATTC_FILE_GRP_NO\":28154,\"TPAGE_NUM\":1,\"ANNO_END_DT\":\"2026-12-31\",\"LINK_URL\":\"\",\"EVENT_USE_DT_TERM\":\"진행중\",\"EVENT_IMG\":\"/upload/MODS0040/202610/MODS0040_20261027162942_ryjSFgIc\",\"TOTAL_COUNT\":18,\"ANNO_FR_DT\":\"2026-11-01\",\"ANNO_TITL_NM\":\"현대카드 M포인트 60% 사용 프로모션\",\"INQU_CNT\":0,\"NEXT_PAGE\":0,\"ANNO_SEQ_NO\":\"261009\",\"ANNO_TYPE_CD\":\"01\"}",
       "fit": 75,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "brand-twosome-260219",
@@ -664,11 +686,11 @@
       "notes": "진행중 · M포인트는 1.5포인트를 1원 가치로 보고, 매장 1:1 사용분의 실질 할인효과를 약 8.3%로 계산했습니다.",
       "source": "https://mo.twosome.co.kr/ev/eventList.do?eventDiv=progress&searchOpt=endSoon",
       "sourceLabel": "투썸 이벤트",
-      "sourceHash": "21cbdb878a54972792479ecc797feab6a822ce68517321b27e2bdcfef9c8fcd0",
-      "collectedAt": "2026-11-30T23:43:27.226Z",
-      "raw": "{\"ATTC_FILE_GRP_NO\":23765,\"TPAGE_NUM\":1,\"ANNO_END_DT\":\"2026-12-31\",\"LINK_URL\":\"\",\"EVENT_USE_DT_TERM\":\"진행중\",\"EVENT_IMG\":\"/upload/MODS0040/202605/MODS0040_20260518132931_VMJXVdZz\",\"TOTAL_COUNT\":17,\"ANNO_FR_DT\":\"2026-03-01\",\"ANNO_TITL_NM\":\"현대카드 M포인트 50%\",\"INQU_CNT\":0,\"NEXT_PAGE\":0,\"ANNO_SEQ_NO\":\"260219\",\"ANNO_TYPE_CD\":\"01\"}",
+      "sourceHash": "b3feed757aaa9f69e2e80e3e3e84f162621242ec51ceef9d386b5abcaf30008a",
+      "collectedAt": "2026-12-05T05:48:07.379Z",
+      "raw": "{\"ATTC_FILE_GRP_NO\":23765,\"TPAGE_NUM\":1,\"ANNO_END_DT\":\"2026-12-31\",\"LINK_URL\":\"\",\"EVENT_USE_DT_TERM\":\"진행중\",\"EVENT_IMG\":\"/upload/MODS0040/202605/MODS0040_20260518132931_VMJXVdZz\",\"TOTAL_COUNT\":18,\"ANNO_FR_DT\":\"2026-03-01\",\"ANNO_TITL_NM\":\"현대카드 M포인트 50%\",\"INQU_CNT\":0,\"NEXT_PAGE\":0,\"ANNO_SEQ_NO\":\"260219\",\"ANNO_TYPE_CD\":\"01\"}",
       "fit": 75,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "brand-pascucci-c6a2470a6705",
@@ -687,10 +709,10 @@
       "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=944",
       "sourceLabel": "파스쿠찌 이벤트",
       "sourceHash": "c5e02ee243ffb22f79e164733fba76b30f619cbe8c628b7710ee86aa18a5a675",
-      "collectedAt": "2026-11-30T23:43:24.384Z",
+      "collectedAt": "2026-12-05T05:48:03.570Z",
       "raw": "{\"href\":\"eventView.asp?teSeq=944\",\"title\":\"[현대카드] 매일 50% M포인트 사용\",\"periodText\":\"2026.01.01-2026.12.31\"}",
       "fit": 75,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "brand-pascucci-d81f443e0a66",
@@ -709,10 +731,10 @@
       "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=909",
       "sourceLabel": "파스쿠찌 이벤트",
       "sourceHash": "a1d6d5cdcadd276b8101ca8049bc11c3304491806f40e240eaae04e0e0f5b0ba",
-      "collectedAt": "2026-11-30T23:43:24.385Z",
+      "collectedAt": "2026-12-05T05:48:03.570Z",
       "raw": "{\"href\":\"eventView.asp?teSeq=909\",\"title\":\"[T 멤버십] 상시 제휴 10% 할인 또는 적립\",\"periodText\":\"\"}",
       "fit": 75,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "naver-24278798653691",
@@ -731,32 +753,10 @@
       "source": "https://pay.naver.com/benefit/payment/detail/24278798653691",
       "sourceLabel": "네이버페이 상세",
       "sourceHash": "7742309a83a51ed6b1915112f8d17869cb0466148b28f7e1861c90dc5d269d23",
-      "collectedAt": "2026-11-30T23:43:24.534Z",
+      "collectedAt": "2026-12-05T05:48:03.612Z",
       "raw": "{\"promotionSeq\":24278798653691,\"promotionName\":\"네이버멤버십 x 파리바게뜨\",\"promotionDescription\":\"네이버멤버십 회원 Npay QR 결제 시\",\"autoAcmYn\":false,\"acmRate\":null,\"acmAmount\":null,\"applyBasisAmount\":null,\"payMethodType\":null,\"limitAcmCount\":null,\"limitAcmAmount\":null,\"exposeTitle\":\"할인 5% + 적립 5%\",\"logoImageUrl\":\"https://phinf.pstatic.net/checkout/20261118_11/1794986421272XFiFx_PNG/promotionImageTempFile16691824918738297741.png\",\"linkUrl\":\"https://mkt.naver.com/event/mo/paba_membership\",\"directLandingYn\":true,\"detailUrl\":\"https://pay.naver.com/benefit/payment/detail/24278798653691\",\"promotionStartDateTime\":1794348000000,\"promotionEndDateTime\":1830265199000,\"priority\":1,\"cardCompanyCode\":null,\"ctaText\":\"자세히 보기\",\"cautionText\":\"1일 1회 5천원 한도 적립 적용\\n자세한 내용은 매장 안내 참조\",\"expectConfirmDate\":null,\"exceedBudgetYn\":false,\"fucMembershipYn\":null,\"targetYn\":null,\"confirmDate\":null,\"categoryText\":\"현장결제\",\"exposeYn\":true,\"cardCompanyName\":null,\"cautionTextLines\":[\"1일 1회 5천원 한도 적립 적용\",\"자세한 내용은 매장 안내 참조\"],\"payMethodTypeName\":null,\"phase\":\"ONGOING\"}",
       "fit": 70,
-      "lastVerifiedAt": "2026-12-01"
-    },
-    {
-      "id": "brand-hollys-580",
-      "provider": "brand",
-      "pay": "브랜드",
-      "brand": "할리스",
-      "category": "커피",
-      "title": "HAPPY MINAMI & ZENA DAY ♥ 생일 축하 쿠폰 2종",
-      "value": "쿠폰",
-      "valueText": "HAPPY MINAMI & ZENA DAY ♥ 생일 축하 쿠폰 2종",
-      "condition": "브랜드 공식 이벤트",
-      "period": "2026.11.27 - 2026.12.03",
-      "startsAt": "2026-11-27",
-      "validUntil": "2026-12-03",
-      "notes": "할리스 공식 이벤트 목록에서 확인.",
-      "source": "https://www.hollys.co.kr/news/event/view.do?idx=580&pageNo=1&division=",
-      "sourceLabel": "할리스 이벤트",
-      "sourceHash": "3f82d0f16d86f89e4732f85a23b7ca529e2650dce7cbdd26e6db89f03cdc236b",
-      "collectedAt": "2026-11-30T23:43:22.327Z",
-      "raw": "\r\n    \t\t\t    \t\t\t     \t\t\t    \t\t\t    \t\t\t\t\t\t<a href=\"#\" onclick=\"javascript:onDetail(580); return false;\" >\r\n\t\t\t\t<img width='700' height='141' src=\"//admin.hollys.co.kr/upload/news/event/newsEvent_202611260838514660.jpg\" WIDTH=\"700\" HEIGHT=\"141\" BORDER=\"0\"></a>\r\n\t\t\t<dl class=\"event_list\">\r\n\t\t\t\t<dt>\r\n\t\t\t\t\t<a href=\"#\" onclick=\"javascript:onDetail(580); return false;\"><span style=\"\"><span class=\"sort\">멤버십 이벤트</span>HAPPY MINAMI & ZENA DAY ♥ 생일 축하 쿠폰 2종</span></a>\r\n\t\t\t\t</dt>\r\n\t\t\t\t<dd class=\"pad_l_15\"></dd>\r\n\r\n\t\t\t\t<dd class=\"event_date\"><span>공지 기간</span>2026-11-27 ~ 2026-12-03</dd>\r\n\t\t\t</dl>\r\n\t\t\t</div>\r\n\t\t\t\t\t\t",
-      "fit": 69,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "brand-starbucks-3650",
@@ -775,10 +775,10 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3650",
       "sourceLabel": "스타벅스 이벤트",
       "sourceHash": "2a77ff7e78869aefb586827151ac2b3e327c31800c9338dc7912f2573851bbc4",
-      "collectedAt": "2026-11-30T23:43:25.648Z",
+      "collectedAt": "2026-12-05T05:48:05.217Z",
       "raw": "{\"seq\":\"\",\"content\":\"\",\"menu_CD\":\"STB2811\",\"del_YN\":\"\",\"reg_USER\":\"\",\"reg_DT\":\"\",\"mod_USER\":\"\",\"mod_DT\":\"\",\"product_CD\":\"\",\"img_UPLOAD_PATH\":\"https://image.istarbucks.co.kr\",\"store_CODE\":null,\"store_NM\":\"\",\"view_YN\":\"\",\"pro_SEQ\":3650,\"sub_VIEW\":\"\",\"search_DATE_TYPE\":\"\",\"search_START_DATE\":\"\",\"search_END_DATE\":\"\",\"search_VIEW_YN\":\"\",\"search_KEY\":\"\",\"search_VALUE\":\"\",\"menu_CD_ARR\":null,\"title\":\"12월의 리저브 별★ 쿠폰\",\"store_CD\":\"\",\"store_CNT\":0,\"start_DT\":\"2026-11-30\",\"end_DT\":\"2026-12-31\",\"online_YN\":\"\",\"capacity\":\"\",\"img_NM\":\"\",\"flash_NM\":\"\",\"view_ORDER\":\"\",\"hit\":\"\",\"store_MEMO\":\"\",\"store_GUBUN\":\"\",\"flash_W\":\"\",\"flash_H\":\"\",\"start_HOUR\":\"\",\"start_MINUTE\":\"\",\"end_HOUR\":\"\",\"end_MINUTE\":\"\",\"content_MOBILE\":\"\",\"etc_MEMO\":\"\",\"top_YN\":\"\",\"top_DATE\":\"\",\"stat\":\"\",\"view_TYPE\":\"C\",\"view_DATE\":\"2026-12-01 ~ 2026-12-31\",\"view_SDT1\":\"\",\"view_SDT2\":\"\",\"view_EDT1\":\"\",\"view_EDT2\":\"\",\"content_TABLET\":\"\",\"pro_CON_SEQ\":0,\"str_SEQ\":0,\"file_SEQ\":0,\"file_CD\":\"\",\"file_NM\":\"\",\"web_THUM\":\"WEB_THUM_20261130091437107.jpg\",\"mob_THUM\":\"APP_THUM_20261130091437121.jpg\",\"tab_THUM\":\"\",\"web_IMG\":\"\",\"mob_IMG\":\"\",\"tab_IMG\":\"\",\"web_BTN_IMG\":\"\",\"app_BTN_IMG\":\"\",\"web_THUM_SEQ\":0,\"mob_THUM_SEQ\":0,\"tab_THUM_SEQ\":0,\"web_IMG_SEQ\":0,\"mob_IMG_SEQ\":0,\"tab_IMG_SEQ\":0,\"pagesize\":8,\"page\":1,\"record\":0,\"status\":\"\",\"search_MENU_CD\":\"\",\"search_END_YN\":\"\",\"file_DEL_ARRAY\":null,\"event_PAGE_NAME\":\"\",\"sbtitle_NAME\":\"12월의 리저브 별★ 쿠폰\",\"web_XPSR_YN\":null,\"app_XPSR_YN\":null,\"contn_CTN_CNTNT\":null,\"contn_CNTNT_XPSR_DVSN_CODE\":null,\"web_CONTN_BTN_LINK_URL\":null,\"app_CONTN_BTN_LINK_URL\":null,\"web_CONTN_LINK_NWNDW_YN\":null,\"banner_TYPE\":null,\"webxpsrseqc\":\"\",\"buddypass_FREE_YN\":\"\",\"plcc_CRDCM_CODE\":\"\",\"plcc_CARD_KIND_CODE\":\"\",\"page_INDEX\":1,\"page_UNIT\":20,\"page_SIZE\":10,\"first_INDEX\":1,\"last_INDEX\":1,\"record_COUNT_PER_PAGE\":10,\"total_CNT\":0,\"rnum\":0}",
       "fit": 69,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "brand-starbucks-3623",
@@ -797,10 +797,10 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3623",
       "sourceLabel": "스타벅스 이벤트",
       "sourceHash": "313f2a9f16ab12b05c90feeecd71189acca5e67b8f79ff054a13570d97eb057d",
-      "collectedAt": "2026-11-30T23:43:25.649Z",
+      "collectedAt": "2026-12-05T05:48:05.217Z",
       "raw": "{\"seq\":\"\",\"content\":\"\",\"menu_CD\":\"STB2811\",\"del_YN\":\"\",\"reg_USER\":\"\",\"reg_DT\":\"\",\"mod_USER\":\"\",\"mod_DT\":\"\",\"product_CD\":\"\",\"img_UPLOAD_PATH\":\"https://image.istarbucks.co.kr\",\"store_CODE\":null,\"store_NM\":\"\",\"view_YN\":\"\",\"pro_SEQ\":3623,\"sub_VIEW\":\"\",\"search_DATE_TYPE\":\"\",\"search_START_DATE\":\"\",\"search_END_DATE\":\"\",\"search_VIEW_YN\":\"\",\"search_KEY\":\"\",\"search_VALUE\":\"\",\"menu_CD_ARR\":null,\"title\":\"12월 별★ 쿠폰\",\"store_CD\":\"\",\"store_CNT\":0,\"start_DT\":\"2026-11-30\",\"end_DT\":\"2026-12-31\",\"online_YN\":\"\",\"capacity\":\"\",\"img_NM\":\"\",\"flash_NM\":\"\",\"view_ORDER\":\"\",\"hit\":\"\",\"store_MEMO\":\"\",\"store_GUBUN\":\"\",\"flash_W\":\"\",\"flash_H\":\"\",\"start_HOUR\":\"\",\"start_MINUTE\":\"\",\"end_HOUR\":\"\",\"end_MINUTE\":\"\",\"content_MOBILE\":\"\",\"etc_MEMO\":\"\",\"top_YN\":\"\",\"top_DATE\":\"\",\"stat\":\"\",\"view_TYPE\":\"C\",\"view_DATE\":\"2026-12-01 ~ 2026-12-31\",\"view_SDT1\":\"\",\"view_SDT2\":\"\",\"view_EDT1\":\"\",\"view_EDT2\":\"\",\"content_TABLET\":\"\",\"pro_CON_SEQ\":0,\"str_SEQ\":0,\"file_SEQ\":0,\"file_CD\":\"\",\"file_NM\":\"\",\"web_THUM\":\"WEB_THUM_20261130090338175.jpg\",\"mob_THUM\":\"APP_THUM_20261130090338204.jpg\",\"tab_THUM\":\"\",\"web_IMG\":\"\",\"mob_IMG\":\"\",\"tab_IMG\":\"\",\"web_BTN_IMG\":\"\",\"app_BTN_IMG\":\"\",\"web_THUM_SEQ\":0,\"mob_THUM_SEQ\":0,\"tab_THUM_SEQ\":0,\"web_IMG_SEQ\":0,\"mob_IMG_SEQ\":0,\"tab_IMG_SEQ\":0,\"pagesize\":8,\"page\":1,\"record\":0,\"status\":\"\",\"search_MENU_CD\":\"\",\"search_END_YN\":\"\",\"file_DEL_ARRAY\":null,\"event_PAGE_NAME\":\"\",\"sbtitle_NAME\":\"12월 별★ 쿠폰\",\"web_XPSR_YN\":null,\"app_XPSR_YN\":null,\"contn_CTN_CNTNT\":null,\"contn_CNTNT_XPSR_DVSN_CODE\":null,\"web_CONTN_BTN_LINK_URL\":null,\"app_CONTN_BTN_LINK_URL\":null,\"web_CONTN_LINK_NWNDW_YN\":null,\"banner_TYPE\":null,\"webxpsrseqc\":\"\",\"buddypass_FREE_YN\":\"\",\"plcc_CRDCM_CODE\":\"\",\"plcc_CARD_KIND_CODE\":\"\",\"page_INDEX\":1,\"page_UNIT\":20,\"page_SIZE\":10,\"first_INDEX\":1,\"last_INDEX\":1,\"record_COUNT_PER_PAGE\":10,\"total_CNT\":0,\"rnum\":0}",
       "fit": 69,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "brand-starbucks-3500",
@@ -819,10 +819,10 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3500",
       "sourceLabel": "스타벅스 이벤트",
       "sourceHash": "df6e4558ececcb7e599dd67cbb31ccb712b3c81f7c067d68e40f3cbca98e4148",
-      "collectedAt": "2026-11-30T23:43:25.649Z",
+      "collectedAt": "2026-12-05T05:48:05.217Z",
       "raw": "{\"seq\":\"\",\"content\":\"\",\"menu_CD\":\"STB2811\",\"del_YN\":\"\",\"reg_USER\":\"\",\"reg_DT\":\"\",\"mod_USER\":\"\",\"mod_DT\":\"\",\"product_CD\":\"\",\"img_UPLOAD_PATH\":\"https://image.istarbucks.co.kr\",\"store_CODE\":null,\"store_NM\":\"\",\"view_YN\":\"\",\"pro_SEQ\":3500,\"sub_VIEW\":\"\",\"search_DATE_TYPE\":\"\",\"search_START_DATE\":\"\",\"search_END_DATE\":\"\",\"search_VIEW_YN\":\"\",\"search_KEY\":\"\",\"search_VALUE\":\"\",\"menu_CD_ARR\":null,\"title\":\"2026 WINTER  e-FREQUENCY 증정품 안내\",\"store_CD\":\"\",\"store_CNT\":0,\"start_DT\":\"2026-10-15\",\"end_DT\":\"2026-12-31\",\"online_YN\":\"\",\"capacity\":\"\",\"img_NM\":\"\",\"flash_NM\":\"\",\"view_ORDER\":\"\",\"hit\":\"\",\"store_MEMO\":\"\",\"store_GUBUN\":\"\",\"flash_W\":\"\",\"flash_H\":\"\",\"start_HOUR\":\"\",\"start_MINUTE\":\"\",\"end_HOUR\":\"\",\"end_MINUTE\":\"\",\"content_MOBILE\":\"\",\"etc_MEMO\":\"\",\"top_YN\":\"\",\"top_DATE\":\"\",\"stat\":\"\",\"view_TYPE\":\"D\",\"view_DATE\":\"\",\"view_SDT1\":\"2026-10-22\",\"view_SDT2\":\"\",\"view_EDT1\":\"2026-12-31\",\"view_EDT2\":\"\",\"content_TABLET\":\"\",\"pro_CON_SEQ\":0,\"str_SEQ\":0,\"file_SEQ\":0,\"file_CD\":\"\",\"file_NM\":\"\",\"web_THUM\":\"WEB_THUM_20261014110104840.png\",\"mob_THUM\":\"APP_THUM_20261014110104861.png\",\"tab_THUM\":\"\",\"web_IMG\":\"\",\"mob_IMG\":\"\",\"tab_IMG\":\"\",\"web_BTN_IMG\":\"\",\"app_BTN_IMG\":\"\",\"web_THUM_SEQ\":0,\"mob_THUM_SEQ\":0,\"tab_THUM_SEQ\":0,\"web_IMG_SEQ\":0,\"mob_IMG_SEQ\":0,\"tab_IMG_SEQ\":0,\"pagesize\":8,\"page\":1,\"record\":0,\"status\":\"\",\"search_MENU_CD\":\"\",\"search_END_YN\":\"\",\"file_DEL_ARRAY\":null,\"event_PAGE_NAME\":\"\",\"sbtitle_NAME\":\"2026 WINTER  e-FREQUENCY 증정품 안내\",\"web_XPSR_YN\":null,\"app_XPSR_YN\":null,\"contn_CTN_CNTNT\":null,\"contn_CNTNT_XPSR_DVSN_CODE\":null,\"web_CONTN_BTN_LINK_URL\":null,\"app_CONTN_BTN_LINK_URL\":null,\"web_CONTN_LINK_NWNDW_YN\":null,\"banner_TYPE\":null,\"webxpsrseqc\":\"\",\"buddypass_FREE_YN\":\"\",\"plcc_CRDCM_CODE\":\"\",\"plcc_CARD_KIND_CODE\":\"\",\"page_INDEX\":1,\"page_UNIT\":20,\"page_SIZE\":10,\"first_INDEX\":1,\"last_INDEX\":1,\"record_COUNT_PER_PAGE\":10,\"total_CNT\":0,\"rnum\":0}",
       "fit": 69,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "naver-24278798653797",
@@ -841,10 +841,10 @@
       "source": "https://pay.naver.com/benefit/payment/detail/24278798653797",
       "sourceLabel": "네이버페이 상세",
       "sourceHash": "3d85e01b6fe80b42daba277e4b6a7f2524ad0bcbfe3aa5562093684dac6d8081",
-      "collectedAt": "2026-11-30T23:43:24.535Z",
+      "collectedAt": "2026-12-05T05:48:03.612Z",
       "raw": "{\"promotionSeq\":24278798653797,\"promotionName\":\"갤러리아 식품관\",\"promotionDescription\":\"포인트·머니 2만원 이상 결제 시\",\"autoAcmYn\":false,\"acmRate\":null,\"acmAmount\":null,\"applyBasisAmount\":null,\"payMethodType\":null,\"limitAcmCount\":null,\"limitAcmAmount\":null,\"exposeTitle\":\"3천원 적립\",\"logoImageUrl\":\"https://phinf.pstatic.net/checkout/20250909_173/1757375953389sb9Ju_PNG/promotionImageTempFile8025166118188079278.png\",\"linkUrl\":\"https://m.blog.naver.com/nv_npay/224498572149\",\"directLandingYn\":false,\"detailUrl\":\"https://pay.naver.com/benefit/payment/detail/24278798653797\",\"promotionStartDateTime\":1796050800000,\"promotionEndDateTime\":1798729199000,\"priority\":99,\"cardCompanyCode\":null,\"ctaText\":\"자세히 보기\",\"cautionText\":\"기간 내 1회 참여 가능\\n카드 결제 시 혜택 적용 불가\\n자세한 내용은 매장 안내 참조\",\"expectConfirmDate\":null,\"exceedBudgetYn\":false,\"fucMembershipYn\":null,\"targetYn\":null,\"confirmDate\":null,\"categoryText\":\"현장결제\",\"exposeYn\":true,\"cardCompanyName\":null,\"cautionTextLines\":[\"기간 내 1회 참여 가능\",\"카드 결제 시 혜택 적용 불가\",\"자세한 내용은 매장 안내 참조\"],\"payMethodTypeName\":null,\"phase\":\"NEW\",\"badge\":{\"text\":\"NEW\",\"color\":\"red\"}}",
       "fit": 67,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "brand-gongcha-5d394c87c204",
@@ -863,32 +863,10 @@
       "source": "https://www.gong-cha.co.kr/brand/content/eventdetail?seq=639&keyword=&status=&scroll=y",
       "sourceLabel": "공차 이벤트",
       "sourceHash": "8a371d552e6ba73c9f5f7065e1a49b1cbf894054f24f22fc23f370f7e0af6234",
-      "collectedAt": "2026-11-30T23:43:23.262Z",
+      "collectedAt": "2026-12-05T05:48:02.251Z",
       "raw": "{\"href\":\"/brand/content/eventdetail?seq=639&keyword=&status=&scroll=y\",\"title\":\"3.16~12.31 현대카드 M포인트 매일 20% 사용!\",\"periodText\":\"2026.03.16(월) ~ 2026.12.31(목)\"}",
       "fit": 67,
-      "lastVerifiedAt": "2026-12-01"
-    },
-    {
-      "id": "skt-tday-51e35a30253c",
-      "provider": "skt",
-      "pay": "SKT",
-      "brand": "빽다방",
-      "category": "커피",
-      "title": "아메리카노(HOT) 700원에 드림",
-      "value": "700원",
-      "valueText": "아메리카노(HOT) 700원에 드림",
-      "condition": "SKT T멤버십 T day",
-      "period": "2026.12.02 - 2026.12.06",
-      "startsAt": "2026-12-02",
-      "validUntil": "2026-12-06",
-      "notes": "쿠폰 사용 기간: 2026년 12월 2일(수)~12월 6일(일)",
-      "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
-      "sourceLabel": "SKT T day",
-      "sourceHash": "51e35a30253c936ff2186298f2fc9706cfe1db274d393d5f3dcedf380897d4f9",
-      "collectedAt": "2026-11-30T23:43:25.056Z",
-      "raw": "{\"brand\":\"빽다방\",\"title\":\"아메리카노(HOT) 700원에 드림\",\"periodText\":\"쿠폰 사용 기간: 2026년 12월 2일(수)~12월 6일(일)\"}",
-      "fit": 59,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "skt-tday-c8238f9790aa",
@@ -907,10 +885,54 @@
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "sourceHash": "c8238f9790aadc610625640bcbbf87449fa991b4c71dd0a02b78071c8810a234",
-      "collectedAt": "2026-11-30T23:43:25.057Z",
+      "collectedAt": "2026-12-05T05:48:04.116Z",
       "raw": "{\"brand\":\"파리바게뜨\",\"title\":\"파리바게뜨 크리스마스 선물 6종 할인 기획전\",\"periodText\":\"이벤트 기간: 2026년 12월14일(월) 오전 9시~12월 18일(금) 오후 11시 59분\"}",
       "fit": 59,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
+    },
+    {
+      "id": "skt-tday-74f3236ac5cd",
+      "provider": "skt",
+      "pay": "SKT",
+      "brand": "빽다방",
+      "category": "커피",
+      "title": "아메리카노(HOT) 700원에 드림",
+      "value": "700원",
+      "valueText": "아메리카노(HOT) 700원에 드림",
+      "condition": "SKT T멤버십 T day",
+      "period": "2026.12.02 - 2026.12.06",
+      "startsAt": "2026-12-02",
+      "validUntil": "2026-12-06",
+      "notes": "쿠폰 사용 기간: 2026년 12월 2일(수) 오전 9시~12월 6일(일) 오후 11시 59분(매장 영업시간에 사용하실 수 있습니다.)",
+      "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
+      "sourceLabel": "SKT T day",
+      "sourceHash": "74f3236ac5cd2b7f999cb294e8fd8110484b9e82373182571fe2217387e8edce",
+      "collectedAt": "2026-12-05T05:48:04.117Z",
+      "raw": "{\"brand\":\"빽다방\",\"title\":\"아메리카노(HOT) 700원에 드림\",\"periodText\":\"쿠폰 사용 기간: 2026년 12월 2일(수) 오전 9시~12월 6일(일) 오후 11시 59분(매장 영업시간에 사용하실 수 있습니다.)\"}",
+      "fit": 59,
+      "lastVerifiedAt": "2026-12-05"
+    },
+    {
+      "id": "brand-hollys-583",
+      "provider": "brand",
+      "pay": "브랜드",
+      "brand": "할리스",
+      "category": "커피",
+      "title": "추운 겨울, 달콤한 딸기로 크라운 더블적립♥♥",
+      "value": "적립",
+      "valueText": "추운 겨울, 달콤한 딸기로 크라운 더블적립♥♥",
+      "condition": "브랜드 공식 이벤트",
+      "period": "2026.12.02 - 2026.12.15",
+      "startsAt": "2026-12-02",
+      "validUntil": "2026-12-15",
+      "notes": "할리스 공식 이벤트 목록에서 확인.",
+      "source": "https://www.hollys.co.kr/news/event/view.do?idx=583&pageNo=1&division=",
+      "sourceLabel": "할리스 이벤트",
+      "sourceHash": "f46dc6ed3cbe176455668ee2dafd7fcc8596a965fcce3b04dde2530685796533",
+      "collectedAt": "2026-12-05T05:48:01.499Z",
+      "raw": "\r\n    \t\t\t    \t\t\t     \t\t\t    \t\t\t    \t\t\t\t\t\t<a href=\"#\" onclick=\"javascript:onDetail(583); return false;\" >\r\n\t\t\t\t<img width='700' height='141' src=\"//admin.hollys.co.kr/upload/news/event/newsEvent_202612011126173410.png\" WIDTH=\"700\" HEIGHT=\"141\" BORDER=\"0\"></a>\r\n\t\t\t<dl class=\"event_list\">\r\n\t\t\t\t<dt>\r\n\t\t\t\t\t<a href=\"#\" onclick=\"javascript:onDetail(583); return false;\"><span style=\"\"><span class=\"sort\">멤버십 이벤트</span>추운 겨울, 달콤한 딸기로 크라운 더블적립♥♥</span></a>\r\n\t\t\t\t</dt>\r\n\t\t\t\t<dd class=\"pad_l_15\"></dd>\r\n\r\n\t\t\t\t<dd class=\"event_date\"><span>공지 기간</span>2026-12-02 ~ 2026-12-15</dd>\r\n\t\t\t</dl>\r\n\t\t\t</div>\r\n\t\t\t\t\t\t",
+      "fit": 57,
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "brand-mega-f3de38349889",
@@ -929,10 +951,32 @@
       "source": "https://mega-mgccoffee.com/bbs/detail/?YmJzX2lkeD03MjEmYmJzX2NhdGVnb3J5PTMmYmJzX2RldGFpbF9jYXRlZ29yeT0mYmJzX3BhZ2U9MQ==",
       "sourceLabel": "메가MGC 이벤트",
       "sourceHash": "aea350f3c229a970da66c09924b48907ddcbb8a29663d79a6f85cd5639707ede",
-      "collectedAt": "2026-11-30T23:43:22.976Z",
+      "collectedAt": "2026-12-05T05:48:01.963Z",
       "raw": "{\"href\":\"detail/?YmJzX2lkeD03MjEmYmJzX2NhdGVnb3J5PTMmYmJzX2RldGFpbF9jYXRlZ29yeT0mYmJzX3BhZ2U9MQ==\",\"title\":\"[이벤트] 12월 메가MGC커피 X 신한 SOL페이 적립 EVENT\",\"uploadDate\":\"2026-11-30\"}",
       "fit": 57,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
+    },
+    {
+      "id": "brand-starbucks-3667",
+      "provider": "brand",
+      "pay": "브랜드",
+      "brand": "스타벅스",
+      "category": "커피",
+      "title": "스타벅스 제휴카드 e-스티커 더블 적립 이벤트",
+      "value": "적립",
+      "valueText": "스타벅스 제휴카드 e-스티커 더블 적립 이벤트",
+      "condition": "브랜드 공식 이벤트",
+      "period": "2026.12.03 - 2026.12.07",
+      "startsAt": "2026-12-03",
+      "validUntil": "2026-12-07",
+      "notes": "2026-12-04 ~ 2026-12-07",
+      "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3667",
+      "sourceLabel": "스타벅스 이벤트",
+      "sourceHash": "ff6e061ce99c70dd242618390299f3e308532d753f15b8a9bbca3d176e22ca1c",
+      "collectedAt": "2026-12-05T05:48:05.217Z",
+      "raw": "{\"seq\":\"\",\"content\":\"\",\"menu_CD\":\"STB2811\",\"del_YN\":\"\",\"reg_USER\":\"\",\"reg_DT\":\"\",\"mod_USER\":\"\",\"mod_DT\":\"\",\"product_CD\":\"\",\"img_UPLOAD_PATH\":\"https://image.istarbucks.co.kr\",\"store_CODE\":null,\"store_NM\":\"\",\"view_YN\":\"\",\"pro_SEQ\":3667,\"sub_VIEW\":\"\",\"search_DATE_TYPE\":\"\",\"search_START_DATE\":\"\",\"search_END_DATE\":\"\",\"search_VIEW_YN\":\"\",\"search_KEY\":\"\",\"search_VALUE\":\"\",\"menu_CD_ARR\":null,\"title\":\"스타벅스 제휴카드 e-스티커 더블 적립 이벤트\",\"store_CD\":\"\",\"store_CNT\":0,\"start_DT\":\"2026-12-03\",\"end_DT\":\"2026-12-07\",\"online_YN\":\"\",\"capacity\":\"\",\"img_NM\":\"\",\"flash_NM\":\"\",\"view_ORDER\":\"\",\"hit\":\"\",\"store_MEMO\":\"\",\"store_GUBUN\":\"\",\"flash_W\":\"\",\"flash_H\":\"\",\"start_HOUR\":\"\",\"start_MINUTE\":\"\",\"end_HOUR\":\"\",\"end_MINUTE\":\"\",\"content_MOBILE\":\"\",\"etc_MEMO\":\"\",\"top_YN\":\"\",\"top_DATE\":\"\",\"stat\":\"\",\"view_TYPE\":\"C\",\"view_DATE\":\"2026-12-04 ~ 2026-12-07\",\"view_SDT1\":\"\",\"view_SDT2\":\"\",\"view_EDT1\":\"\",\"view_EDT2\":\"\",\"content_TABLET\":\"\",\"pro_CON_SEQ\":0,\"str_SEQ\":0,\"file_SEQ\":0,\"file_CD\":\"\",\"file_NM\":\"\",\"web_THUM\":\"WEB_THUM_20261203160138000.jpg\",\"mob_THUM\":\"APP_THUM_20261203160138029.jpg\",\"tab_THUM\":\"\",\"web_IMG\":\"\",\"mob_IMG\":\"\",\"tab_IMG\":\"\",\"web_BTN_IMG\":\"\",\"app_BTN_IMG\":\"\",\"web_THUM_SEQ\":0,\"mob_THUM_SEQ\":0,\"tab_THUM_SEQ\":0,\"web_IMG_SEQ\":0,\"mob_IMG_SEQ\":0,\"tab_IMG_SEQ\":0,\"pagesize\":8,\"page\":1,\"record\":0,\"status\":\"\",\"search_MENU_CD\":\"\",\"search_END_YN\":\"\",\"file_DEL_ARRAY\":null,\"event_PAGE_NAME\":\"\",\"sbtitle_NAME\":\"스타벅스 제휴카드 e-스티커 더블 적립 이벤트\",\"web_XPSR_YN\":null,\"app_XPSR_YN\":null,\"contn_CTN_CNTNT\":null,\"contn_CNTNT_XPSR_DVSN_CODE\":null,\"web_CONTN_BTN_LINK_URL\":null,\"app_CONTN_BTN_LINK_URL\":null,\"web_CONTN_LINK_NWNDW_YN\":null,\"banner_TYPE\":null,\"webxpsrseqc\":\"\",\"buddypass_FREE_YN\":\"\",\"plcc_CRDCM_CODE\":\"\",\"plcc_CARD_KIND_CODE\":\"\",\"page_INDEX\":1,\"page_UNIT\":20,\"page_SIZE\":10,\"first_INDEX\":1,\"last_INDEX\":1,\"record_COUNT_PER_PAGE\":10,\"total_CNT\":0,\"rnum\":0}",
+      "fit": 57,
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "brand-starbucks-3627",
@@ -951,10 +995,10 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3627",
       "sourceLabel": "스타벅스 이벤트",
       "sourceHash": "8d78372c73e257640e680fb9d0bc412468ce20c4480fa2bf1ccc5414b6e183c5",
-      "collectedAt": "2026-11-30T23:43:25.648Z",
+      "collectedAt": "2026-12-05T05:48:05.217Z",
       "raw": "{\"seq\":\"\",\"content\":\"\",\"menu_CD\":\"STB2811\",\"del_YN\":\"\",\"reg_USER\":\"\",\"reg_DT\":\"\",\"mod_USER\":\"\",\"mod_DT\":\"\",\"product_CD\":\"\",\"img_UPLOAD_PATH\":\"https://image.istarbucks.co.kr\",\"store_CODE\":null,\"store_NM\":\"\",\"view_YN\":\"\",\"pro_SEQ\":3627,\"sub_VIEW\":\"\",\"search_DATE_TYPE\":\"\",\"search_START_DATE\":\"\",\"search_END_DATE\":\"\",\"search_VIEW_YN\":\"\",\"search_KEY\":\"\",\"search_VALUE\":\"\",\"menu_CD_ARR\":null,\"title\":\"딜리버스 Special hour 할인 혜택\",\"store_CD\":\"\",\"store_CNT\":0,\"start_DT\":\"2026-12-01\",\"end_DT\":\"2026-12-31\",\"online_YN\":\"\",\"capacity\":\"\",\"img_NM\":\"\",\"flash_NM\":\"\",\"view_ORDER\":\"\",\"hit\":\"\",\"store_MEMO\":\"\",\"store_GUBUN\":\"\",\"flash_W\":\"\",\"flash_H\":\"\",\"start_HOUR\":\"\",\"start_MINUTE\":\"\",\"end_HOUR\":\"\",\"end_MINUTE\":\"\",\"content_MOBILE\":\"\",\"etc_MEMO\":\"\",\"top_YN\":\"\",\"top_DATE\":\"\",\"stat\":\"\",\"view_TYPE\":\"C\",\"view_DATE\":\"2026-12-01 ~ 2026-12-31\",\"view_SDT1\":\"\",\"view_SDT2\":\"\",\"view_EDT1\":\"\",\"view_EDT2\":\"\",\"content_TABLET\":\"\",\"pro_CON_SEQ\":0,\"str_SEQ\":0,\"file_SEQ\":0,\"file_CD\":\"\",\"file_NM\":\"\",\"web_THUM\":\"WEB_THUM_20261201084213827.png\",\"mob_THUM\":\"APP_THUM_20261201084213848.png\",\"tab_THUM\":\"\",\"web_IMG\":\"\",\"mob_IMG\":\"\",\"tab_IMG\":\"\",\"web_BTN_IMG\":\"\",\"app_BTN_IMG\":\"\",\"web_THUM_SEQ\":0,\"mob_THUM_SEQ\":0,\"tab_THUM_SEQ\":0,\"web_IMG_SEQ\":0,\"mob_IMG_SEQ\":0,\"tab_IMG_SEQ\":0,\"pagesize\":8,\"page\":1,\"record\":0,\"status\":\"\",\"search_MENU_CD\":\"\",\"search_END_YN\":\"\",\"file_DEL_ARRAY\":null,\"event_PAGE_NAME\":\"\",\"sbtitle_NAME\":\"딜리버스 Special hour 할인 혜택\",\"web_XPSR_YN\":null,\"app_XPSR_YN\":null,\"contn_CTN_CNTNT\":null,\"contn_CNTNT_XPSR_DVSN_CODE\":null,\"web_CONTN_BTN_LINK_URL\":null,\"app_CONTN_BTN_LINK_URL\":null,\"web_CONTN_LINK_NWNDW_YN\":null,\"banner_TYPE\":null,\"webxpsrseqc\":\"\",\"buddypass_FREE_YN\":\"\",\"plcc_CRDCM_CODE\":\"\",\"plcc_CARD_KIND_CODE\":\"\",\"page_INDEX\":1,\"page_UNIT\":20,\"page_SIZE\":10,\"first_INDEX\":1,\"last_INDEX\":1,\"record_COUNT_PER_PAGE\":10,\"total_CNT\":0,\"rnum\":0}",
       "fit": 57,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "brand-starbucks-3661",
@@ -973,10 +1017,10 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3661",
       "sourceLabel": "스타벅스 이벤트",
       "sourceHash": "c1e1b3f38630348b0c11c5000d59e49b02442babb2fc92b3a2df1c8bfddfdf1a",
-      "collectedAt": "2026-11-30T23:43:25.648Z",
+      "collectedAt": "2026-12-05T05:48:05.217Z",
       "raw": "{\"seq\":\"\",\"content\":\"\",\"menu_CD\":\"STB2811\",\"del_YN\":\"\",\"reg_USER\":\"\",\"reg_DT\":\"\",\"mod_USER\":\"\",\"mod_DT\":\"\",\"product_CD\":\"\",\"img_UPLOAD_PATH\":\"https://image.istarbucks.co.kr\",\"store_CODE\":null,\"store_NM\":\"\",\"view_YN\":\"\",\"pro_SEQ\":3661,\"sub_VIEW\":\"\",\"search_DATE_TYPE\":\"\",\"search_START_DATE\":\"\",\"search_END_DATE\":\"\",\"search_VIEW_YN\":\"\",\"search_KEY\":\"\",\"search_VALUE\":\"\",\"menu_CD_ARR\":null,\"title\":\"스타벅스 신한카드 12월 혜택\",\"store_CD\":\"\",\"store_CNT\":0,\"start_DT\":\"2026-12-01\",\"end_DT\":\"2026-12-31\",\"online_YN\":\"\",\"capacity\":\"\",\"img_NM\":\"\",\"flash_NM\":\"\",\"view_ORDER\":\"\",\"hit\":\"\",\"store_MEMO\":\"\",\"store_GUBUN\":\"\",\"flash_W\":\"\",\"flash_H\":\"\",\"start_HOUR\":\"\",\"start_MINUTE\":\"\",\"end_HOUR\":\"\",\"end_MINUTE\":\"\",\"content_MOBILE\":\"\",\"etc_MEMO\":\"\",\"top_YN\":\"\",\"top_DATE\":\"\",\"stat\":\"\",\"view_TYPE\":\"A\",\"view_DATE\":\"\",\"view_SDT1\":\"2026-12-01\",\"view_SDT2\":\"\",\"view_EDT1\":\"2026-12-31\",\"view_EDT2\":\"\",\"content_TABLET\":\"\",\"pro_CON_SEQ\":0,\"str_SEQ\":0,\"file_SEQ\":0,\"file_CD\":\"\",\"file_NM\":\"\",\"web_THUM\":\"WEB_THUM_20261127164435642.jpg\",\"mob_THUM\":\"APP_THUM_20261127164435660.jpg\",\"tab_THUM\":\"\",\"web_IMG\":\"\",\"mob_IMG\":\"\",\"tab_IMG\":\"\",\"web_BTN_IMG\":\"\",\"app_BTN_IMG\":\"\",\"web_THUM_SEQ\":0,\"mob_THUM_SEQ\":0,\"tab_THUM_SEQ\":0,\"web_IMG_SEQ\":0,\"mob_IMG_SEQ\":0,\"tab_IMG_SEQ\":0,\"pagesize\":8,\"page\":1,\"record\":0,\"status\":\"\",\"search_MENU_CD\":\"\",\"search_END_YN\":\"\",\"file_DEL_ARRAY\":null,\"event_PAGE_NAME\":\"\",\"sbtitle_NAME\":\"스타벅스 신한카드 12월 혜택\",\"web_XPSR_YN\":null,\"app_XPSR_YN\":null,\"contn_CTN_CNTNT\":null,\"contn_CNTNT_XPSR_DVSN_CODE\":null,\"web_CONTN_BTN_LINK_URL\":null,\"app_CONTN_BTN_LINK_URL\":null,\"web_CONTN_LINK_NWNDW_YN\":null,\"banner_TYPE\":null,\"webxpsrseqc\":\"\",\"buddypass_FREE_YN\":\"\",\"plcc_CRDCM_CODE\":\"\",\"plcc_CARD_KIND_CODE\":\"\",\"page_INDEX\":1,\"page_UNIT\":20,\"page_SIZE\":10,\"first_INDEX\":1,\"last_INDEX\":1,\"record_COUNT_PER_PAGE\":10,\"total_CNT\":0,\"rnum\":0}",
       "fit": 57,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "brand-starbucks-3654",
@@ -995,10 +1039,10 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3654",
       "sourceLabel": "스타벅스 이벤트",
       "sourceHash": "6d638dcba01bb8a02ae6987955d1e0313c68bc42870eb1e44f81e3d431bbf2b7",
-      "collectedAt": "2026-11-30T23:43:25.648Z",
+      "collectedAt": "2026-12-05T05:48:05.217Z",
       "raw": "{\"seq\":\"\",\"content\":\"\",\"menu_CD\":\"STB2811\",\"del_YN\":\"\",\"reg_USER\":\"\",\"reg_DT\":\"\",\"mod_USER\":\"\",\"mod_DT\":\"\",\"product_CD\":\"\",\"img_UPLOAD_PATH\":\"https://image.istarbucks.co.kr\",\"store_CODE\":null,\"store_NM\":\"\",\"view_YN\":\"\",\"pro_SEQ\":3654,\"sub_VIEW\":\"\",\"search_DATE_TYPE\":\"\",\"search_START_DATE\":\"\",\"search_END_DATE\":\"\",\"search_VIEW_YN\":\"\",\"search_KEY\":\"\",\"search_VALUE\":\"\",\"menu_CD_ARR\":null,\"title\":\"스타트래블 우리카드 12월 혜택\",\"store_CD\":\"\",\"store_CNT\":0,\"start_DT\":\"2026-12-01\",\"end_DT\":\"2026-12-31\",\"online_YN\":\"\",\"capacity\":\"\",\"img_NM\":\"\",\"flash_NM\":\"\",\"view_ORDER\":\"\",\"hit\":\"\",\"store_MEMO\":\"\",\"store_GUBUN\":\"\",\"flash_W\":\"\",\"flash_H\":\"\",\"start_HOUR\":\"\",\"start_MINUTE\":\"\",\"end_HOUR\":\"\",\"end_MINUTE\":\"\",\"content_MOBILE\":\"\",\"etc_MEMO\":\"\",\"top_YN\":\"\",\"top_DATE\":\"\",\"stat\":\"\",\"view_TYPE\":\"A\",\"view_DATE\":\"\",\"view_SDT1\":\"2026-12-01\",\"view_SDT2\":\"\",\"view_EDT1\":\"2026-12-31\",\"view_EDT2\":\"\",\"content_TABLET\":\"\",\"pro_CON_SEQ\":0,\"str_SEQ\":0,\"file_SEQ\":0,\"file_CD\":\"\",\"file_NM\":\"\",\"web_THUM\":\"WEB_THUM_20261127133714196.jpg\",\"mob_THUM\":\"APP_THUM_20261127133714211.jpg\",\"tab_THUM\":\"\",\"web_IMG\":\"\",\"mob_IMG\":\"\",\"tab_IMG\":\"\",\"web_BTN_IMG\":\"\",\"app_BTN_IMG\":\"\",\"web_THUM_SEQ\":0,\"mob_THUM_SEQ\":0,\"tab_THUM_SEQ\":0,\"web_IMG_SEQ\":0,\"mob_IMG_SEQ\":0,\"tab_IMG_SEQ\":0,\"pagesize\":8,\"page\":1,\"record\":0,\"status\":\"\",\"search_MENU_CD\":\"\",\"search_END_YN\":\"\",\"file_DEL_ARRAY\":null,\"event_PAGE_NAME\":\"\",\"sbtitle_NAME\":\"스타트래블 우리카드 12월 혜택\",\"web_XPSR_YN\":null,\"app_XPSR_YN\":null,\"contn_CTN_CNTNT\":null,\"contn_CNTNT_XPSR_DVSN_CODE\":null,\"web_CONTN_BTN_LINK_URL\":null,\"app_CONTN_BTN_LINK_URL\":null,\"web_CONTN_LINK_NWNDW_YN\":null,\"banner_TYPE\":null,\"webxpsrseqc\":\"\",\"buddypass_FREE_YN\":\"\",\"plcc_CRDCM_CODE\":\"\",\"plcc_CARD_KIND_CODE\":\"\",\"page_INDEX\":1,\"page_UNIT\":20,\"page_SIZE\":10,\"first_INDEX\":1,\"last_INDEX\":1,\"record_COUNT_PER_PAGE\":10,\"total_CNT\":0,\"rnum\":0}",
       "fit": 57,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
     },
     {
       "id": "brand-starbucks-3651",
@@ -1017,10 +1061,54 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3651",
       "sourceLabel": "스타벅스 이벤트",
       "sourceHash": "4b3e022fae20095d35c7e0e1af532385379f70c599f2b127b4056f9b77a61e88",
-      "collectedAt": "2026-11-30T23:43:25.648Z",
+      "collectedAt": "2026-12-05T05:48:05.217Z",
       "raw": "{\"seq\":\"\",\"content\":\"\",\"menu_CD\":\"STB2811\",\"del_YN\":\"\",\"reg_USER\":\"\",\"reg_DT\":\"\",\"mod_USER\":\"\",\"mod_DT\":\"\",\"product_CD\":\"\",\"img_UPLOAD_PATH\":\"https://image.istarbucks.co.kr\",\"store_CODE\":null,\"store_NM\":\"\",\"view_YN\":\"\",\"pro_SEQ\":3651,\"sub_VIEW\":\"\",\"search_DATE_TYPE\":\"\",\"search_START_DATE\":\"\",\"search_END_DATE\":\"\",\"search_VIEW_YN\":\"\",\"search_KEY\":\"\",\"search_VALUE\":\"\",\"menu_CD_ARR\":null,\"title\":\"스타벅스 삼성카드 12월 혜택\",\"store_CD\":\"\",\"store_CNT\":0,\"start_DT\":\"2026-12-01\",\"end_DT\":\"2026-12-31\",\"online_YN\":\"\",\"capacity\":\"\",\"img_NM\":\"\",\"flash_NM\":\"\",\"view_ORDER\":\"\",\"hit\":\"\",\"store_MEMO\":\"\",\"store_GUBUN\":\"\",\"flash_W\":\"\",\"flash_H\":\"\",\"start_HOUR\":\"\",\"start_MINUTE\":\"\",\"end_HOUR\":\"\",\"end_MINUTE\":\"\",\"content_MOBILE\":\"\",\"etc_MEMO\":\"\",\"top_YN\":\"\",\"top_DATE\":\"\",\"stat\":\"\",\"view_TYPE\":\"A\",\"view_DATE\":\"\",\"view_SDT1\":\"2026-12-01\",\"view_SDT2\":\"\",\"view_EDT1\":\"2026-12-31\",\"view_EDT2\":\"\",\"content_TABLET\":\"\",\"pro_CON_SEQ\":0,\"str_SEQ\":0,\"file_SEQ\":0,\"file_CD\":\"\",\"file_NM\":\"\",\"web_THUM\":\"WEB_THUM_20261127132147870.jpg\",\"mob_THUM\":\"APP_THUM_20261127132147894.jpg\",\"tab_THUM\":\"\",\"web_IMG\":\"\",\"mob_IMG\":\"\",\"tab_IMG\":\"\",\"web_BTN_IMG\":\"\",\"app_BTN_IMG\":\"\",\"web_THUM_SEQ\":0,\"mob_THUM_SEQ\":0,\"tab_THUM_SEQ\":0,\"web_IMG_SEQ\":0,\"mob_IMG_SEQ\":0,\"tab_IMG_SEQ\":0,\"pagesize\":8,\"page\":1,\"record\":0,\"status\":\"\",\"search_MENU_CD\":\"\",\"search_END_YN\":\"\",\"file_DEL_ARRAY\":null,\"event_PAGE_NAME\":\"\",\"sbtitle_NAME\":\"스타벅스 삼성카드 12월 혜택\",\"web_XPSR_YN\":null,\"app_XPSR_YN\":null,\"contn_CTN_CNTNT\":null,\"contn_CNTNT_XPSR_DVSN_CODE\":null,\"web_CONTN_BTN_LINK_URL\":null,\"app_CONTN_BTN_LINK_URL\":null,\"web_CONTN_LINK_NWNDW_YN\":null,\"banner_TYPE\":null,\"webxpsrseqc\":\"\",\"buddypass_FREE_YN\":\"\",\"plcc_CRDCM_CODE\":\"\",\"plcc_CARD_KIND_CODE\":\"\",\"page_INDEX\":1,\"page_UNIT\":20,\"page_SIZE\":10,\"first_INDEX\":1,\"last_INDEX\":1,\"record_COUNT_PER_PAGE\":10,\"total_CNT\":0,\"rnum\":0}",
       "fit": 57,
-      "lastVerifiedAt": "2026-12-01"
+      "lastVerifiedAt": "2026-12-05"
+    },
+    {
+      "id": "brand-pascucci-92630989f5b7",
+      "provider": "brand",
+      "pay": "브랜드",
+      "brand": "파스쿠찌",
+      "category": "커피",
+      "title": "[삼성카드 LINK] 12월의 특별한 혜택!",
+      "value": "혜택",
+      "valueText": "[삼성카드 LINK] 12월의 특별한 혜택!",
+      "condition": "브랜드 공식 이벤트",
+      "period": "2026.12.01 - 2026.12.31",
+      "startsAt": "2026-12-01",
+      "validUntil": "2026-12-31",
+      "notes": "2026.12.01-2026.12.31",
+      "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=1053",
+      "sourceLabel": "파스쿠찌 이벤트",
+      "sourceHash": "e02093e7485c9b89aea8a2fe07143160d3d49a0959c702ff56a331ac6217733d",
+      "collectedAt": "2026-12-05T05:48:03.569Z",
+      "raw": "{\"href\":\"eventView.asp?teSeq=1053\",\"title\":\"[삼성카드 LINK] 12월의 특별한 혜택!\",\"periodText\":\"2026.12.01-2026.12.31\"}",
+      "fit": 57,
+      "lastVerifiedAt": "2026-12-05"
+    },
+    {
+      "id": "brand-pascucci-28a38ce3452d",
+      "provider": "brand",
+      "pay": "브랜드",
+      "brand": "파스쿠찌",
+      "category": "커피",
+      "title": "[해피앱] 음료 5+1 스탬프 챌린지",
+      "value": "5+1",
+      "valueText": "[해피앱] 음료 5+1 스탬프 챌린지",
+      "condition": "브랜드 공식 이벤트",
+      "period": "2026.12.01 - 2026.12.31",
+      "startsAt": "2026-12-01",
+      "validUntil": "2026-12-31",
+      "notes": "2026.12.01-2026.12.31",
+      "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=1051",
+      "sourceLabel": "파스쿠찌 이벤트",
+      "sourceHash": "d206be4eb8cdeca4fa104e3a27942120bd57192b18a16820021725bb58598e04",
+      "collectedAt": "2026-12-05T05:48:03.569Z",
+      "raw": "{\"href\":\"eventView.asp?teSeq=1051\",\"title\":\"[해피앱] 음료 5+1 스탬프 챌린지\",\"periodText\":\"2026.12.01-2026.12.31\"}",
+      "fit": 57,
+      "lastVerifiedAt": "2026-12-05"
     }
   ]
 }
