@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-07T18:09:43.689Z",
+  "collectedAt": "2026-12-08T09:25:42.107Z",
   "asOfDate": "2026-12-08",
-  "asOfLabel": "2026.12.08 03:09 KST",
+  "asOfLabel": "2026.12.08 18:25 KST",
   "warnings": [
     {
       "source": "toss",
@@ -191,7 +191,7 @@
       "lastVerifiedAt": "2026-12-08"
     },
     {
-      "id": "skt-tday-18967e13a1e0",
+      "id": "skt-tday-0b87704f5d3b",
       "provider": "skt",
       "pay": "SKT",
       "brand": "파리바게뜨",
@@ -203,14 +203,14 @@
       "period": "2026.12.14 - 2026.12.18",
       "startsAt": "2026-12-14",
       "validUntil": "2026-12-18",
-      "notes": "이벤트 기간: 2026년 12월14일(월) 오전 9시~12월 18일(금) 오후 11시 59분",
+      "notes": "이벤트 기간: 2026년 12월 14일(월) 오전 9시~12월 18일(금) 오후 11시 59분",
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 89,
       "lastVerifiedAt": "2026-12-08"
     },
     {
-      "id": "skt-tday-86c5326d80e5",
+      "id": "skt-tday-f472a571f299",
       "provider": "skt",
       "pay": "SKT",
       "brand": "파리바게뜨",
@@ -222,7 +222,7 @@
       "period": "2026.12.14 - 2026.12.18",
       "startsAt": "2026-12-14",
       "validUntil": "2026-12-18",
-      "notes": "이벤트 기간: 2026년 12월14일(월) 오전 9시~12월 18일(금) 오후 11시 59분",
+      "notes": "이벤트 기간: 2026년 12월 14일(월) 오전 9시~12월 18일(금) 오후 11시 59분",
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 89,
@@ -666,6 +666,25 @@
       "lastVerifiedAt": "2026-12-08"
     },
     {
+      "id": "brand-starbucks-3672",
+      "provider": "brand",
+      "pay": "브랜드",
+      "brand": "스타벅스",
+      "category": "커피",
+      "title": "선착순 별★ 1개 아메리카노 쿠폰!",
+      "value": "쿠폰",
+      "valueText": "선착순 별★ 1개 아메리카노 쿠폰!",
+      "condition": "브랜드 공식 이벤트",
+      "period": "2026.12.08 - 2026.12.15",
+      "startsAt": "2026-12-08",
+      "validUntil": "2026-12-15",
+      "notes": "2026-12-09 ~ 2026-12-15",
+      "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3672",
+      "sourceLabel": "스타벅스 이벤트",
+      "fit": 69,
+      "lastVerifiedAt": "2026-12-08"
+    },
+    {
       "id": "brand-starbucks-3650",
       "provider": "brand",
       "pay": "브랜드",
@@ -761,7 +780,7 @@
       "lastVerifiedAt": "2026-12-08"
     },
     {
-      "id": "skt-tday-c8238f9790aa",
+      "id": "skt-tday-9ed8310149f7",
       "provider": "skt",
       "pay": "SKT",
       "brand": "파리바게뜨",
@@ -773,7 +792,7 @@
       "period": "2026.12.14 - 2026.12.18",
       "startsAt": "2026-12-14",
       "validUntil": "2026-12-18",
-      "notes": "이벤트 기간: 2026년 12월14일(월) 오전 9시~12월 18일(금) 오후 11시 59분",
+      "notes": "이벤트 기간: 2026년 12월 14일(월) 오전 9시~12월 18일(금) 오후 11시 59분",
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 59,
