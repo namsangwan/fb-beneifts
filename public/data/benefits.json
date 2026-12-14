@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-13T11:13:51.610Z",
-  "asOfDate": "2026-12-13",
-  "asOfLabel": "2026.12.13 20:13 KST",
+  "collectedAt": "2026-12-14T11:58:37.256Z",
+  "asOfDate": "2026-12-14",
+  "asOfLabel": "2026.12.14 20:58 KST",
   "warnings": [
     {
       "source": "toss",
@@ -41,6 +41,15 @@
       "source": "parisbaguette",
       "brands": [
         "파리바게뜨"
+      ],
+      "kind": "empty",
+      "reason": "collector returned no current benefits",
+      "fallbackCount": 0
+    },
+    {
+      "source": "theventi",
+      "brands": [
+        "더벤티"
       ],
       "kind": "empty",
       "reason": "collector returned no current benefits",
@@ -159,7 +168,7 @@
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 97,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "kt-membership-122",
@@ -178,7 +187,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/122/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 97,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-paulbassett-06a2dcbd212f",
@@ -197,10 +206,10 @@
       "source": "https://www.baristapaulbassett.co.kr/whatsNews/event/View.pb?eventSeq=4647",
       "sourceLabel": "폴바셋 이벤트",
       "fit": 89,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
-      "id": "skt-tday-88b46b03d164",
+      "id": "skt-tday-7dc6ec4e99c7",
       "provider": "skt",
       "pay": "SKT",
       "brand": "파리바게뜨",
@@ -212,14 +221,14 @@
       "period": "2026.12.14 - 2026.12.18",
       "startsAt": "2026-12-14",
       "validUntil": "2026-12-18",
-      "notes": "쿠폰 다운로드 및 사용 기간: 2026년 12월 14일(수) 오전 9시~12월 18일(금)오후 11시 59분",
+      "notes": "쿠폰 다운로드 및 사용 기간: 2026년 12월 14일(월) 오전 9시~12월 18일(금) 오후 11시 59분",
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 89,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
-      "id": "skt-tday-80897637bbd4",
+      "id": "skt-tday-78b4168e80f2",
       "provider": "skt",
       "pay": "SKT",
       "brand": "파리바게뜨",
@@ -231,11 +240,11 @@
       "period": "2026.12.14 - 2026.12.18",
       "startsAt": "2026-12-14",
       "validUntil": "2026-12-18",
-      "notes": "쿠폰 다운로드 및 사용 기간: 2026년 12월 14일(수) 오전 9시~12월 18일(금)오후 11시 59분",
+      "notes": "쿠폰 다운로드 및 사용 기간: 2026년 12월 14일(월) 오전 9시~12월 18일(금) 오후 11시 59분",
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 89,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "naver-24278798653843",
@@ -254,10 +263,10 @@
       "source": "https://pay.naver.com/benefit/payment/detail/24278798653843",
       "sourceLabel": "네이버페이 상세",
       "fit": 86,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
-      "id": "skt-tday-ea29c478efe0",
+      "id": "skt-tday-74356f8e716d",
       "provider": "skt",
       "pay": "SKT",
       "brand": "파리바게뜨",
@@ -269,11 +278,11 @@
       "period": "2026.12.14 - 2026.12.18",
       "startsAt": "2026-12-14",
       "validUntil": "2026-12-18",
-      "notes": "쿠폰 다운로드 및 사용 기간: 2026년 12월 14일(수) 오전 9시~12월 18일(금)오후 11시 59분",
+      "notes": "쿠폰 다운로드 및 사용 기간: 2026년 12월 14일(월) 오전 9시~12월 18일(금) 오후 11시 59분",
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 85,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "skt-tday-6a2e8a96ea5e",
@@ -292,7 +301,7 @@
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 85,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "skt-tday-c97b02d9ee64",
@@ -311,26 +320,26 @@
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 85,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
-      "id": "brand-pascucci-ab8764428475",
+      "id": "brand-pascucci-4bb8154c4f9d",
       "provider": "brand",
       "pay": "브랜드",
       "brand": "파스쿠찌",
       "category": "커피",
-      "title": "[SSG.LIVE] 쓱라이브 크리스마스 케이크 최대 25% OFF",
+      "title": "[카쇼라] 카카오쇼핑 라이브 크리스마스 케이크 최대 25% OFF",
       "value": "최대25%",
-      "valueText": "[SSG.LIVE] 쓱라이브 크리스마스 케이크 최대 25% OFF",
+      "valueText": "[카쇼라] 카카오쇼핑 라이브 크리스마스 케이크 최대 25% OFF",
       "condition": "브랜드 공식 이벤트",
-      "period": "2026.12.07 - 2026.12.13",
-      "startsAt": "2026-12-07",
-      "validUntil": "2026-12-13",
-      "notes": "2026.12.07-2026.12.13",
-      "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=1056",
+      "period": "2026.12.14 - 2026.12.20",
+      "startsAt": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "notes": "2026.12.14-2026.12.20",
+      "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=1058",
       "sourceLabel": "파스쿠찌 이벤트",
       "fit": 83,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-pascucci-a4c767abda13",
@@ -349,7 +358,7 @@
       "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=1036",
       "sourceLabel": "파스쿠찌 이벤트",
       "fit": 83,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "kt-membership-78",
@@ -368,7 +377,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/78/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 83,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "kt-membership-63",
@@ -387,7 +396,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/63/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 83,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "kt-membership-59",
@@ -406,7 +415,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/59/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 83,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "kt-membership-81",
@@ -425,7 +434,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/81/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 83,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "kt-membership-60",
@@ -444,7 +453,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/60/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 81,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "kt-membership-57",
@@ -463,7 +472,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/57/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 81,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-pascucci-768d0234d813",
@@ -482,7 +491,7 @@
       "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=1055",
       "sourceLabel": "파스쿠찌 이벤트",
       "fit": 79,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "naver-24278798653814",
@@ -501,7 +510,7 @@
       "source": "https://pay.naver.com/benefit/payment/detail/24278798653814",
       "sourceLabel": "네이버페이 상세",
       "fit": 78,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "kt-membership-184",
@@ -520,7 +529,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/184/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 77,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "kt-membership-102",
@@ -539,7 +548,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/102/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 77,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "naver-24278798653810",
@@ -558,7 +567,7 @@
       "source": "https://pay.naver.com/benefit/payment/detail/24278798653810",
       "sourceLabel": "네이버페이 상세",
       "fit": 75,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-hollys-518",
@@ -596,7 +605,7 @@
       "source": "https://www.gong-cha.co.kr/brand/content/eventdetail?seq=695&keyword=&status=&scroll=y",
       "sourceLabel": "공차 이벤트",
       "fit": 75,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-twosome-261009",
@@ -615,7 +624,7 @@
       "source": "https://mo.twosome.co.kr/ev/eventList.do?eventDiv=progress&searchOpt=endSoon",
       "sourceLabel": "투썸 이벤트",
       "fit": 75,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-twosome-260219",
@@ -634,7 +643,7 @@
       "source": "https://mo.twosome.co.kr/ev/eventList.do?eventDiv=progress&searchOpt=endSoon",
       "sourceLabel": "투썸 이벤트",
       "fit": 75,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-pascucci-c6a2470a6705",
@@ -653,7 +662,7 @@
       "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=944",
       "sourceLabel": "파스쿠찌 이벤트",
       "fit": 75,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-pascucci-d81f443e0a66",
@@ -672,7 +681,7 @@
       "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=909",
       "sourceLabel": "파스쿠찌 이벤트",
       "fit": 75,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "naver-24278798653691",
@@ -691,7 +700,7 @@
       "source": "https://pay.naver.com/benefit/payment/detail/24278798653691",
       "sourceLabel": "네이버페이 상세",
       "fit": 70,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-starbucks-3672",
@@ -710,7 +719,7 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3672",
       "sourceLabel": "스타벅스 이벤트",
       "fit": 69,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-starbucks-3650",
@@ -729,7 +738,7 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3650",
       "sourceLabel": "스타벅스 이벤트",
       "fit": 69,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-pascucci-1686cd63c770",
@@ -748,7 +757,7 @@
       "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=1057",
       "sourceLabel": "파스쿠찌 이벤트",
       "fit": 69,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "naver-24278798653797",
@@ -767,7 +776,7 @@
       "source": "https://pay.naver.com/benefit/payment/detail/24278798653797",
       "sourceLabel": "네이버페이 상세",
       "fit": 67,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-gongcha-5d394c87c204",
@@ -786,10 +795,10 @@
       "source": "https://www.gong-cha.co.kr/brand/content/eventdetail?seq=639&keyword=&status=&scroll=y",
       "sourceLabel": "공차 이벤트",
       "fit": 67,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
-      "id": "skt-tday-2218111a008d",
+      "id": "skt-tday-960193a0f988",
       "provider": "skt",
       "pay": "SKT",
       "brand": "파리바게뜨",
@@ -801,11 +810,11 @@
       "period": "2026.12.14 - 2026.12.18",
       "startsAt": "2026-12-14",
       "validUntil": "2026-12-18",
-      "notes": "쿠폰 다운로드 및 사용 기간: 2026년 12월 14일(수) 오전 9시~12월 18일(금)오후 11시 59분",
+      "notes": "쿠폰 다운로드 및 사용 기간: 2026년 12월 14일(월) 오전 9시~12월 18일(금) 오후 11시 59분",
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 59,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-hollys-583",
@@ -827,6 +836,25 @@
       "lastVerifiedAt": "2026-12-10"
     },
     {
+      "id": "brand-mega-ca8676d7d79b",
+      "provider": "brand",
+      "pay": "브랜드",
+      "brand": "메가MGC커피",
+      "category": "커피",
+      "title": "12월 메가MGC커피 X 하나페이 할인 EVENT",
+      "value": "할인",
+      "valueText": "12월 메가MGC커피 X 하나페이 할인 EVENT",
+      "condition": "브랜드 공식 이벤트",
+      "period": "2026-12-07부터",
+      "startsAt": "2026-12-07",
+      "validUntil": null,
+      "notes": "종료일은 목록에 없어 최근 공식 이벤트만 표시합니다.",
+      "source": "https://mega-mgccoffee.com/bbs/detail/?YmJzX2lkeD03MjYmYmJzX2NhdGVnb3J5PTMmYmJzX2RldGFpbF9jYXRlZ29yeT0mYmJzX3BhZ2U9MQ==",
+      "sourceLabel": "메가MGC 이벤트",
+      "fit": 57,
+      "lastVerifiedAt": "2026-12-14"
+    },
+    {
       "id": "brand-mega-f3de38349889",
       "provider": "brand",
       "pay": "브랜드",
@@ -843,7 +871,7 @@
       "source": "https://mega-mgccoffee.com/bbs/detail/?YmJzX2lkeD03MjEmYmJzX2NhdGVnb3J5PTMmYmJzX2RldGFpbF9jYXRlZ29yeT0mYmJzX3BhZ2U9MQ==",
       "sourceLabel": "메가MGC 이벤트",
       "fit": 57,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-starbucks-3675",
@@ -862,7 +890,7 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3675",
       "sourceLabel": "스타벅스 이벤트",
       "fit": 57,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-starbucks-3674",
@@ -881,7 +909,7 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3674",
       "sourceLabel": "스타벅스 이벤트",
       "fit": 57,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-starbucks-3627",
@@ -900,7 +928,7 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3627",
       "sourceLabel": "스타벅스 이벤트",
       "fit": 57,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-starbucks-3661",
@@ -919,7 +947,7 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3661",
       "sourceLabel": "스타벅스 이벤트",
       "fit": 57,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-starbucks-3654",
@@ -938,7 +966,7 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3654",
       "sourceLabel": "스타벅스 이벤트",
       "fit": 57,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-starbucks-3651",
@@ -957,7 +985,26 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3651",
       "sourceLabel": "스타벅스 이벤트",
       "fit": 57,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
+    },
+    {
+      "id": "brand-twosome-261203",
+      "provider": "brand",
+      "pay": "브랜드",
+      "brand": "투썸플레이스",
+      "category": "커피",
+      "title": "12월 카카오페이머니 프로모션",
+      "value": "프로모션",
+      "valueText": "12월 카카오페이머니 프로모션",
+      "condition": "브랜드 공식 이벤트",
+      "period": "2026.12.14 - 2026.12.18",
+      "startsAt": "2026-12-14",
+      "validUntil": "2026-12-18",
+      "notes": "D-4",
+      "source": "https://mo.twosome.co.kr/ev/eventList.do?eventDiv=progress&searchOpt=endSoon",
+      "sourceLabel": "투썸 이벤트",
+      "fit": 57,
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-pascucci-92630989f5b7",
@@ -976,7 +1023,7 @@
       "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=1053",
       "sourceLabel": "파스쿠찌 이벤트",
       "fit": 57,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     },
     {
       "id": "brand-pascucci-28a38ce3452d",
@@ -995,26 +1042,7 @@
       "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=1051",
       "sourceLabel": "파스쿠찌 이벤트",
       "fit": 57,
-      "lastVerifiedAt": "2026-12-13"
-    },
-    {
-      "id": "brand-theventi-1449ff5c7a30",
-      "provider": "brand",
-      "pay": "브랜드",
-      "brand": "더벤티",
-      "category": "커피",
-      "title": "[프로모션]26년 12월 카카오페이 굿딜 프로모션",
-      "value": "프로모션",
-      "valueText": "[프로모션]26년 12월 카카오페이 굿딜 프로모션",
-      "condition": "브랜드 공식 이벤트",
-      "period": "2026.12.07 - 2026.12.13",
-      "startsAt": "2026-12-07",
-      "validUntil": "2026-12-13",
-      "notes": "이벤트기간 : 2026-12-07 ~ 2026-12-13",
-      "source": "https://theventi.co.kr/new2022/news/event.html?bmain=view&uid=317&mode=",
-      "sourceLabel": "더벤티 이벤트",
-      "fit": 57,
-      "lastVerifiedAt": "2026-12-13"
+      "lastVerifiedAt": "2026-12-14"
     }
   ]
 }
