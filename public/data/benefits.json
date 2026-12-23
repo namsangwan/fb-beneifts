@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-23T04:27:09.278Z",
+  "collectedAt": "2026-12-23T12:59:43.050Z",
   "asOfDate": "2026-12-23",
-  "asOfLabel": "2026.12.23 13:26 KST",
+  "asOfLabel": "2026.12.23 21:59 KST",
   "warnings": [
     {
       "source": "toss",
@@ -760,6 +760,25 @@
       "lastVerifiedAt": "2026-12-23"
     },
     {
+      "id": "naver-24278798653869",
+      "provider": "naverpay",
+      "pay": "네이버페이",
+      "brand": "쿠차라",
+      "category": "기타",
+      "title": "Npay QR 결제 시 20% 할인",
+      "value": "20%",
+      "valueText": "20% 할인",
+      "condition": "Npay QR 결제 시",
+      "period": "2026.12.21 - 2026.12.25",
+      "startsAt": "2026-12-21",
+      "validUntil": "2026-12-25",
+      "notes": "메인 메뉴 구매 시 혜택 적용 가능 자세한 내용은 매장 안내 참조",
+      "source": "https://pay.naver.com/benefit/payment/detail/24278798653869",
+      "sourceLabel": "네이버페이 상세",
+      "fit": 71,
+      "lastVerifiedAt": "2026-12-23"
+    },
+    {
       "id": "naver-24278798653691",
       "provider": "naverpay",
       "pay": "네이버페이",
@@ -833,6 +852,25 @@
       "source": "https://www.gong-cha.co.kr/brand/content/eventdetail?seq=639&keyword=&status=&scroll=y",
       "sourceLabel": "공차 이벤트",
       "fit": 67,
+      "lastVerifiedAt": "2026-12-23"
+    },
+    {
+      "id": "brand-mega-d5df311589dc",
+      "provider": "brand",
+      "pay": "브랜드",
+      "brand": "메가MGC커피",
+      "category": "커피",
+      "title": "메가MGC커피 X 요기요 (ICE)아메리카노 1,900원 할인 EVENT",
+      "value": "1,900원",
+      "valueText": "메가MGC커피 X 요기요 (ICE)아메리카노 1,900원 할인 EVENT",
+      "condition": "브랜드 공식 이벤트",
+      "period": "2026-12-23부터",
+      "startsAt": "2026-12-23",
+      "validUntil": null,
+      "notes": "종료일은 목록에 없어 최근 공식 이벤트만 표시합니다.",
+      "source": "https://mega-mgccoffee.com/bbs/detail/?YmJzX2lkeD03MzcmYmJzX2NhdGVnb3J5PTMmYmJzX2RldGFpbF9jYXRlZ29yeT0mYmJzX3BhZ2U9MQ==",
+      "sourceLabel": "메가MGC 이벤트",
+      "fit": 57,
       "lastVerifiedAt": "2026-12-23"
     },
     {
