@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2027-01-01T14:22:58.314Z",
-  "asOfDate": "2027-01-01",
-  "asOfLabel": "2027.01.01 23:22 KST",
+  "collectedAt": "2027-01-02T04:31:05.550Z",
+  "asOfDate": "2027-01-02",
+  "asOfLabel": "2027.01.02 13:30 KST",
   "warnings": [
     {
       "source": "toss",
@@ -177,7 +177,7 @@
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 97,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "kt-membership-122",
@@ -196,7 +196,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/122/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 97,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "brand-paulbassett-06a2dcbd212f",
@@ -234,7 +234,7 @@
       "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=1063",
       "sourceLabel": "파스쿠찌 이벤트",
       "fit": 89,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "skt-tday-ab3e9bcc6586",
@@ -253,7 +253,7 @@
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 89,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "brand-gongcha-88c869eb6cf9",
@@ -272,7 +272,7 @@
       "source": "https://www.gong-cha.co.kr/brand/content/eventdetail?seq=699&keyword=&status=&scroll=y",
       "sourceLabel": "공차 이벤트",
       "fit": 87,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "skt-tday-9cd2bc353e25",
@@ -291,7 +291,7 @@
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 85,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "skt-tday-63055ac0bd70",
@@ -310,7 +310,7 @@
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 85,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "skt-tday-154dc6c1a0fc",
@@ -329,7 +329,7 @@
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 85,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "skt-tday-ddc091858b54",
@@ -348,7 +348,7 @@
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 85,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "brand-pascucci-4e6c11a0ff4e",
@@ -367,7 +367,7 @@
       "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=1061",
       "sourceLabel": "파스쿠찌 이벤트",
       "fit": 83,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "kt-membership-78",
@@ -386,7 +386,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/78/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 83,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "kt-membership-63",
@@ -405,7 +405,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/63/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 83,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "kt-membership-59",
@@ -424,7 +424,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/59/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 83,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "kt-membership-81",
@@ -443,7 +443,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/81/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 83,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "naver-24278798653886",
@@ -462,7 +462,7 @@
       "source": "https://pay.naver.com/benefit/payment/detail/24278798653886",
       "sourceLabel": "네이버페이 상세",
       "fit": 78,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "kt-membership-184",
@@ -481,7 +481,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/184/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 77,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "kt-membership-60",
@@ -500,7 +500,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/60/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 77,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "kt-membership-102",
@@ -519,7 +519,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/102/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 77,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "kt-membership-57",
@@ -538,7 +538,7 @@
       "source": "https://membership.kt.com/discount/partner/C21/57/PartnerDetail.do",
       "sourceLabel": "KT 멤버십",
       "fit": 77,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "brand-gongcha-fa33df24d4c7",
@@ -557,7 +557,7 @@
       "source": "https://www.gong-cha.co.kr/brand/content/eventdetail?seq=700&keyword=&status=&scroll=y",
       "sourceLabel": "공차 이벤트",
       "fit": 75,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "brand-pascucci-c6a2470a6705",
@@ -576,7 +576,7 @@
       "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=944",
       "sourceLabel": "파스쿠찌 이벤트",
       "fit": 75,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "brand-pascucci-d81f443e0a66",
@@ -595,7 +595,7 @@
       "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=909",
       "sourceLabel": "파스쿠찌 이벤트",
       "fit": 75,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "naver-24278798653960",
@@ -614,7 +614,7 @@
       "source": "https://pay.naver.com/benefit/payment/detail/24278798653960",
       "sourceLabel": "네이버페이 상세",
       "fit": 71,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "naver-24278798653853",
@@ -633,7 +633,7 @@
       "source": "https://pay.naver.com/benefit/payment/detail/24278798653853",
       "sourceLabel": "네이버페이 상세",
       "fit": 71,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "skt-tday-e69332394319",
@@ -652,7 +652,7 @@
       "source": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
       "sourceLabel": "SKT T day",
       "fit": 71,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "naver-24278798653691",
@@ -671,7 +671,7 @@
       "source": "https://pay.naver.com/benefit/payment/detail/24278798653691",
       "sourceLabel": "네이버페이 상세",
       "fit": 70,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "brand-starbucks-3688",
@@ -690,7 +690,7 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3688",
       "sourceLabel": "스타벅스 이벤트",
       "fit": 69,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "naver-24278798653937",
@@ -709,7 +709,7 @@
       "source": "https://pay.naver.com/benefit/payment/detail/24278798653937",
       "sourceLabel": "네이버페이 상세",
       "fit": 67,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "brand-gongcha-7fbf5b43d710",
@@ -728,7 +728,7 @@
       "source": "https://www.gong-cha.co.kr/brand/content/eventdetail?seq=702&keyword=&status=&scroll=y",
       "sourceLabel": "공차 이벤트",
       "fit": 67,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "brand-paikdabang-8631bc00ec02",
@@ -747,7 +747,7 @@
       "source": "https://paikdabang.com/post_news/%eb%b9%bd%eb%8b%a4%eb%b0%a9-20%ec%a3%bc%eb%85%84-%ea%b8%b0%eb%85%90-%ec%95%84%eb%a9%94%eb%a6%ac%ec%b9%b4%eb%85%b8iced-1%ec%b2%9c%ec%9b%90%ec%97%90-%eb%a7%8c%eb%82%98%eb%b3%b4%ec%84%b8%ec%9a%94-8-1/",
       "sourceLabel": "빽다방 이벤트",
       "fit": 57,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "brand-paikdabang-36051028a513",
@@ -766,7 +766,7 @@
       "source": "https://paikdabang.com/post_news/%ea%b5%ad%ea%b5%b0-%ea%b2%bd%ec%b0%b0-%ec%86%8c%eb%b0%a9%ea%b4%80%eb%8b%98-%ec%9a%b0%eb%a6%ac%eb%a5%bc-%ec%a7%80%ec%bc%9c%ec%a3%bc%ec%85%94%ec%84%9c-%ea%b0%90%ec%82%ac%ed%95%a9%eb%8b%88%eb%8b%a4/",
       "sourceLabel": "빽다방 이벤트",
       "fit": 57,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "brand-mega-db4a5f257147",
@@ -785,7 +785,7 @@
       "source": "https://mega-mgccoffee.com/bbs/detail/?YmJzX2lkeD03MzkmYmJzX2NhdGVnb3J5PTMmYmJzX2RldGFpbF9jYXRlZ29yeT0mYmJzX3BhZ2U9MQ==",
       "sourceLabel": "메가MGC 이벤트",
       "fit": 57,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "brand-starbucks-3706",
@@ -804,7 +804,7 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3706",
       "sourceLabel": "스타벅스 이벤트",
       "fit": 57,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "brand-starbucks-3683",
@@ -823,7 +823,7 @@
       "source": "https://www.starbucks.co.kr/whats_new/campaign_list.do?pro_seq=3683",
       "sourceLabel": "스타벅스 이벤트",
       "fit": 57,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "brand-pascucci-f56990d6ec1e",
@@ -842,7 +842,7 @@
       "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=1066",
       "sourceLabel": "파스쿠찌 이벤트",
       "fit": 57,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     },
     {
       "id": "brand-pascucci-67f9c6eda419",
@@ -861,7 +861,7 @@
       "source": "https://www.pascucci.co.kr/event/eventView.asp?teSeq=1064",
       "sourceLabel": "파스쿠찌 이벤트",
       "fit": 57,
-      "lastVerifiedAt": "2027-01-01"
+      "lastVerifiedAt": "2027-01-02"
     }
   ]
 }
